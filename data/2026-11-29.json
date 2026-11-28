@@ -1,0 +1,406 @@
+{
+  "date": "2026-11-29",
+  "window": "2026-11-28 06:00 – 2026-11-29 05:00（台北時間）",
+  "highlights": [
+    "九合一選舉開票完成：國民黨 11 席、民進黨 10 席、無黨籍 1 席，民進黨翻轉台中與新竹縣，外媒形容是十年來最佳地方選舉成績。",
+    "國民黨守住台北、新北，蔣萬安擊敗遭北京制裁的沈伯洋連任；選前中國官媒指控美國介入，投票日共機 33 架次在台灣周邊活動。",
+    "第 22 案「廢除非核家園」公投通過，同意票逾 743 萬張，彭博指為逆轉廢核政策開路，但核電廠不會因此自動重啟。"
+  ],
+  "categories": [
+    {
+      "id": "security",
+      "name": "兩岸與軍事安全",
+      "items": [
+        {
+          "title": "投票日共機 33 架次、共艦 8 艘在台灣周邊活動",
+          "summary": "台灣國防部 11/28 上午公布，前 24 小時偵獲 33 架次中國軍機、8 艘軍艦及 4 艘公務船在台灣周邊活動，其中 27 架次逾越海峽中線或進入北部、中部、西南及東部空域。路透把這項數字與當天的地方選舉投票並列報導，前一天國防部才剛公布 30 架次共機與共艦聯合戰備警巡。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "Reuters（經 The Korea Times 轉載）",
+              "time": "11/28",
+              "url": "https://www.koreatimes.co.kr/world/20261128/taiwan-votes-in-local-elections-as-china-sends-warplanes-lambasts-taipei-candidate"
+            },
+            {
+              "outlet": "Reuters（經 The Spokesman-Review 轉載）",
+              "time": "11/28",
+              "url": "https://www.spokesman.com/stories/2026/nov/27/taiwan-votes-in-local-elections-as-china-sends-war/"
+            }
+          ]
+        },
+        {
+          "title": "選前一夜中國官媒點名沈伯洋，指控美國介入選舉",
+          "summary": "路透報導，中國官方媒體在投票前夕指控民進黨台北市長參選人沈伯洋收受美方資金，並稱華府以「極其隱蔽」的方式深度介入選舉；沈伯洋本人遭中國公安以「分裂國家」罪名通緝。國安會諮詢委員 Alex Huang（中文姓名待確認）表示，北京在週五晚上動員宣傳平台與國台辦發聲。沈伯洋陣營對官媒說法不予置評，美國國務院也未立即回應。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Reuters（經 The Korea Times 轉載）",
+              "time": "11/28",
+              "url": "https://www.koreatimes.co.kr/world/20261128/taiwan-votes-in-local-elections-as-china-sends-warplanes-lambasts-taipei-candidate"
+            },
+            {
+              "outlet": "Reuters（經 Investing.com 轉載）",
+              "time": "11/28",
+              "url": "https://www.investing.com/news/stock-market-news/taiwans-ruling-party-gains-ground-in-local-elections-watched-by-china-93CH-5054403"
+            }
+          ],
+          "note": "發布指控的中國官媒名稱原文未指明。"
+        },
+        {
+          "title": "外媒分析：國民黨守住雙北，北京態度觀望",
+          "summary": "南華早報分析指出，國民黨雖守住台北、新北，但失去台中，黨內面臨的挑戰升高。另有報導引述國際危機組織分析師看法，認為國民黨保住都會區可能讓北京「鬆一口氣」。截至 11/28 晚間，國台辦尚未對選舉結果發表評論。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "SCMP",
+              "time": "11/28",
+              "url": "https://www.scmp.com/news/china/politics/article/3376154/taiwan-elections-kmt-holds-taipei-new-taipei-loses-taichung-challenges-rise"
+            },
+            {
+              "outlet": "AOL（轉載英國媒體報導）",
+              "time": "11/28",
+              "url": "https://www.aol.co.uk/articles/victory-democracy-taiwan-ruling-party-152952000.html"
+            },
+            {
+              "outlet": "東方日報（馬來西亞）",
+              "time": "11/28",
+              "url": "https://orientaldaily.com.my/news/international/2026/11/28/866543"
+            }
+          ],
+          "note": "國際危機組織分析師的引述出處以 AOL 轉載稿為準，原始媒體待確認；東方日報分析稿只看得到標題（結果對兩岸關係影響有限）。"
+        },
+        {
+          "title": "親北京港媒中評社快評：選舉結果「基本意料中」",
+          "summary": "中評社選後快評認為，民進黨席次明顯增加，但沒有達成拿下雙北的目標，台中是民進黨的「意外收穫」。這是親北京媒體的觀點，僅供對照；新華社與環球時報截至搜尋時未找到針對本次選果的新稿。",
+          "prc": true,
+          "sources": [
+            {
+              "outlet": "中評社",
+              "time": "11/28",
+              "url": "https://bj.crntt.com/doc/1072/6/2/2/107262225.html?coluid=7&kindid=0&docid=107262225"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diplomacy",
+      "name": "國際外交",
+      "items": [
+        {
+          "title": "日本主要媒體聚焦：民進黨奪回台中、蔣萬安台北連任",
+          "summary": "共同社、時事通信、讀賣新聞與產經新聞都在 11/28 當晚報導選果。時事通信以「執政黨伸長、台北敗北」為題，讀賣強調民進黨把首長席次從 5 席增加到 10 席，並點出台北市長蔣萬安是蔣介石的曾孫；共同社則以民進黨在大城市台中勝選為主軸。各家對民進黨席次的計算有 9 席與 10 席之差，主要是雲林縣開票到深夜才確定。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "共同社（經 Yahoo!ニュース 轉載）",
+              "time": "11/28",
+              "url": "https://news.yahoo.co.jp/articles/ce508b718380c44c5f00aa1ae84b8dc8eecdb566"
+            },
+            {
+              "outlet": "時事通信",
+              "time": "11/28",
+              "url": "https://www.jiji.com/jc/article?k=2026112800305&g=int"
+            },
+            {
+              "outlet": "讀賣新聞（經 Infoseek 轉載）",
+              "time": "11/28",
+              "url": "https://news.infoseek.co.jp/article/yomiuri_20261128_gyt1t00214/"
+            },
+            {
+              "outlet": "產經新聞（經 Yahoo!ニュース 轉載）",
+              "time": "11/28",
+              "url": "https://news.yahoo.co.jp/articles/3490947263b2881caa4301e4f0ec70ede7fcd888"
+            }
+          ]
+        },
+        {
+          "title": "美方與北京官方暫未對選果表態",
+          "summary": "路透報導，美國國務院對選舉結果未立即回應；國台辦截至 11/28 晚間也還沒有評論。外媒普遍把這次選舉視為北京密切關注的一場投票，多家報導以「中國關注下的地方選舉」為標題。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Reuters（經 Investing.com 轉載）",
+              "time": "11/28",
+              "url": "https://www.investing.com/news/stock-market-news/taiwans-ruling-party-gains-ground-in-local-elections-watched-by-china-93CH-5054403"
+            },
+            {
+              "outlet": "Reuters（經 The Standard 轉載）",
+              "time": "11/28",
+              "url": "https://www.thestandard.com.hk/world/article/349909/Ruling-party-makes-gains-in-Taiwan-local-elections-watched-by-China"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "經濟財經",
+      "items": [
+        {
+          "title": "「廢除非核家園」公投通過，彭博：為逆轉廢核政策開路",
+          "summary": "與地方選舉同日舉行的第 22 案公投獲得通過，同意票超過 700 萬張，跨過有效同意票須達投票權人四分之一的門檻。彭博指出，結果為台灣逆轉廢核政策鋪路，但公投本身不會讓任何核電廠自動重啟；相關法律仍須立法院修正，核三廠重啟也還要經過安全審查。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Bloomberg",
+              "time": "11/28",
+              "url": "https://www.bloomberg.com/news/articles/2026-11-28/taiwan-voters-back-nuclear-revival-in-referendum-to-end-phaseout"
+            },
+            {
+              "outlet": "Business Upturn",
+              "time": "11/28",
+              "url": "https://businessupturn.com/asia/east-asia/taiwan/taiwan-voters-back-nuclear-revival-in-referendum-clearing-path-to-reverse-phaseout-policy/"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社",
+              "note": "中選會開完全部投票所後，同意 743 萬 4677 票、不同意 455 萬 7768 票，門檻為 500 萬 959 票。",
+              "url": "https://www.cna.com.tw/news/aipl/202611290009.aspx"
+            },
+            {
+              "outlet": "聯合報",
+              "note": "以「同意票碾壓不同意票」為標題；報導指經濟部表示尊重結果。",
+              "url": "https://udn.com/vote2026/story/125076/9908449"
+            },
+            {
+              "outlet": "自由時報",
+              "note": "強調公投「雙門檻皆達成」，並記錄開票至午夜前才完成。",
+              "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657040"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "semiconductor",
+      "name": "半導體與供應鏈",
+      "items": []
+    },
+    {
+      "id": "tech",
+      "name": "科技與產業",
+      "items": []
+    },
+    {
+      "id": "society",
+      "name": "社會、文化、觀光、運動",
+      "items": [
+        {
+          "title": "九合一選舉結果：國民黨 11 席、民進黨 10 席，民進黨十年來最佳",
+          "summary": "中選會於 11/29 凌晨完成開票，22 個縣市長中國民黨拿下 11 席、民進黨 10 席、無黨籍 1 席，國民黨從 4 年前的 14 席減少，民進黨則從 5 席倍增。路透、美聯社與半島電視台都形容執政黨在北京關注下有所斬獲，但沒能拿下首都台北；六都由兩黨各拿 3 席。",
+          "prc": false,
+          "tag": "選後追蹤",
+          "sources": [
+            {
+              "outlet": "Reuters（經 The Globe and Mail 轉載）",
+              "time": "11/28",
+              "url": "https://www.theglobeandmail.com/world/article-taiwan-election-dpp-kmt-chiang-wan-an-puma-shen/"
+            },
+            {
+              "outlet": "AP（經 ABC News 轉載）",
+              "time": "11/28",
+              "url": "https://abcnews.com/International/wireStory/taiwan-holds-elections-choose-mayors-local-leaders-138489345"
+            },
+            {
+              "outlet": "Al Jazeera",
+              "time": "11/28",
+              "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
+            },
+            {
+              "outlet": "VOA 中文",
+              "time": "11/28",
+              "url": "https://www.voachinese.com/a/taiwan-ruling-party-made-gains-in-local-elections-while-kmt-holds-on-to-taipei-20261128/8228929.html"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社",
+              "note": "圖解指民進黨翻轉新竹縣與台中，國民黨守住北北基桃。",
+              "url": "https://www.cna.com.tw/news/aipl/202611295001.aspx"
+            },
+            {
+              "outlet": "聯合報",
+              "note": "補充民眾黨未取得縣市長，但議員增至 34 席。",
+              "url": "https://udn.com/news/story/124652/9908571"
+            }
+          ]
+        },
+        {
+          "title": "台北市長蔣萬安連任，沈伯洋承認敗選",
+          "summary": "國民黨籍現任台北市長蔣萬安擊敗遭北京制裁的民進黨參選人沈伯洋，取得第二任期；沈伯洋在晚間承認敗選，蔣萬安隨後在 8 點多宣布勝選。美聯社指出，民進黨在台北只有 1994 年贏過一次市長選舉，外媒也把蔣萬安視為國民黨未來可能的總統參選人。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "AP（經 Local 10 轉載）",
+              "time": "11/28",
+              "url": "https://www.local10.com/news/world/2026/11/28/taiwan-awaits-local-election-results-as-china-watches/"
+            },
+            {
+              "outlet": "Al Jazeera",
+              "time": "11/28",
+              "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "11/29",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868583"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "note": "記錄蔣萬安於晚間 8:24 左右宣布勝選。",
+              "url": "https://focustaiwan.tw/politics/202611280015"
+            }
+          ]
+        },
+        {
+          "title": "民進黨何欣純擊敗江啟臣，翻轉台中",
+          "summary": "民進黨立委何欣純在台中市長選舉擊敗國民黨立法院副院長江啟臣，是六都中唯一政黨輪替的城市。共同社與產經新聞都以台中「由執政黨奪回」為主軸，彭博則被多家媒體引述把台中翻盤視為對賴清德的提振。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "共同社（經 Yahoo!ニュース 轉載）",
+              "time": "11/28",
+              "url": "https://news.yahoo.co.jp/articles/ce508b718380c44c5f00aa1ae84b8dc8eecdb566"
+            },
+            {
+              "outlet": "產經新聞（經 Yahoo!ニュース 轉載）",
+              "time": "11/28",
+              "url": "https://news.yahoo.co.jp/articles/3490947263b2881caa4301e4f0ec70ede7fcd888"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "note": "指民進黨共翻轉包含台中在內的 6 個縣市。",
+              "url": "https://focustaiwan.tw/politics/202611290003"
+            }
+          ],
+          "note": "彭博原文未能直接讀取，相關框架引自轉述，待確認。"
+        },
+        {
+          "title": "新北市長李四川勝出，國民黨延續執政",
+          "summary": "國民黨提名的前副市長李四川在新北市長選舉擊敗民進黨立委蘇巧慧，蘇巧慧已承認敗選，國民黨延續對新北市的執政。產經新聞指出，新北與台中是本次開票過程中最激烈的兩個戰場。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "產經新聞（經 Yahoo!ニュース 轉載）",
+              "time": "11/28",
+              "url": "https://news.yahoo.co.jp/articles/3490947263b2881caa4301e4f0ec70ede7fcd888"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "note": "即時報導李四川勝選，延續國民黨在新北的執政。",
+              "url": "https://focustaiwan.tw/politics/202611280026"
+            }
+          ]
+        },
+        {
+          "title": "賴清德：候選人有輸有贏，民主永遠是贏家；鄭麗文承諾檢討",
+          "summary": "賴清德總統在民進黨中央黨部恭喜選民順利完成選舉，強調個別候選人有輸有贏，但民主永遠是贏家。國民黨主席鄭麗文則恭喜勝選者，並承認相較 4 年前的 14 席是挫敗，承諾為 2028 年總統與立委選舉全面檢討；台大政治學者陳世敏認為，鄭麗文的親中路線讓國民黨難以爭取中間選民。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "11/29",
+              "url": "https://focustaiwan.tw/politics/202611290002"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導（中央社英文版）；學者中文姓名依英文 Chen Shih-min 音譯，待確認。"
+        },
+        {
+          "title": "外媒：地方選舉為 2028 年總統大選暖身",
+          "summary": "半島電視台指出，選後 2028 年總統與立委選舉的準備與造勢將陸續展開，賴清德幾乎確定尋求連任，國民黨尚未確定人選。馬尼拉時報轉載的報導則提醒，地方選舉結果並不能可靠地預示下一次總統大選。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Al Jazeera",
+              "time": "11/28",
+              "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
+            },
+            {
+              "outlet": "The Manila Times",
+              "time": "11/29",
+              "url": "https://www.manilatimes.net/2026/11/29/world/asia-oceania/taiwan-holds-elections-for-local-leaders/2479441"
+            }
+          ]
+        },
+        {
+          "title": "雲林縣長僅差 173 票，雲林、花蓮可能驗票",
+          "summary": "雲林縣長選舉開票到深夜，民進黨劉建國以 173 票之差勝過國民黨張嘉郡，是本次差距最小的縣市；中央社圖解指出，雲林與花蓮可能進入驗票程序，最終結果以中選會公告為準。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社",
+              "time": "11/29",
+              "url": "https://www.cna.com.tw/news/aipl/202611295001.aspx"
+            },
+            {
+              "outlet": "Yahoo 奇摩新聞",
+              "time": "11/29",
+              "url": "https://tw.news.yahoo.com/2026%E4%B9%9D%E5%90%88%E4%B8%80%E9%81%B8%E8%88%89%E6%95%B8%E6%93%9A%E5%88%86%E6%9E%90%EF%BC%9A7%E7%B8%A3%E5%B8%82%E8%AE%8A%E5%A4%A9%E3%80%81%E9%9B%B2%E6%9E%97%E7%B8%A3%E5%8F%AA%E5%B7%AE173%E7%A5%A8%E3%80%81%E5%A5%B3%E6%80%A7%E9%A6%96%E9%95%B7%E6%9C%8910%E5%90%8D-172939709.html"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        },
+        {
+          "title": "民眾黨議員增至 34 席，新竹市長高虹安以無黨籍連任",
+          "summary": "台灣民眾黨這次沒有取得縣市長席次，但縣市議員增加到 34 席；新竹市長高虹安以無黨籍身分連任，是唯一非兩大黨的縣市長。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "聯合報",
+              "time": "11/29",
+              "url": "https://udn.com/news/story/124652/9908571"
+            },
+            {
+              "outlet": "世界日報",
+              "time": "11/29",
+              "url": "https://www.worldjournal.com/wj/story/121475/9908583"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體及美國華文媒體報導。"
+        },
+        {
+          "title": "選後數據：7 縣市變天、女性首長 10 名",
+          "summary": "選後數據整理顯示，本次共有 7 個縣市首長換黨執政，當選的女性縣市長共 10 名。公視則整理民進黨拿下 10 縣市並收復台中、國民黨守住台北等 11 席的版圖變化。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Yahoo 奇摩新聞",
+              "time": "11/29",
+              "url": "https://tw.news.yahoo.com/2026%E4%B9%9D%E5%90%88%E4%B8%80%E9%81%B8%E8%88%89%E6%95%B8%E6%93%9A%E5%88%86%E6%9E%90%EF%BC%9A7%E7%B8%A3%E5%B8%82%E8%AE%8A%E5%A4%A9%E3%80%81%E9%9B%B2%E6%9E%97%E7%B8%A3%E5%8F%AA%E5%B7%AE173%E7%A5%A8%E3%80%81%E5%A5%B3%E6%80%A7%E9%A6%96%E9%95%B7%E6%9C%8910%E5%90%8D-172939709.html"
+            },
+            {
+              "outlet": "公視新聞",
+              "time": "11/29",
+              "url": "https://news.pts.org.tw/article/837805"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導；「7 縣市變天」與中央社「民進黨翻轉 6 席」的算法不同（含無黨籍或其他席次變動），待確認。"
+        }
+      ]
+    }
+  ],
+  "search_notes": {
+    "not_found": [
+      "週六為投票日、台股休市，本時段未找到可確認日期的半導體與科技產業國際報導；台積電德州設廠、外資 11 月賣超創紀錄等報導發布於本時段之前，未收錄",
+      "BBC、NYT、WSJ、FT、The Guardian、The Economist：未找到本時段選舉相關原文",
+      "Nikkei、NHK、Asahi、Yonhap、Straits Times：未找到本時段可確認的原文（日媒以共同社、時事、讀賣、產經為主）",
+      "DW、France 24、Le Monde：德文、法文搜尋都未找到本次選舉結果報導",
+      "新華社、環球時報：未找到針對本次選果的新稿；國台辦截至 11/28 晚間未評論",
+      "美國國務院：截至報導時未發表評論",
+      "本次執行環境無法直接開啟多數新聞網站原文（focustaiwan.tw、aljazeera.com、gvwire.com 等連線遭拒），內容依搜尋結果摘要整理，發布時間只能標到日期"
+    ],
+    "paywalled": [
+      "Bloomberg〈Taiwan Voters Back Nuclear Revival in Referendum to End Phaseout〉：只看得到標題與導言",
+      "SCMP〈Taiwan elections: KMT holds Taipei, New Taipei but loses Taichung as challenges rise〉：只看得到標題與導言"
+    ]
+  }
+}
