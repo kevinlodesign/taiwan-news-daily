@@ -1,0 +1,221 @@
+{
+  "date": "2026-11-30",
+  "window": "2026-11-29 06:00 – 2026-11-30 05:00（台北時間）",
+  "highlights": [
+    "國台辦選後首度回應，稱已「注意到」選舉結果，強調統一「不可阻擋」；陸委會則呼籲北京以「不設前提、對等尊嚴」與民選政府對話。",
+    "彭博分析指出，民進黨翻轉台中、縣市長席次倍增，國民黨雖守住雙北卻失去 2028 年明確人選，被視為北京統一盤算的挫折；國民黨主席鄭麗文承諾全面檢討。",
+    "選務進入收尾：雲林、花蓮等 3 名小差距落選人向法院申請驗票，美聯社則報導川普將於 12/4 出席台積電亞利桑那第五期工程動土典禮。"
+  ],
+  "categories": [
+    {
+      "id": "security",
+      "name": "兩岸與軍事安全",
+      "items": [
+        {
+          "title": "國台辦回應選舉：稱統一「不可阻擋」，將打擊台獨、反對外部干涉",
+          "summary": "路透報導，中國國台辦 11/29 表示已「注意到」台灣地方選舉結果，並稱台灣主流民意要和平、發展、交流與合作，島內政治變化改變不了兩岸關係的發展方向。國台辦同時重申會堅決打擊「台獨」分裂勢力、反對外部干涉，推進統一。路透也提到，北京拒絕與賴清德總統對話，選前一天還派出數十架次軍機與多艘軍艦在台灣周邊活動。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {"outlet": "Reuters（經 The Korea Times 轉載）", "time": "11/29", "url": "https://www.koreatimes.co.kr/world/20261129/china-says-reunification-cannot-be-stopped-after-taiwan-election"},
+            {"outlet": "Reuters（經 GMA News 轉載）", "time": "11/29", "url": "https://www.gmanetwork.com/news/topstories/world/1011092/china-says-reunification-cannot-be-stopped-after-taiwan-election/story/"},
+            {"outlet": "Nikkei Asia", "time": "11/29", "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/china-responds-to-taiwan-election-with-new-call-for-reunification"},
+            {"outlet": "Al Jazeera", "time": "11/29", "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains"},
+            {"outlet": "Free Malaysia Today", "time": "11/29", "url": "https://www.freemalaysiatoday.com/category/world/2026/11/29/china-responds-to-taiwan-s-local-elections-with-new-call-for-reunification"}
+          ],
+          "note": "發言的國台辦發言人姓名，各家轉載稿未一致指明，待確認。"
+        },
+        {
+          "title": "陸委會：選舉展現台灣民主韌性，籲北京與民選政府對話",
+          "summary": "陸委會表示，週六選舉順利完成，顯示台灣民主的成熟與韌性，並呼籲北京尊重台灣選民的選擇。陸委會也要求中方以「不設前提、對等尊嚴」原則，與台灣民主選出的合法政府對話。印度 ANI 與路透都報導了這項回應。",
+          "prc": false,
+          "sources": [
+            {"outlet": "ANI", "time": "11/29", "url": "https://aninews.in/news/world/asia/taiwan-urges-china-to-respect-democratic-election-results-calls-for-dialogue-without-preconditions20261129142735/"},
+            {"outlet": "Reuters（經 The Korea Times 轉載）", "time": "11/29", "url": "https://www.koreatimes.co.kr/world/20261129/china-says-reunification-cannot-be-stopped-after-taiwan-election"}
+          ],
+          "local": [
+            {"outlet": "中央社 Focus Taiwan", "note": "以「呼籲北京尊重選民選擇」為標題，著重陸委會對選舉過程的肯定。", "url": "https://focustaiwan.tw/politics/202611290008"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diplomacy",
+      "name": "國際外交",
+      "items": [
+        {
+          "title": "彭博：選果是北京統一盤算的挫折，國民黨缺乏 2028 年明確人選",
+          "summary": "彭博選後分析指出，民進黨把縣市長席次從 5 席增為 10 席，並意外拿下國民黨執政 8 年的台中，被視為對習近平統一目標的打擊。彭博認為國民黨既沒有拿到明確授權，也失去 2028 年的明顯人選，六都則形成三比三的局面。南非 BusinessDay 也轉載彭博報導，標題聚焦北京選後再提統一。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Bloomberg", "time": "11/29", "url": "https://www.bloomberg.com/graphics/2026-taiwan-local-election-results/"},
+            {"outlet": "Bloomberg（經 BusinessDay 轉載）", "time": "11/29", "url": "https://www.businessday.co.za/world/asia/2026-11-29-china-vows-reunification-after-taiwan-election-gains-for-dpp/"}
+          ]
+        },
+        {
+          "title": "日媒解讀：沈伯洋「洋流」效應助民進黨翻轉台中",
+          "summary": "公視整理外媒報導指出，日本學者小笠原欣幸接受《朝日新聞》訪問時認為，民進黨台北市長參選人沈伯洋雖然落敗，但他帶起的「洋流」有助民進黨拿下台中。NHK 則把選果形容為執政黨地方首長倍增、在野黨守住台北，並指雙方為 2028 年總統大選的布局將更活躍。",
+          "prc": false,
+          "sources": [
+            {"outlet": "朝日新聞（經公視新聞轉述）", "time": "11/29", "url": "https://news.pts.org.tw/article/837827"},
+            {"outlet": "NHK", "time": "11/28", "url": "https://news.web.nhk/newsweb/na/nd-20261128de83073"}
+          ],
+          "local": [
+            {"outlet": "Taipei Times", "note": "以「Ocean Wave」為題，說明沈伯洋的聲勢如何帶動各地民進黨候選人。", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868623"}
+          ],
+          "note": "《朝日新聞》原文本次未找到，內容依公視轉述；NHK 報導發布於 11/28 晚間，略早於本時段，作為對照列出。"
+        },
+        {
+          "title": "美國學者：台美關係不太會因地方選舉而有大變化",
+          "summary": "史丹佛大學學者 Kharis Templeman 表示，這次選舉結果顯示台灣民主運作健康，並認為台北與華府的關係不太會因選舉而明顯改變。截至搜尋時，未找到美國國務院對選舉結果的正式聲明。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Taipei Times", "time": "11/30", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868631"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "經濟財經",
+      "items": [
+        {
+          "title": "選後首個交易日：分析師認為政治不確定性消除，資金可望回流台股",
+          "summary": "財經新聞彙整網站引述分析師周岱昀（中文姓名待確認）的看法，認為地方選舉落幕後政治不確定性消除，觀望資金可能回到台股，半導體與內需營建、消費類股可望受惠。該分析師把近期台股震盪歸因於選前避險，而非基本面轉弱。11/30 週一開盤是選後第一個交易日。",
+          "prc": false,
+          "sources": [
+            {"outlet": "News Minimalist（彙整網站）", "time": "11/29", "url": "https://www.newsminimalist.com/articles/taiwan-stocks-set-for-post-election-rally-analysts-flag-2-sectors-for-dips-eb4205f4"}
+          ],
+          "note": "原始媒體與分析師所屬機構待確認；屬盤前預測，非實際交易結果。"
+        }
+      ]
+    },
+    {
+      "id": "semiconductor",
+      "name": "半導體與供應鏈",
+      "items": [
+        {
+          "title": "川普 12/4 將出席台積電亞利桑那第五期動土典禮",
+          "summary": "美聯社報導，白宮與台積電證實川普將於 12/4 前往鳳凰城，在台積電亞利桑那第五期工程動土典禮上致詞，台積電在美國的規劃投資總額達 2,650 億美元。報導指出，川普把這項投資歸功於關稅政策，但台積電是在拜登任內開始在亞利桑那建廠，並獲得《晶片法》最高 66 億美元補助。印度 ANI 則引述官方預估，新園區可帶來約 2.1 萬個工作機會。",
+          "prc": false,
+          "sources": [
+            {"outlet": "AP（經 KSL 轉載）", "time": "11/29", "url": "https://www.ksl.com/article/51648240/trump-heads-to-arizona-next-week-for-a-high-stakes-expansion-of-tsmcs-computer-chip-factories"},
+            {"outlet": "ANI", "time": "11/29", "url": "https://www.aninews.in/news/world/us/trump-to-break-ground-on-tsmc8217s-arizona-expansion-expected-to-generate-21000-jobs20261129062616"}
+          ]
+        },
+        {
+          "title": "TrendForce：記憶體價格降溫，可望減輕台灣 AI 伺服器代工廠成本",
+          "summary": "加密貨幣與科技新聞網站 Crypto Briefing 引述 TrendForce 11/25 發布的分析指出，DRAM 價格走軟可能降低鴻海、廣達、緯創、和碩與仁寶等台灣 AI 伺服器代工廠的零組件成本。報導也提到鴻海營收創新高。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Crypto Briefing", "time": "11/29", "url": "https://cryptobriefing.com/cooling-memory-prices-taiwan-ai-server-makers"}
+          ],
+          "note": "TrendForce 原始報告本次未找到；另有 TrendForce 11/11 報告預估第四季 PC DRAM 合約價仍上漲，兩者方向不同，待確認。"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "科技與產業",
+      "items": []
+    },
+    {
+      "id": "society",
+      "name": "社會、文化、觀光、運動",
+      "items": [
+        {
+          "title": "路透：選戰主打內政議題，焦點轉向 2028 年總統大選",
+          "summary": "路透指出，這次地方選舉的競選主軸以內政為主，包括用水安全與學校營養午餐，兩岸關係並非主要議題。報導認為各方注意力已轉向 2028 年總統大選，賴清德幾乎確定會爭取連任。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Reuters（經 The Korea Times 轉載）", "time": "11/29", "url": "https://www.koreatimes.co.kr/world/20261129/china-says-reunification-cannot-be-stopped-after-taiwan-election"},
+            {"outlet": "Reuters（經 U.S. News 轉載）", "time": "11/29", "url": "https://www.usnews.com/news/world/articles/2026-11-28/china-says-reunification-cannot-be-stopped-after-taiwan-election"}
+          ],
+          "local": [
+            {"outlet": "Taiwan News", "note": "以「分歧的裁決」形容選果，強調國民黨仍保有台北、新北、桃園三都。", "url": "https://www.taiwannews.com.tw/news/6482399"}
+          ]
+        },
+        {
+          "title": "國民黨面臨檢討：台中失守衝擊盧秀燕 2028 布局",
+          "summary": "南華早報分析指出，國民黨選後進入檢討期，分析人士認為黨必須修補內部裂痕、更新選戰策略，並維持與民眾黨的合作。彭博則點出，台中失守讓卸任市長盧秀燕的 2028 前景受挫，她需要向黨內與支持者重新證明自己。國民黨主席鄭麗文已承諾在各縣市與選區進行全面檢討。",
+          "prc": false,
+          "sources": [
+            {"outlet": "SCMP", "time": "11/29", "url": "https://www.scmp.com/news/china/politics/article/3376196/taiwan-elections-kmt-faces-reckoning-after-setbacks-cloud-2028-bid"},
+            {"outlet": "Bloomberg", "time": "11/29", "url": "https://www.bloomberg.com/graphics/2026-taiwan-local-election-results/"}
+          ],
+          "local": [
+            {"outlet": "Taipei Times", "note": "報導國民黨領導層因台中敗選受到衝擊。", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868625"},
+            {"outlet": "中央社 Focus Taiwan", "note": "著重賴清德稱民主是贏家、鄭麗文承諾檢討。", "url": "https://focustaiwan.tw/politics/202611290002"}
+          ],
+          "note": "SCMP 為付費內容，只看得到標題與導言。"
+        },
+        {
+          "title": "蔣萬安承諾做滿四年任期",
+          "summary": "路透報導，連任台北市長的蔣萬安被普遍視為未來可能的總統人選，但他並未表示有意參選 2028 年總統。台北時報 11/30 報導，蔣萬安承諾做滿第二任四年任期。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Reuters（經 U.S. News 轉載）", "time": "11/29", "url": "https://www.usnews.com/news/world/articles/2026-11-28/china-says-reunification-cannot-be-stopped-after-taiwan-election"},
+            {"outlet": "Taipei Times", "time": "11/30", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868626"}
+          ]
+        },
+        {
+          "title": "雲林、花蓮等 3 名小差距落選人申請驗票",
+          "summary": "中央社報導，3 名以些微差距落敗的候選人將申請重新計票。雲林縣長選舉民進黨劉建國以 173 票之差勝出，國民黨張嘉郡 11/29 凌晨赴雲林地方法院繳交逾新台幣 100 萬元保證金聲請全面驗票，理由包括中選會公告與陣營紀錄有出入、無效票逾 8,000 張。依法驗票須在 20 天內完成。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社 Focus Taiwan", "time": "11/29", "url": "https://focustaiwan.tw/politics/202611290014"},
+            {"outlet": "中央社 Focus Taiwan", "time": "11/29", "url": "https://focustaiwan.tw/politics/202611290001"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導；花蓮及第 3 名申請人的細節待確認。"
+        },
+        {
+          "title": "雲林封存 638 個票匭，2 本選舉人名冊與 3 袋剩餘選票下落不明",
+          "summary": "雲林縣選委會 11/29 完成 638 個票匭封存，但仍有 2 本選舉人名冊與 3 袋未使用選票尚未找到。縣選委會認為可能是工作人員誤放，後續將等待司法調查。",
+          "prc": false,
+          "sources": [
+            {"outlet": "urgent.news", "time": "11/29", "url": "https://urgent.news/2026/11/29/638-2-3"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導（urgent.news 為台灣新聞英文彙整網站）。"
+        },
+        {
+          "title": "台北人口持續外移，士林區減少最多",
+          "summary": "台北時報頭版報導，台北市人口持續流失，士林區減少最多，板橋、大安、內湖也有明顯減少；其中板橋一年減少 2,927 人。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Taipei Times", "time": "11/30", "url": "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868614"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導；板橋屬新北市，原文統計範圍待確認。"
+        },
+        {
+          "title": "地方議會：民進黨議員席次增加，民眾黨當選人分布更廣",
+          "summary": "台北時報整理指出，民進黨這次在各縣市議會的席次增加，民眾黨當選人的分布也比上屆更廣。國民黨仍是全國地方議會最大黨，拿下 344 席，民進黨 309 席。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Taipei Times", "time": "11/30", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868627"},
+            {"outlet": "Taipei Times", "time": "11/30", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868628"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導；344 席與 309 席數字引自中央社 Focus Taiwan 11/29 報導。"
+        }
+      ]
+    }
+  ],
+  "search_notes": {
+    "not_found": [
+      "科技與產業：本時段未找到可確認日期的國際報導（美光台灣罷工、Nvidia 暫停東南亞出貨等新聞發布於本時段之前）",
+      "經濟財經：主計總處上修 2026 年 GDP、景氣燈號連 11 紅等報導發布於 11/27，早於本時段，未收錄；11/30 台股開盤實際走勢截至執行時尚無報導",
+      "新華社、環球時報：未找到針對本次選果的新稿（國台辦說法經路透等轉述）",
+      "BBC、NYT、WSJ、FT、The Guardian、The Economist、AP 原文：未找到本時段的獨立選後報導",
+      "Kyodo、Yonhap、Straits Times：未找到本時段可確認的原文",
+      "DW、France 24、Le Monde：德文、法文搜尋都未找到本次選舉後續報導",
+      "美國國務院：未找到對選舉結果的正式聲明",
+      "本次執行環境無法直接開啟新聞網站原文（focustaiwan.tw、aljazeera.com、taipeitimes.com、koreatimes.co.kr 等連線遭拒），內容依搜尋結果摘要整理，發布時間只能標到日期"
+    ],
+    "paywalled": [
+      "Bloomberg〈Taiwan Election Results: DPP Wins Deal Setback to Xi's Unification Ambitions〉：只看得到標題與導言",
+      "SCMP〈Taiwan elections: KMT faces reckoning after setbacks cloud 2028 bid〉：只看得到標題與導言",
+      "Nikkei Asia〈China responds to Taiwan election with new call for 'reunification'〉：只看得到標題與導言",
+      "日本經濟新聞選後分析稿：只看得到標題"
+    ]
+  }
+}
