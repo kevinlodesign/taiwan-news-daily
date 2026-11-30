@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-01",
+  "window": "2026-11-30 06:00 – 2026-12-01 05:00（台北時間）",
+  "highlights": [
+    "選後第二天，中國海警宣布在台灣東部海域「常態化執法巡查」，海委會與陸委會強烈反駁並強調主權；同日國台辦主任宋濤在北京會見國民黨副主席張榮恭，表態要加強與國民黨等政黨交流。",
+    "選後首個交易日台股大漲 1,811 點（4.61%），重回 41,000 點，為史上第四大單日漲點；外資終止連 10 賣，但 11 月全月仍賣超逾 1 兆元，新台幣全月貶值 4.68 角。",
+    "法新社等報導，巴布亞紐幾內亞總理馬拉佩公開表示，關閉台灣駐處是為了換取中國在聯合國安理會的支持；美國方面，台積電 ADR 在川普 12/4 赴亞利桑那廠動土前走高。"
+  ],
+  "categories": [
+    {
+      "id": "security",
+      "name": "兩岸與軍事安全",
+      "items": [
+        {
+          "title": "選後兩天中國海警巡台灣東部海域，台灣譴責違反國際法",
+          "summary": "路透報導，中國海警 11/30 宣布在台灣以東海域進行「常態化」執法巡查，台灣海洋委員會回應，只有中華民國（台灣）對台灣東部海域享有主權權利與管轄權。陸委會則點出此舉發生在地方選舉後僅兩天。報導指出，兩艘海警船分別位於綠島以東約 186 浬、蘭嶼以東約 53 浬；中國自 6 月起加強在台灣東岸的海警巡查，目前已公開至少 7 次。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {"outlet": "Reuters（經 Honolulu Star-Advertiser 轉載）", "time": "11/30", "url": "https://staradvertiser.com/2026/11/30/breaking-news/taiwan-condemns-post-election-chinese-coast-guard-patrol"},
+            {"outlet": "Reuters（經 ThePrint 轉載）", "time": "11/30", "url": "https://theprint.in/world/taiwan-condemns-post-election-chinese-coast-guard-patrol/3113127/"},
+            {"outlet": "Reuters（經 MarketScreener 轉載）", "time": "11/30", "url": "https://www.marketscreener.com/news/china-says-it-conducts-routine-law-enforcement-patrols-in-the-waters-east-of-taiwan-ce7851dedb8df02d"},
+            {"outlet": "VOA 中文", "time": "11/30", "url": "https://www.voachinese.com/a/taiwan-condemns-post-election-china-s-coastal-patrol-20261130/8229396.html"}
+          ],
+          "local": [
+            {"outlet": "中央社 Focus Taiwan", "note": "以「政府重申主權」為標題，著重台灣政府的正式回應，較少著墨中國東部巡查的背景與次數。", "url": "https://focustaiwan.tw/politics/202611300017"}
+          ]
+        },
+        {
+          "title": "【中方說法】新華社、環球時報：海警在台灣東部及金門周邊屬依法常態巡查",
+          "summary": "新華社報導，中國海警發言人稱 11/30 派艦艇編隊在「中國台灣島以東海域」依法常態化巡查，並將此行動定調為維護漁民權益與海上秩序，重申台澎金馬都是中國一部分。環球時報同日引述福建海警說法，稱自 11 月初以來持續在金門附近海域進行例行執法巡查。台灣方面對此說法的反駁見上一則。",
+          "prc": true,
+          "sources": [
+            {"outlet": "新華社", "time": "11/30", "url": "https://english.news.cn/20261130/907228fca6b340ddbfd3a5f62cd6ad8a/c.html"},
+            {"outlet": "環球時報", "time": "11/30", "url": "https://www.globaltimes.cn/page/202611/1375350.shtml"}
+          ]
+        },
+        {
+          "title": "國台辦主任宋濤會見國民黨副主席張榮恭，稱將加強與台灣政黨交流",
+          "summary": "彭博報導，國台辦主任宋濤 11/30 在北京會見國民黨副主席張榮恭，表示北京將加強與包括國民黨在內的台灣政黨、團體和個人的溝通交流。宋濤強調，交流的基礎是堅持「九二共識」、反對「台獨」。彭博將此解讀為北京在民進黨地方選舉斬獲、統一盤算受挫後，轉而爭取與在野黨拉近關係。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {"outlet": "Bloomberg", "time": "11/30", "url": "https://www.bloomberg.com/news/articles/2026-11-30/china-seeks-closer-ties-with-taiwan-opposition-after-election"},
+            {"outlet": "News Minimalist（彙整網站）", "time": "11/30", "url": "https://www.newsminimalist.com/articles/taiwans-kmt-vice-chairman-meets-beijing-official-after-local-elections-ab322bf4"}
+          ]
+        },
+        {
+          "title": "學者：北京選後可能調整手法，但對台政策不變",
+          "summary": "自由亞洲電台分析指出，這次地方選舉對北京傳達的訊號好壞參半，受訪的中國評論人士認為，無論選舉結果如何，北京的長期對台戰略都不會改變。台北時報 12/1 引述國內學者看法，認為北京可能在選後調整統戰手法與交流對象，但不會改變政策方向。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Radio Free Asia", "time": "11/30", "url": "https://www.rfa.org/english/china/2026/11/30/taiwan-local-election-mixed-signals-china/"}
+          ],
+          "local": [
+            {"outlet": "Taipei Times", "note": "以台灣學者觀點為主，聚焦北京可能調整交流對象與手法。", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/01/2003868679"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diplomacy",
+      "name": "國際外交",
+      "items": [
+        {
+          "title": "巴紐總理馬拉佩：關閉台灣駐處是為換取中國在安理會的支持",
+          "summary": "法新社報導，巴布亞紐幾內亞總理馬拉佩在雪梨一場會議上表示，關閉台灣在巴紐的代表處，是為了在聯合國安理會爭取中國支持，背景是巴紐國會預計 12/2 表決是否批准布干維爾獨立公投結果。他並提到曾在深圳當面向習近平表態。報導指出，目前沒有證據顯示中國已同意在安理會支持巴紐。",
+          "prc": false,
+          "sources": [
+            {"outlet": "AFP（經 Daily Tribune 轉載）", "time": "11/30", "url": "https://tribune.net.ph/2026/11/30/taiwan-office-in-png-shut"},
+            {"outlet": "Nikkei Asia", "time": "11/30", "url": "https://asia.nikkei.com/politics/international-relations/papua-new-guinea-traded-taiwan-for-china-s-support-on-bougainville-marape"},
+            {"outlet": "The China-Global South Project", "time": "11/30", "url": "https://chinaglobalsouth.com/2026/11/29/papua-new-guinea-taiwan-office-china-bougainville/"}
+          ],
+          "local": [
+            {"outlet": "Taipei Times／自由時報", "note": "12/1 頭版刊出，並轉載於自由時報電子報。", "url": "https://www.taipeitimes.com/News/front/archives/2026/12/01/2003868668"}
+          ]
+        },
+        {
+          "title": "曾因台灣發言爭議威脅高市早苗的中國駐大阪總領事薛劍離任",
+          "summary": "日本時報報導，中國駐大阪總領事薛劍任期屆滿離開日本；他去年因高市早苗首相有關「台灣有事」的國會答詢，在社群媒體發文，被認為在威脅高市。薛劍在告別貼文中承認中日關係處境困難。報導指出，中日關係自高市發言後跌至戰後罕見低點，北京至今仍要求日方撤回該發言。",
+          "prc": false,
+          "sources": [
+            {"outlet": "The Japan Times", "time": "11/30", "url": "https://www.japantimes.co.jp/news/2026/11/30/japan/politics/china-osaka-consul-general-leaves-japan/"},
+            {"outlet": "Japan Today", "time": "11/30", "url": "https://japantoday.com/category/politics/urgent-china's-osaka-envoy-who-made-apparent-takaichi-threat-returns-home"}
+          ]
+        },
+        {
+          "title": "台印直航睽違六年復航，印度駐台代表：可帶動雙邊交流",
+          "summary": "中央社報導，印度駐台代表 11/30 在酒會上表示，台灣與印度直航在中斷約六年後恢復，將進一步深化雙方經濟與人員交流。他形容航線不只是交通工具，更能拉近兩地人民。中華航空過去曾經營台北－德里航線，疫情時停飛；這次營運的航空公司待確認。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社 Focus Taiwan", "time": "11/30", "url": "https://focustaiwan.tw/politics/202611300014"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "經濟財經",
+      "items": [
+        {
+          "title": "選後首個交易日台股大漲 1,811 點，重回 41,000 點",
+          "summary": "台股加權指數 11/30 收在 41,119.55 點，上漲 1,811.47 點（4.61%），重新站上 4 萬點，是史上第四大單日漲點，台積電單日大漲 100 元。日文媒體指出，尾盤受到 MSCI 指數調整的大額交易影響，韓股、日股等亞洲股市也同步上漲。台股 11 月下旬曾因 AI 相關持股遭拋售而單週重挫，金管會隨後擴大限制放空。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社日文版 フォーカス台湾", "time": "11/30", "url": "https://japan.focustaiwan.tw/economy/202611300005"},
+            {"outlet": "みんかぶ FX", "time": "11/30 18:29", "url": "https://fx.minkabu.jp/news/385755"},
+            {"outlet": "ad-hoc-news", "time": "11/30", "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/taiwan-weighted-closes-4-61-prozent-higher-at-41-119-55/70569125"}
+          ]
+        },
+        {
+          "title": "外資終止連 10 賣，但 11 月賣超逾 1 兆元；新台幣全月貶 4.68 角",
+          "summary": "外資 11/30 反手買超台股約 342.86 億元，終止連續 10 個交易日賣超，三大法人合計買超約 528.81 億元；不過 11 月全月外資仍賣超約 1 兆 873 億元，為今年單月最大。新台幣當天盤中一度跌破 33 元，終場收 32.946 元，全月貶值 4.68 角。央行表示，貶值主因是國際美元走強、全球科技股修正與外資匯出，並非台美利差。",
+          "prc": false,
+          "sources": [
+            {"outlet": "BigGo Finance（英文彙整）", "time": "11/30", "url": "https://finance.biggo.com/news/54936a1c-5295-4376-aa62-7e1243186cec"}
+          ],
+          "local": [
+            {"outlet": "中時新聞網", "note": "強調外資終止連賣，但月賣超破兆。", "url": "https://www.chinatimes.com/realtimenews/20261130003092-260410"},
+            {"outlet": "Newtalk 新聞", "note": "著重央行對新台幣貶值原因的說明，並重申沒有特定防守價位。", "url": "https://newtalk.tw/news/view/2026-11-30/1074658"},
+            {"outlet": "中央社（經華視轉載）", "note": "三大法人買賣超數字。", "url": "https://news.cts.com.tw/cna/money/202611/202611303106812.html"}
+          ],
+          "note": "本則數字主要依台灣媒體報導，國際媒體僅見彙整網站轉述"
+        },
+        {
+          "title": "AI 熱潮推升，2025 年受僱員工年薪中位數創新高",
+          "summary": "台北時報 12/1 頭版報導，主計總處公布的資料顯示，受 AI 相關產業帶動，2025 年台灣全時受僱員工年薪中位數創下歷史新高。確切金額與增幅待確認。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Taipei Times", "time": "12/01", "url": "https://www.taipeitimes.com/News/front/archives/2026/12/01/2003868645"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    },
+    {
+      "id": "semiconductor",
+      "name": "半導體與供應鏈",
+      "items": [
+        {
+          "title": "川普 12/4 赴台積電亞利桑那動土前，台積電 ADR 盤前走高",
+          "summary": "Benzinga 報導，台積電 ADR 11/30 美股盤前上漲約 3.4%，報約 365.5 美元，市場焦點是川普預定 12/4 出席台積電亞利桑那第五期（南園區）動土典禮，以及半導體股整體反彈。台積電在美國的承諾投資總額已達 2,650 億美元。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {"outlet": "Benzinga", "time": "11/30", "url": "https://www.benzinga.com/markets/tech/26/11/63697148/why-tsmc-stock-is-climbing-today-ahead-of-trumps-arizona-plant-visit"},
+            {"outlet": "KuCoin News", "time": "11/30", "url": "https://www.kucoin.com/news/flash/tsmc-stock-rises-ahead-of-trump-s-arizona-plant-visit"}
+          ]
+        },
+        {
+          "title": "技嘉：在上海被發現的 Nvidia 管制晶片伺服器，序號追溯至馬來西亞客戶",
+          "summary": "菲律賓 BusinessWorld 報導，台灣伺服器廠技嘉 11/30 表示，已追查據報在上海出現、搭載受美國出口管制 Nvidia 晶片的伺服器序號，來源指向一家馬來西亞客戶。報導指出，一套搭載 72 顆 Nvidia Blackwell 晶片的技嘉系統，據稱裝設在上海一處資料中心。此事凸顯 AI 伺服器經第三地轉運的出口管制漏洞。",
+          "prc": false,
+          "sources": [
+            {"outlet": "BusinessWorld", "time": "11/30", "url": "https://bworldonline.com/technology/2026/11/30/797539/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/"}
+          ]
+        },
+        {
+          "title": "中華精測看好 AI 晶片測試需求，擴充產能",
+          "summary": "台北時報 12/1 報導，晶片測試介面廠中華精測（CHPT）因 AI 晶片測試需求強勁，計畫擴充產能。具體投資金額與時程待確認。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Taipei Times", "time": "12/01", "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/01/2003868648"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "科技與產業",
+      "items": []
+    },
+    {
+      "id": "society",
+      "name": "社會、文化、觀光、運動",
+      "items": [
+        {
+          "title": "網傳開票前先分類選票，中選會：不得預先分票",
+          "summary": "台北時報報導，地方選舉後網路流傳影片，顯示部分開票所工作人員疑似在唱票前先將選票分類，國民黨立委對計票程序提出質疑。中選會說明，開票時不得預先分票，並解釋相關作業規定。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Taipei Times", "time": "12/01", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/01/2003868681"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "幼兒園視力檢查補助擴大",
+          "summary": "台北時報報導，政府擴大幼兒園學童視力檢查的補助範圍。適用年齡與補助金額待確認。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Taipei Times", "time": "12/01", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/01/2003868685"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    }
+  ],
+  "search_notes": {
+    "not_found": [
+      "科技與產業：本時段未找到可確認日期的國際報導（Acronis 揭露 BOSSAI AI 代理攻擊、台灣海上無人機採購等報導發布於 11 月上中旬，早於本時段）",
+      "AP、BBC、NYT、WSJ、FT、The Guardian、The Economist：未找到本時段的台灣相關原文報導",
+      "Kyodo、Yonhap、Straits Times、NHK：未找到本時段可確認的原文（宋濤會見張榮恭一事據悉有共同社日文報導，但未取得原文連結）",
+      "DW、France 24、Le Monde：德文、法文搜尋都未找到本時段的台灣報導",
+      "國防部 11/30–12/1 共機共艦動態：未找到本時段的報導",
+      "本次執行環境無法直接開啟新聞網站原文（bloomberg.com、benzinga.com、marketscreener.com、staradvertiser.com 等連線遭拒），內容依搜尋結果摘要整理，發布時間大多只能標到日期"
+    ],
+    "paywalled": [
+      "Bloomberg〈China Seeks Closer Ties With Taiwan Opposition After Election〉：只看得到標題與導言",
+      "Nikkei Asia〈Papua New Guinea traded Taiwan for China's support on Bougainville: Marape〉：只看得到標題"
+    ]
+  }
+}
