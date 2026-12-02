@@ -1,0 +1,386 @@
+{
+  "date": "2026-12-03",
+  "window": "2026-12-02 06:00 – 2026-12-03 05:00（台北時間）",
+  "highlights": [
+    "路透報導，美國國務院恭賀台灣完成地方選舉、否認干預指控，並呼籲北京停止對台的軍事、外交與經濟施壓；賴清德表示明年將擴大台美合作。",
+    "日經調查指出，輝達要求伺服器供應商暫停出貨以符合美國新規，十大 AI 伺服器廠有九家前三季自由現金流為負；台股 12/2 開高走低，收跌 288 點至 41,252 點。",
+    "國台辦 12/2 記者會批評台積電傳出赴美國德州設廠是在掏空台灣產業，並稱國共交流仍然重要；白宮證實川普 12/4 將出席台積電亞利桑那新廠動土。"
+  ],
+  "categories": [
+    {
+      "id": "security",
+      "name": "兩岸與軍事安全",
+      "items": [
+        {
+          "title": "【中方說法】國台辦 12/2 記者會：「要和平、要發展」是島內主流民意，國共交流仍重要",
+          "summary": "國台辦發言人朱鳳蓮在 12/2 例行記者會上回應日本《朝日新聞》記者提問，稱「要和平、要發展、要交流、要合作」才是島內主流民意，沒有直接評論選舉結果是否反映民意。她表示，陸方願在「九二共識、反對台獨」基礎上與台灣各政黨、團體和縣市交流，國共交流仍然重要。",
+          "prc": true,
+          "sources": [
+            {
+              "outlet": "國務院台灣事務辦公室（官方發布會實錄）",
+              "time": "12/2",
+              "url": "https://www.gwytb.gov.cn/xwdt/xwfb/xwfbh/202612/t20261202_12827845.htm"
+            },
+            {
+              "outlet": "新浪新聞（轉載中方報導）",
+              "time": "12/2",
+              "url": "https://k.sina.cn/article_1893892941_70e2834d020025ddc.html"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社（經聯合新聞網轉載）",
+              "note": "以「國台辦記者會聚焦九合一選舉」為題，重點放在陸方稱國共交流仍重要。",
+              "url": "https://money.udn.com/money/story/5603/9915581"
+            }
+          ]
+        },
+        {
+          "title": "New Bloom 分析：金門縣長當選人選後兩天赴京，陸委會提醒注意國安",
+          "summary": "台灣英文評論刊物 New Bloom 分析，金門縣長當選人陳玉珍在選後兩天隨國民黨副主席張榮恭赴北京會見國台辦主任宋濤，她過去支持多項加強金門與中國連結的措施，上任後的施政方向仍待觀察。陸委會主委邱垂正提醒，參與兩岸交流者應顧及國家安全、國際觀感和民意。",
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "New Bloom Magazine",
+              "time": "12/2",
+              "url": "https://newbloommag.net/2026/12/02/kinmen-chen-china-visit-election/"
+            },
+            {
+              "outlet": "Radio Taiwan International（中央廣播電臺英文網）",
+              "time": "12/2",
+              "url": "https://rti.org.tw/en/news?pid=1054900&uid=3"
+            }
+          ]
+        },
+        {
+          "title": "英國智庫 RUSI 評論：地方選舉結果讓北京的統一說法更難成立",
+          "summary": "根據台北時報報導，倫敦安全智庫皇家聯合軍事研究所（RUSI）研究員 Philip Shetler-Jones 撰文指出，民進黨在地方選舉的斬獲，讓北京「統一」的說法顯得不切實際，也讓北京防止兩岸長期分離的目標更加複雜。文章認為，國民黨持續失利對北京而言並非好消息。",
+          "sources": [
+            {
+              "outlet": "RUSI（經 Taipei Times 轉述）",
+              "time": "12/3",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/03/2003868802"
+            }
+          ],
+          "note": "RUSI 原文未直接開啟，內容依台北時報轉述整理。"
+        }
+      ]
+    },
+    {
+      "id": "diplomacy",
+      "name": "國際外交",
+      "items": [
+        {
+          "title": "美國務院恭賀台灣地方選舉、駁斥干預說，呼籲北京停止施壓",
+          "summary": "路透報導，美國國務院恭賀台灣 11/28 完成地方選舉，表示會與選民選出的人合作，並稱中國官媒指控美國干預選舉是錯誤的。國務院強調台灣人民應能免於中國恫嚇行使民主權利，呼籲北京停止對台軍事、外交與經濟施壓，並與台灣民選領導人對話。",
+          "sources": [
+            {
+              "outlet": "Reuters（經 Yahoo News 轉載）",
+              "time": "12/2 07:34",
+              "url": "https://www.yahoo.com/news/articles/us-says-taiwan-must-able-233413360.html"
+            },
+            {
+              "outlet": "Reuters（經 Nikkei Asia 轉載）",
+              "time": "12/2",
+              "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/us-says-taiwan-must-be-able-to-exercise-democracy-free-from-chinese-coercion"
+            },
+            {
+              "outlet": "Reuters（經 BusinessWorld 轉載）",
+              "time": "12/2",
+              "url": "https://bworldonline.com/world/2026/12/02/798177/us-says-taiwan-must-be-able-to-exercise-its-democracy-free-from-chinese-intimidation/"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "Taipei Times（自由時報英文版）",
+              "note": "12/3 頭版另補充賴清德 12/1 晚間表示，明年將擴大台美合作並持續強化國防韌性。",
+              "url": "https://www.taipeitimes.com/News/front/archives/2026/12/03/2003868787"
+            },
+            {
+              "outlet": "Taipei Times（自由時報英文版）",
+              "note": "12/2 報導外交部回應，同樣呼籲北京停止對台施壓。",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/02/2003868756"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "經濟財經",
+      "items": [
+        {
+          "title": "台股開高走低收跌 288 點，台積電逆勢上漲，日韓股市續漲",
+          "summary": "日經報導，台股 12/2 一度大漲超過千點，但 AI 相關股出現獲利了結賣壓，終場下跌 288.03 點（0.69%）收 41,252.01 點，結束四日漲勢；台積電逆勢收漲。日本財經網站 Minkabu 指出，市場消化黃仁勳國會證詞相關報導後，台股午盤翻黑；同日日經指數與韓國 KOSPI 都連續第五天上漲。",
+          "sources": [
+            {
+              "outlet": "日本經濟新聞",
+              "time": "12/2",
+              "url": "https://www.nikkei.com/article/DGXZQOFL025DW0S6A201C2000000/"
+            },
+            {
+              "outlet": "Minkabu（みんかぶ）",
+              "time": "12/2 12:35",
+              "url": "https://fx.minkabu.jp/news/385973"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社",
+              "note": "收盤報導；三大法人合計賣超 10.6 億元，其中外資結束連兩日買超、小幅賣超。",
+              "url": "https://www.cna.com.tw/news/afe/202612020191.aspx"
+            },
+            {
+              "outlet": "中央社",
+              "note": "台股收盤報導：跌 288.03 點。",
+              "url": "https://www.cna.com.tw/news/afe/202612020152.aspx"
+            }
+          ]
+        },
+        {
+          "title": "新台幣盤中貶破 33 元，收盤貶 4.8 分至 32.991 元",
+          "summary": "美元指數走強、亞洲貨幣普遍走弱，新台幣兌美元 12/2 盤中一度貶到 33.05 元。聯合新聞網報導，尾盤在央行調節與出口商賣匯下回穩，終場收 32.991 元，貶 4.8 分。",
+          "sources": [
+            {
+              "outlet": "中央社",
+              "time": "12/2",
+              "url": "https://www.cna.com.tw/news/afe/202612020211.aspx"
+            },
+            {
+              "outlet": "聯合新聞網",
+              "time": "12/2",
+              "url": "https://udn.com/news/story/7239/9916282"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    },
+    {
+      "id": "semiconductor",
+      "name": "半導體與供應鏈",
+      "items": [
+        {
+          "title": "日經：輝達要求伺服器供應商暫停出貨，台灣 AI 伺服器廠現金流吃緊",
+          "summary": "日經亞洲取得的文件與電子郵件顯示，輝達上週要求伺服器供應商立即暫停出貨，以符合美國最新出口規定。日經檢視 10 家主要 AI 伺服器廠，發現有 9 家前三季累計自由現金流為負，只有廣達維持正數，鴻海、美超微與緯創缺口最大，各廠第三季庫存都創新高。",
+          "sources": [
+            {
+              "outlet": "Nikkei Asia（經 Taiwan News 轉述）",
+              "time": "12/2",
+              "url": "https://www.taiwannews.com.tw/news/6483578"
+            },
+            {
+              "outlet": "Nikkei Asia（經 Gizbot 轉述）",
+              "time": "12/2",
+              "url": "https://www.gizbot.com/news/nvidia-ai-server-shipments-halted-as-new-us-export-rules-hit-supply-chain-130017.html"
+            }
+          ],
+          "note": "日經亞洲原文未出現在搜尋結果，內容依轉述媒體整理；暫停出貨的範圍與期間待確認。"
+        },
+        {
+          "title": "輝達宣布擴大美國製造，台積電、鴻海、緯創都在名單",
+          "summary": "輝達宣布與台積電、鴻海、緯創等夥伴擴大在美國生產運算系統與零組件。輝達表示，緯創德州廠已創造超過 500 個工作，鴻海將在休士頓依輝達 DSX POD 參考設計生產模組化 AI 工廠貨櫃，預計 2027 年初開始交貨。",
+          "sources": [
+            {
+              "outlet": "NVIDIA Newsroom",
+              "time": "12/2",
+              "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers"
+            },
+            {
+              "outlet": "Stock Titan",
+              "time": "12/2",
+              "url": "https://www.stocktitan.net/news/NVDA/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-8ql20alkbmqo.html"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "note": "強調台灣廠商在輝達美國供應鏈中的角色。",
+              "url": "https://focustaiwan.tw/business/202612020005"
+            },
+            {
+              "outlet": "Taipei Times（自由時報英文版）",
+              "note": "補充台積電亞利桑那三座廠預計帶來約 6,000 個直接製造業工作。",
+              "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/03/2003868770"
+            }
+          ]
+        },
+        {
+          "title": "川普 12/4 將出席台積電亞利桑那第五期擴廠動土，黃仁勳是否同行未定",
+          "summary": "白宮證實川普將出席 12/4 在鳳凰城舉行的台積電亞利桑那第五期擴廠暨南園區動土典禮，台積電董事長魏哲家預計出席。多家美國媒體報導，川普與輝達執行長黃仁勳考慮同台，但要看黃仁勳週四參議院公開聽證的情況，目前尚未定案。",
+          "sources": [
+            {
+              "outlet": "MS NOW",
+              "time": "12/2（時間待確認）",
+              "url": "https://www.ms.now/news/trump-huang-nividia-chips-china-semiconductor-spy"
+            },
+            {
+              "outlet": "Fox Business",
+              "time": "12/2（時間待確認）",
+              "url": "https://www.foxbusiness.com/politics/trump-break-ground-massive-arizona-chip-plant-expansion-expected-support-21000-jobs"
+            },
+            {
+              "outlet": "Roll Call",
+              "time": "12/2",
+              "url": "http://www.rollcall.com/2026/12/02/trump-barrels-into-december-with-same-aggressive-messaging"
+            }
+          ],
+          "note": "搜尋結果只能確認報導日期，確切發布時間待確認。"
+        },
+        {
+          "title": "【中方說法】國台辦批台積電赴德州設廠：台灣半導體產業遭「掏空」",
+          "summary": "針對台積電傳出擬在美國德州投資 226 億美元建廠，國台辦發言人朱鳳蓮在 12/2 記者會表示，台灣產業外移的擔憂正在成真，並指民進黨當局「跪美賣台」。依台積電向德州主計長辦公室提交的申請文件，該廠規劃生產 2 奈米晶片，預計 2027 年動工、2031 年完工。",
+          "prc": true,
+          "sources": [
+            {
+              "outlet": "科技日報（經搜狐轉載）",
+              "time": "12/2",
+              "url": "https://sohu.com/a/1109256071_122014422"
+            },
+            {
+              "outlet": "Matrix News",
+              "time": "12/2",
+              "url": "https://web.matrixnews.in/news/wfw4xtqg4wjkc/china-says-tsmcs-reported-texas-plan-could-weaken-taiwans-chip-industry"
+            },
+            {
+              "outlet": "Manufacturing Dive（德州設廠申請背景）",
+              "time": "11 月下旬",
+              "url": "https://www.manufacturingdive.com/news/tsmc-proposes-226b-advanced-wafer-fab-texas-AI-semiconductors/875671/"
+            }
+          ],
+          "note": "Manufacturing Dive 為背景資料，發布於時間範圍之前。"
+        },
+        {
+          "title": "黃仁勳國會作證後續：美司法部對輝達發傳票，輝達為證人非調查對象",
+          "summary": "ABC News 等美國媒體報導，美國司法部在涉及新加坡 Megaspeed 的 AI 晶片走私調查中對輝達發出傳票，司法部長 Todd Blanche 表示輝達目前不是調查對象且充分配合。NPR 則訪問黃仁勳傳記作者，談這次國會作證；國會表示證詞逐字稿預計下週公布。",
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "ABC News",
+              "time": "12/2",
+              "url": "https://abcnews.com/Politics/nvidia-subpoenaed-justice-department-part-investigation-alleged-china/story?id=138602407"
+            },
+            {
+              "outlet": "Rolling Out",
+              "time": "12/2",
+              "url": "https://rollingout.com/2026/12/02/nvidia-subpoenaed-doj-ai-chip-probe/"
+            },
+            {
+              "outlet": "NPR（經 KUNR 轉載）",
+              "time": "12/2",
+              "url": "https://www.kunr.org/npr-news/2026-12-02/jensen-huangs-biographer-weighs-in-on-the-nvidia-ceos-house-testimony"
+            },
+            {
+              "outlet": "Crowdfund Insider",
+              "time": "12/2",
+              "url": "https://www.crowdfundinsider.com/2026/12/326847-jensen-huang-congressional-hearing-transcription-expected-next-week-unfortunately-for-national-security-jensen-huang-has-been-very-naive/"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社",
+              "note": "國際版以「美司法部向輝達發出傳票、要求協助晶片走私調查」為題報導。",
+              "url": "https://www.cna.com.tw/list/aopl.aspx"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "科技與產業",
+      "items": [
+        {
+          "title": "日本台灣交流協會官網遭入侵，約 5 萬筆個資外洩",
+          "summary": "NHK 報導，日本對台窗口機構日本台灣交流協會 12/2 宣布，官網遭不正當存取，約 5 萬筆個資外洩，對象是透過官網使用圖書館服務及利用詢問表單的人。協會 11/17 察覺入侵後已停止網站與伺服器，外洩資料可能包含身分證、居留證或護照號碼；目前未發現盜用，協會將個別通知當事人。",
+          "sources": [
+            {
+              "outlet": "NHK",
+              "time": "12/2",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261202de85330"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社 Focus Taiwan 日文版",
+              "note": "提醒民眾注意偽冒信件與釣魚郵件。",
+              "url": "https://japan.focustaiwan.tw/society/202612020002"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "社會、文化、觀光、運動",
+      "items": [
+        {
+          "title": "國民黨主席鄭麗文為選舉失利道歉，表示將帶領黨迎戰 2028",
+          "summary": "中央社英文網報導，國民黨主席鄭麗文 12/2 為地方選舉失利道歉，但表示會繼續帶領黨迎接 2028 年大選。風傳媒英文版報導，鄭麗文已退回秘書長李乾龍的請辭，理由是即將到來的立委補選。",
+          "sources": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/2",
+              "url": "https://focustaiwan.tw/politics/202612020022"
+            },
+            {
+              "outlet": "Storm Media（風傳媒英文版）",
+              "time": "12/2",
+              "url": "https://world.storm.mg/articles/1186429"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "台北 12 月可能連三天高溫超過 30 度，為 8 年來首見",
+          "summary": "氣象署預估未來一週氣溫偏高，台北 12/5 至 12/7 白天高溫可能連續三天超過攝氏 30 度，上次 12 月出現這種情況是 2018 年。8 日至 9 日鋒面通過後氣溫才會下降。",
+          "sources": [
+            {
+              "outlet": "中央社",
+              "time": "12/2",
+              "url": "https://www.cna.com.tw/news/ahel/202612020272.aspx"
+            },
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/2",
+              "url": "https://focustaiwan.tw/society/202612020023"
+            },
+            {
+              "outlet": "Taipei Times（自由時報英文版）",
+              "time": "12/3",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/03/2003868807"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "宜蘭外海規模 4.5 地震，宜蘭最大震度 4 級",
+          "summary": "氣象署表示，12/2 中午 12:32 宜蘭外海發生芮氏規模 4.5 地震，震央在宜蘭縣政府南南東方 38.8 公里，深度 15.9 公里。宜蘭最大震度 4 級，沒有災情報告。",
+          "sources": [
+            {
+              "outlet": "Taiwan News",
+              "time": "12/2 12:32 後",
+              "url": "https://www.taiwannews.com.tw/news/6483620"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導；「沒有災情報告」依搜尋摘要，待確認。"
+        }
+      ]
+    }
+  ],
+  "search_notes": {
+    "not_found": [
+      "AP、AFP、BBC、WSJ、FT、The Guardian、The Economist：未找到本時段的台灣相關原文報導",
+      "Kyodo、Asahi、Yonhap、SCMP、Straits Times：未找到本時段可確認日期的台灣報導（朝日新聞記者在國台辦記者會提問，見兩岸類）",
+      "DW、France 24、Le Monde、Al Jazeera：德文、法文、英文搜尋都未找到本時段的台灣報導",
+      "新華社、環球時報：未找到本時段原文連結，中方說法改用國台辦官網與中國媒體轉載",
+      "國防部 12/2 共機共艦動態：未找到可確認的國際媒體報導",
+      "立陶宛威脅撤銷台灣代表處法律地位：最新報導停在 11/26–27，本時段無新進展",
+      "本次執行環境無法直接開啟多數新聞網站原文（voanews.com、internazionale.it、riotimesonline.com 等連線遭拒），內容依搜尋結果摘要整理，發布時間大多只能標到日期"
+    ],
+    "paywalled": [
+      "NYT〈Nvidia 忽視晶片走私警訊〉調查報導：12/1（美東時間）發布，早於本時段且未開啟原文，未單獨收錄",
+      "日經〈台湾有事なら邦人退避難しく 在庫3週間のLNGに途絶リスク〉：會員限定，發布日期無法確認，未收錄"
+    ]
+  }
+}
