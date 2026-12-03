@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-04",
+  "window": "2026-12-03 06:00 – 2026-12-04 05:00（台北時間）",
+  "highlights": [
+    "黃仁勳在美國參院銀行委員會接受兩黨猛烈質詢，承認有晶片遭走私進中國；委員會授權傳喚商務部長盧特尼克，川普則將於美東 12/4 出席台積電亞利桑那第五期動土。",
+    "共軍以「回應日本挑釁」為由在東海戰備巡航，日本官房長官駁斥；陸委會同日回應國台辦，並對金門縣長當選人選後赴京表示意外。",
+    "台股 12/3 大漲 791 點收 42,043 點、外資轉為買超逾 363 億元；日經續報 AI 伺服器廠因出口重審要求最高全額預付，鴻海也證實遭駭客入侵勒索。"
+  ],
+  "categories": [
+    {
+      "id": "security",
+      "name": "兩岸與軍事安全",
+      "items": [
+        {
+          "title": "共軍以「回應日本挑釁」為由在東海戰備巡航，日本官房長官駁斥",
+          "summary": "中共東部戰區 12/2 宣布派機在東海進行戰備巡航，稱是回應日本近期的「侵權挑釁」，但沒有說明具體所指。日本官房長官木原稔 12/3 反駁，表示自衛隊依國內法與國際法行動，會持續嚴密監控；日本統合幕僚監部公布 1 架轟-6 與 2 架運-9 的航跡，轟-6 一度接近日本領土約 150 公里。時事通信、共同社都指出，共軍直接點名日本並不常見，背景是 2025 年 11 月起因高市早苗「台灣有事」發言引發的中日爭端。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "時事通信（經 nippon.com 英文版）",
+              "time": "12/3",
+              "url": "https://nippon.com/en/articles/-/58363"
+            },
+            {
+              "outlet": "中央社（引述共同社、時事通信）",
+              "time": "12/3",
+              "url": "https://www.cna.com.tw/news/aopl/202612030122.aspx"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "新頭殼",
+              "note": "標題強調中國「對台灣有事發言仍不滿」，並著重日本公開轟-6、運-9 航跡。",
+              "url": "https://newtalk.tw/news/view/2026-12-03/1075224"
+            }
+          ]
+        },
+        {
+          "title": "國防部：12/2 至 12/3 偵獲共機 7 架次、共艦 7 艘，6 架次逾越中線",
+          "summary": "國防部公布，12/2 06:00 至 12/3 06:00 在台海周邊偵獲共機 7 架次、共艦 7 艘及公務船 1 艘，其中 6 架次逾越海峽中線進入北部、中部及西南空域。國軍運用任務機、艦及岸置飛彈系統監控。國防部 12/1 曾表示目前沒有發現共軍準備大規模演習的跡象。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社",
+              "time": "12/3",
+              "url": "https://www.cna.com.tw/news/aipl/202612030035.aspx"
+            },
+            {
+              "outlet": "國防部（即時軍事動態）",
+              "time": "12/3",
+              "url": "https://www.mnd.gov.tw/news/plaact/85586"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "陸委會回應國台辦：直航是技術問題，金門縣長當選人赴京「相當意外」",
+          "summary": "國台辦 12/2 記者會批評民進黨阻撓兩岸直航，並稱金廈大橋通車後兩地將成「同城生活圈」。陸委會副主委梁文傑 12/3 回應，直航屬技術問題，並說小三通旅客約 85% 是轉往中國的過境客；兩岸跨境公共工程須經兩岸政府正式協商，台灣沒有相關規劃。對於金門縣長當選人陳玉珍選後赴京會見國台辦主任，陸委會表示是看媒體才得知、「相當意外」，提醒她不要觸碰中央權限。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社",
+              "time": "12/3",
+              "url": "https://www.cna.com.tw/news/acn/202612030202.aspx"
+            },
+            {
+              "outlet": "中央社",
+              "time": "12/3",
+              "url": "https://www.cna.com.tw/news/aipl/202612030124.aspx"
+            },
+            {
+              "outlet": "東南網（中方說法摘要）",
+              "time": "12/3",
+              "url": "http://taihai.fjsen.com/2026-12/03/content_32293169.htm"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "聯合新聞網",
+              "note": "分篇整理陸委會對直航、沈伯洋與小三通的回應，語氣較中性。",
+              "url": "https://udn.com/news/story/7331/9917843"
+            },
+            {
+              "outlet": "自由時報",
+              "note": "標題突出陸委會對陳玉珍赴京「感到意外」。",
+              "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661800"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導；國台辦說法引自中方媒體摘要"
+        },
+        {
+          "title": "政院研議修《反滲透法》，將納入外國代理人登記制度",
+          "summary": "行政院發言人李慧芝 12/3 院會後表示，政府正研議修正《反滲透法》與選罷法，會把外國代理人登記制度納入評估，起因是各界關注中國官媒介入地方選舉。修法也會處理受境外勢力指使跟蹤、騷擾或恐嚇的行為，草案完成後送立法院，目前沒有條文與時程。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社",
+              "time": "12/3",
+              "url": "https://www.cna.com.tw/news/aipl/202612030158.aspx"
+            },
+            {
+              "outlet": "Taipei Times（自由時報英文版）",
+              "time": "12/4",
+              "url": "https://www.taipeitimes.com/News/front/archives/2026/12/04/2003868849"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "自由時報",
+              "note": "強調這是賴政府首度公開表態支持外國代理人登記，並以揭露「在地協力者」為框架。",
+              "url": "https://news.ltn.com.tw/news/politics/breakingnews/5661760"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "雙城論壇上海團名單不完整，陸委會預計下週審查",
+          "summary": "梁文傑 12/3 表示，台北市政府送來的上海訪團名單仍不完整，最高層級成員尚未確定，預計下週召開聯審會議；兩份備忘錄則「問題不大」。陸委會官員表示，依慣例國台辦副主任以上層級不會核准。論壇預定 12 月中下旬舉行。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社",
+              "time": "12/3",
+              "url": "https://www.cna.com.tw/news/acn/202612030114.aspx"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "TVBS",
+              "note": "報導重點放在傳出將拒絕高層官員來台。",
+              "url": "https://news.tvbs.com.tw/politics/4060115"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    },
+    {
+      "id": "diplomacy",
+      "name": "國際外交",
+      "items": [
+        {
+          "title": "外交部感謝美國務院聲援，美方曾呼籲北京停止對台施壓",
+          "summary": "美國國務院先前恭賀台灣完成地方選舉，駁斥中國官媒的干預指控，並呼籲北京停止對台軍事、外交與經濟施壓。外交部發言人蕭光偉 12/3 轉達部長林佳龍對美方支持的感謝。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "Taipei Times（自由時報英文版）",
+              "time": "12/3",
+              "url": "https://www.taipeitimes.com/News/front/archives/2026/12/03/2003868787"
+            },
+            {
+              "outlet": "華視（中央社稿）",
+              "time": "12/3",
+              "url": "https://news.cts.com.tw/cna/politics/202612/202612033107946.html"
+            }
+          ],
+          "note": "美方聲明發布於本時段之前（美東 12/1），本時段只找到台灣媒體報導外交部回應"
+        },
+        {
+          "title": "中美洲議會議員訪台，林佳龍盼建立定期對話",
+          "summary": "由中美洲議會前議長 Karla Gutiérrez 率領的瓜地馬拉、巴拿馬、宏都拉斯、薩爾瓦多議員團訪台，外交部長林佳龍 12/2 接見，這是台灣 2023 年退出中美洲議會後首度由前議長率團。林佳龍表示歡迎建立定期對話機制，希望對方成立友台小組。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社",
+              "time": "12/3",
+              "url": "https://www.cna.com.tw/news/aipl/202612030209.aspx"
+            },
+            {
+              "outlet": "聯合新聞網",
+              "time": "12/3",
+              "url": "https://udn.com/news/story/7314/9918405"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "風傳媒",
+              "note": "另提到一名宏都拉斯執政黨議員對雙邊關係表達期待（姓名中譯待確認）。",
+              "url": "https://www.storm.mg/article/11187609"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "經濟財經",
+      "items": [
+        {
+          "title": "亞股漲跌互見，台股大漲 791 點收 42,043 點，外資買超逾 363 億元",
+          "summary": "美聯社亞股盤勢報導指出，輝達相關調查擴大之際亞股漲跌互見，日經指數漲 1.6%、韓國 KOSPI 漲 3.17%，台股加權指數漲約 1.9%。中央社報導，台股 12/3 開低走高，收盤漲 791.08 點至 42,043.09 點，成交 7,592 億元；台積電小漲 0.22%，台達電漲停。三大法人合計買超約 526 億元，其中外資買超約 363 億元，由前一日賣超轉為買超。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "AP（經 Business Standard 轉載）",
+              "time": "12/3",
+              "url": "https://www.business-standard.com/markets/news/asian-stocks-mixed-as-nvidia-inquiry-widens-japan-s-nikkei-gains-1-6-126120300314_1.html"
+            },
+            {
+              "outlet": "Korea Times（韓聯社稿）",
+              "time": "12/3",
+              "url": "https://www.koreatimes.co.kr/economy/20261203/kospi-rises-for-6th-day-to-hit-5500"
+            },
+            {
+              "outlet": "中央社",
+              "time": "12/3",
+              "url": "https://www.cna.com.tw/news/afe/202612030140.aspx"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社",
+              "note": "法人買賣超另稿：外資買超前十大多為 ETF。",
+              "url": "https://www.cna.com.tw/news/afe/202612030180.aspx"
+            },
+            {
+              "outlet": "ETtoday",
+              "note": "認為日本 Rapidus 延後高階 AI 晶片量產的消息有助台積電轉強，但也說大漲不能只歸因於此。",
+              "url": "https://finance.ettoday.net/news/3282780"
+            }
+          ]
+        },
+        {
+          "title": "新台幣盤中貶破 33 元後回升，收 32.946 元升 4.5 分",
+          "summary": "新台幣 12/3 以 32.99 元開盤，盤中一度貶到 33.045 元，之後走升，收盤 32.946 元，升值 4.5 分，成交 19.77 億美元。聯合報指出，自 11/26 以來已連續六個交易日收在 32.9 至 33 元之間，匯價趨穩。菲律賓媒體的亞洲匯市綜合報導則把新台幣列為當日走弱的貨幣之一（盤中時點不同）。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社",
+              "time": "12/3",
+              "url": "https://www.cna.com.tw/news/afe/202612030196.aspx"
+            },
+            {
+              "outlet": "聯合新聞網",
+              "time": "12/3",
+              "url": "https://money.udn.com/money/story/5616/9918334"
+            },
+            {
+              "outlet": "Philstar／Interaksyon（亞洲匯市綜合）",
+              "time": "12/3",
+              "url": "https://interaksyon.philstar.com/politics-issues/2026/12/03/322935/south-korean-won-up-philippine-peso-down-among-asian-currencies/"
+            }
+          ]
+        },
+        {
+          "title": "國發基金預估 2027 年收益 536.5 億元，主要來自台積電持股",
+          "summary": "Digitimes 報導，台積電最大股東國發基金預估 2027 年收益約新台幣 536.5 億元，大部分來自台積電持股；2026 年截至 10 月收益約 405.9 億元。數字來自國發會主委 12/2 在立法院的說明。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Digitimes",
+              "time": "12/3",
+              "url": "https://digitimes.com/news/a20261203PD237/tsmc-investment-2027-taiwan-industrial.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "semiconductor",
+      "name": "半導體與供應鏈",
+      "items": [
+        {
+          "title": "黃仁勳參院作證遭兩黨猛烈質詢，承認有晶片被走私進中國",
+          "summary": "輝達執行長黃仁勳美東 12/3 出席參議院銀行委員會，接受約三小時的兩黨質詢，焦點是新加坡 Megaspeed 公司與前高管 Alice Huang 是否涉及晶片轉運中國。他表示不認為 Megaspeed 轉運晶片，但承認相信有裝載輝達晶片的電腦遭走私。委員會會後以口頭表決授權傳喚商務部長盧特尼克，若他不出席 12/17 的出口管制聽證會即發出傳票。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "CBC",
+              "time": "12/3（美東）",
+              "url": "https://www.cbc.ca/news/world/livestory/nvidia-jensen-huang-us-senate-committee-testimony-alice-spy-9.7444733"
+            },
+            {
+              "outlet": "Axios",
+              "time": "12/3（美東）",
+              "url": "https://www.axios.com/2026/12/03/jensen-huang-hearing"
+            },
+            {
+              "outlet": "The Washington Post",
+              "time": "12/3（美東）",
+              "url": "https://www.washingtonpost.com/technology/2026/12/03/jensen-huang-hearing-live-updates-nvidia-ceo-testify-before-senate-committee/"
+            },
+            {
+              "outlet": "CNBC",
+              "time": "12/3（美東）",
+              "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+            },
+            {
+              "outlet": "Forbes（傳喚盧特尼克）",
+              "time": "12/3（美東）",
+              "url": "https://www.forbes.com/sites/saradorn/2026/12/03/senate-panel-tees-up-subpoena-for-lutnick/"
+            }
+          ],
+          "note": "搜尋結果中未見聽證會對台灣或台積電的具體發言"
+        },
+        {
+          "title": "川普 12/4 出席台積電亞利桑那第五期動土，州長不出席",
+          "summary": "美國媒體報導，川普美東 12/4 將參觀台積電亞利桑那廠並主持第五期動土，台積電在美承諾投資總額已達 2,650 億美元。白宮表示南廠區施工人力約 1.2 萬至 1.5 萬人。亞利桑那州長霍布斯不出席，改派副州長當選人 John Giles；黃仁勳是否同行仍未確定。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "WCTV（Gray TV）",
+              "time": "12/3",
+              "url": "https://www.wctv.tv/2026/12/03/trump-attend-groundbreaking-tsmcs-fifth-phoenix-plant/"
+            },
+            {
+              "outlet": "12News Phoenix",
+              "time": "12/3",
+              "url": "https://www.12news.com/article/news/politics/gov-hobbs-will-skip-president-trumps-visit-to-tsmc-arizona-on-friday-sending-john-giles-instead/75-bf5c2256-9afd-4fbf-8a2c-4a2a0903221a"
+            },
+            {
+              "outlet": "Quartz",
+              "time": "12/3",
+              "url": "https://qz.com/trump-tsmc-arizona-phoenix-chip-expansion-groundbreaking-113026"
+            }
+          ]
+        },
+        {
+          "title": "日經續報：AI 伺服器廠出貨須重審逾 8 週，供應商要求最高全額預付",
+          "summary": "日經亞洲報導，美國 11 月中新規上路後，相關訂單須重新通過輝達的全球貿易合規審查，每次至少 8 週，部分供應商因此要求客戶預付 50%、70% 甚至 100% 貨款，也有買家取消訂單。報導指十大 AI 伺服器供應商中只有廣達前三季累計自由現金流為正，十家第三季庫存都在多年高點；日經也提醒現金流為負不代表虧損，鴻海則表示本業現金足以支應資本支出與股利。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "Nikkei Asia（經 TrendForce 轉述）",
+              "time": "12/3",
+              "url": "https://www.trendforce.com/news/2026/12/03/news-nvidia-ai-server-suppliers-reportedly-seek-up-to-100-upfront-payment-as-export-reviews-stretch-beyond-eight-weeks/"
+            },
+            {
+              "outlet": "Nikkei Asia（經 Taiwan News 轉述）",
+              "time": "12/3",
+              "url": "https://www.taiwannews.com.tw/news/6483578"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中時新聞網",
+              "note": "引述分析師說法，認為其中兩家公司沒有風險。",
+              "url": "https://www.chinatimes.com/realtimenews/20261203004235-260410"
+            }
+          ]
+        },
+        {
+          "title": "日本 Rapidus 延後高階 AI 晶片量產至 2028 財年",
+          "summary": "日經亞洲報導，日本晶圓代工新創 Rapidus 將超高效能 AI 晶片的量產時程延後到 2028 財年，原定 2027 財年下半年；一般 2 奈米晶片時程不變。另有報導引述 Rapidus 說法稱部分晶片延至 2029 年 3 月止的財年或更晚，兩者時程說法不一，待確認。台灣媒體把消息解讀為對台積電有利。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Nikkei Asia",
+              "time": "12/3",
+              "url": "https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-to-postpone-mass-production-of-high-end-ai-chips"
+            },
+            {
+              "outlet": "MarketScreener",
+              "time": "12/3",
+              "url": "https://www.marketscreener.com/news/rapidus-moves-production-of-high-end-ai-chips-to-fy2028-or-later-ce7851ddd98ff42c"
+            },
+            {
+              "outlet": "Taiwan News",
+              "time": "12/3",
+              "url": "https://www.taiwannews.com.tw/news/6484202"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "ETtoday",
+              "note": "報導台積電盤中翻紅、台股一度大漲逾 800 點，同時提醒不宜全歸功於 Rapidus 消息。",
+              "url": "https://finance.ettoday.net/news/3282780"
+            }
+          ]
+        },
+        {
+          "title": "Ayar Labs 與聯發科在台積電 COUPE 平台完成多款光學引擎設計定案",
+          "summary": "Digitimes 報導，美國矽光子公司 Ayar Labs 與聯發科在台積電 COUPE 共同封裝光學平台上，完成多款光學引擎的設計定案（tape-out），朝向提供首批樣品給客戶邁進。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Digitimes",
+              "time": "12/3 16:25",
+              "url": "https://digitimes.com/news/a20261203PD216/mediatek-tsmc-design-optics-taiwan.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "科技與產業",
+      "items": [
+        {
+          "title": "鴻海證實伺服器遭入侵，駭客集團索討 1,500 萬美元",
+          "summary": "鴻海 12/2 發布重大訊息，證實部分伺服器遭入侵，已封鎖並修補漏洞，沒有發現主機遭惡意加密，營運正常。自稱 WhiteArmor 的駭客集團在暗網聲稱竊得資料並索討 1,500 萬美元比特幣，竊取量各報導說法不一（55GB 或 12GB），鴻海沒有證實。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "BleepingComputer",
+              "time": "12/3",
+              "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+            },
+            {
+              "outlet": "SecurityWeek",
+              "time": "12/3",
+              "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/"
+            }
+          ]
+        },
+        {
+          "title": "資安公司：中文駭客利用 GitHub 下指令，鎖定台灣三大黨與無人機供應商",
+          "summary": "以色列資安公司 Apiiro 發表研究，解碼藏在公開 GitHub 歷史紀錄中的 8 萬多筆指令，指一個中文駭客行動在至少 23 國進行間諜活動。台灣目標包括民進黨、國民黨、民眾黨與兩家無人機供應商等國防承包商；研究以作息時間推論行動來自中國，屬推論而非證實，GitHub 已移除相關儲存庫。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "SecurityWeek",
+              "time": "12/3",
+              "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/"
+            },
+            {
+              "outlet": "Taipei Times（自由時報英文版）",
+              "time": "12/4",
+              "url": "https://www.taipeitimes.com/News/front/archives/2026/12/04/2003868848"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "Taipei Times",
+              "note": "以政黨遭鎖定、選前仍有活動為報導重點。",
+              "url": "https://www.taipeitimes.com/News/front/archives/2026/12/04/2003868848"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "社會、文化、觀光、運動",
+      "items": [
+        {
+          "title": "日籍評論員矢板明夫遇襲案，香港籍男子一審判 4 年 6 月",
+          "summary": "台中地方法院 12/3 依組織犯罪防制條例判處香港男子廖港發 4 年 6 月徒刑，全案可上訴。報導指他是香港黑幫成員，今年 7/6 在台中飯店襲擊矢板明夫；出資者身分仍未查明，另有共犯通緝中。矢板明夫呼籲追查幕後指使者。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社",
+              "time": "12/3",
+              "url": "https://www.cna.com.tw/news/asoc/202612030181.aspx"
+            },
+            {
+              "outlet": "中央社日文版（經 Yahoo Japan 轉載）",
+              "time": "12/3",
+              "url": "https://news.yahoo.co.jp/articles/e5028dbdc1c0835fde1ed502292aeecce98dca7f"
+            },
+            {
+              "outlet": "香港 01",
+              "time": "12/3",
+              "url": "https://hk01.com/%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E/60417883/"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "聯合新聞網",
+              "note": "被告國籍、報酬金額的描述與其他媒體略有不同（待確認）。",
+              "url": "https://udn.com/news/story/7321/9917988"
+            }
+          ],
+          "note": "本次搜尋只找到台灣與香港媒體報導，日文版為中央社自家外語服務"
+        },
+        {
+          "title": "健康幣兌換遭批折抵太少，衛福部長：不是發現金",
+          "summary": "健康幣 12/1 開放兌換後，民眾抱怨 1,000 點只能折抵 5 至 10 元，還需下載兩個 App。衛福部長石崇良 12/3 表示這項政策「不是發現金」，目前約 1.5 萬個通路提供 200 多項商品，並洽談運動場館與旅館加入。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/3",
+              "url": "https://focustaiwan.tw/society/202612030009"
+            },
+            {
+              "outlet": "聯合新聞網",
+              "time": "12/3",
+              "url": "https://udn.com/news/story/7266/9917441"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "教育部通過 5 所私立高中解散，少子化衝擊持續",
+          "summary": "教育部審議會一致通過 5 所私立高中解散，原因是長期財務困難。私校教師工會警告，隨招生人數下滑，未來還會有更多學校退場。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/3",
+              "url": "https://focustaiwan.tw/society/202612030016"
+            },
+            {
+              "outlet": "Taipei Times（自由時報英文版）",
+              "time": "12/4",
+              "url": "https://www.taipeitimes.com/News/front/archives/2026/12/04/2003868850"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "兆基屋管前董座等 7 人起訴，涉吸金約 26 億元",
+          "summary": "台北地檢署 12/3 偵結兆基屋管案，依背信、詐欺、證交法與非法吸金等罪起訴 7 人及 1 家公司，涉案金額約新台幣 26.35 億元。檢方指公司自 2024 年起以發行公司債方式進行類龐氏騙局，對前董事長李建成求刑 20 年 6 月。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/3",
+              "url": "https://focustaiwan.tw/society/202612030013"
+            },
+            {
+              "outlet": "聯合新聞網",
+              "time": "12/3",
+              "url": "https://udn.com/news/story/7321/9917322"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "雲林虎尾民宅火警，3 人罹難",
+          "summary": "雲林縣虎尾鎮中興路一處民宅 12/3 中午 12:35 發生火警，火勢從一樓竄起，13:29 撲滅，消防人員在三樓發現 3 名罹難者，包括一名 17 歲少年。起火原因仍在調查。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "ETtoday",
+              "time": "12/3",
+              "url": "https://www.ettoday.net/news/20261203/3282934.htm"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    }
+  ],
+  "search_notes": {
+    "not_found": [
+      "Reuters、AFP、Bloomberg、BBC、NYT、WSJ、FT、The Guardian、The Economist：未找到本時段以台灣為主題的原文報導（AP 只有亞股盤勢提到台股）",
+      "NHK、Kyodo、Asahi、Yonhap、SCMP、Straits Times：除共同社、時事通信的東海巡航報導與韓聯社盤勢外，未找到本時段台灣報導",
+      "DW、France 24、Le Monde、Al Jazeera：德文、法文、英文搜尋都未找到本時段台灣報導",
+      "新華社、環球時報：未找到本時段涉台原文；中國外交部 12/3 記者會未見涉台內容；國台辦例行記者會在 12/2，早於本時段",
+      "台灣 11 月 CPI、出口數據尚未公布；本時段未找到台美關稅新進展",
+      "本次執行環境無法直接開啟 focustaiwan.tw、cna.com.tw、udn.com、taipeitimes.com、finance.yahoo.com、cnbc.com 等網站原文，內容依搜尋結果摘要整理，發布時間多半只能標到日期"
+    ],
+    "paywalled": [
+      "Nikkei Asia〈AI 伺服器廠預付款〉原文為會員限定，改用 TrendForce、Taiwan News 轉述",
+      "Nikkei Asia〈Rapidus 延後高階 AI 晶片量產〉為會員限定，只看到標題與導言"
+    ]
+  }
+}
