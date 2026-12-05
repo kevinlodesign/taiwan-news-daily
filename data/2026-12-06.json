@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-06",
+  "window": "2026-12-05 06:00 – 2026-12-06 05:00（台北時間）",
+  "highlights": [
+    "輝達向美國證交會申報延後交季報，並表示正重新評估部分在台灣受管制產品的出貨是否合規，台灣 AI 伺服器供應鏈受關注；經濟部同日表示考慮擴大先進晶片出口管制。",
+    "川普稱台積電對美投資達 3,650 億美元，台積電隨後向路透、法新社澄清亞利桑那官方投資額仍為 2,650 億美元；魏哲家並在動土典禮上直言設備交貨不足、已無多餘晶圓產能可分配。",
+    "川普表示將對擱置中的約 140 億美元對台軍售「做出決定」但未給時間表；賴清德總統則稱增加國防預算是全民責任、不是挑釁中國。"
+  ],
+  "categories": [
+    {
+      "id": "security",
+      "name": "兩岸與軍事安全",
+      "items": [
+        {
+          "title": "賴清德：增加國防預算是責任，不是對中國的挑釁",
+          "summary": "賴清德總統 12/5 在新北出席人權日前夕表彰白色恐怖政治受難者的活動時表示，強化自我防衛能力、提高國防預算是全體國人共同的責任，不應被視為挑釁。他以 30 年前總統直選曾被批評「搖晃船隻」作類比。發言時值在野黨主導的立法院審查國防部 2027 年度預算，外交及國防委員會已凍結約新台幣 215 億元。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社 Focus Taiwan", "time": "12/5", "url": "https://focustaiwan.tw/politics/202612050009"},
+            {"outlet": "Taipei Times", "time": "12/6", "url": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868957"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "日經推出「台灣有事」系列：專家會議評估中國武力統一難度仍高",
+          "summary": "日本經濟新聞 12/5 刊出台灣有事專題，引述有識者會議分析指出，中國作戰能力雖已提升，但以武力統一台灣的難度仍高，並討論經濟脅迫與海上封鎖等施壓手段。同系列另以 10 個問題整理「2027 年說」與國民保護等疑問，並另文提醒企業應在政府勸告前自行判斷撤離時機。",
+          "prc": false,
+          "sources": [
+            {"outlet": "日本經濟新聞（日文）", "time": "12/5", "url": "https://www.nikkei.com/article/DGXZQOUA212G20R21C26A1000000/"},
+            {"outlet": "日本經濟新聞（日文）", "time": "12/5", "url": "https://www.nikkei.com/article/DGXZQODL041UW0U6A201C2000000/"},
+            {"outlet": "日本經濟新聞（日文）", "time": "12/5 更新", "url": "https://www.nikkei.com/article/DGXZQOUA2757X0X21C26A1000000/"}
+          ],
+          "note": "日經為付費內容，僅能確認標題與導言。"
+        }
+      ]
+    },
+    {
+      "id": "diplomacy",
+      "name": "國際外交",
+      "items": [
+        {
+          "title": "川普：將對擱置中的 140 億美元對台軍售做決定，未給時間表",
+          "summary": "美國總統川普 12/4（美國時間）在加州雷根圖書館被記者問及何時決定對台軍售時，只表示「我們會做出決定」，未說明時間。這筆約 140 億美元的軍售自 5 月川習會後擱置，川普先前曾稱之為很好的談判籌碼；報導指出，美中領袖預計 12 月中在佛州 G20 峰會再度會面。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社 Focus Taiwan", "time": "12/5", "url": "https://focustaiwan.tw/politics/202612050004"},
+            {"outlet": "Taiwan News", "time": "12/5", "url": "https://www.taiwannews.com.tw/news/6485103"},
+            {"outlet": "Asia Daily", "time": "12/5", "url": "https://asiadaily.org/news/22245/"},
+            {"outlet": "Taipei Times", "time": "12/6", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868971"}
+          ],
+          "note": "本次搜尋未找到 Reuters、AP 等通訊社對此發言的原文。"
+        },
+        {
+          "title": "德國馬歇爾基金會報告：中國利用台美歐協調不足，經營台灣美洲友邦",
+          "summary": "Taipei Times 報導，德國馬歇爾基金會（GMF）一份報告檢視台灣在貝里斯、瓜地馬拉、海地、巴拉圭及加勒比海友邦推動的「友邦繁榮計畫」，認為北京正利用台北、華府與布魯塞爾之間協調不足擴大影響力。報告建議讓合作成果更具體、可見，以抵銷中國的經營。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Taipei Times", "time": "12/6", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868969"}
+          ],
+          "note": "報告原文據報 11/25 發布；本次搜尋只找到台灣媒體報導。"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "經濟財經",
+      "items": [
+        {
+          "title": "央行進場穩匯，外匯存底連 3 個月下滑至 5,896 億美元",
+          "summary": "央行公布 11 月底外匯存底為 5,896.4 億美元，較上月減少約 68 億美元，連續第 3 個月下降，為 2025 年 4 月以來低點。央行表示，主因是 11 月外資大幅匯出、央行賣匯維持匯市秩序，加上美元指數上漲；央行並稱資金外流主要反映外資調整科技股持股，與台美利差無關。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社 Focus Taiwan", "time": "12/5", "url": "https://focustaiwan.tw/business/202612050007"},
+            {"outlet": "FX.co", "time": "12/5", "url": "https://www.fx.co/en/forex-news/3326552"},
+            {"outlet": "中央銀行新聞稿", "time": "12/4", "url": "https://www.cbc.gov.tw/en/mp-2.html"}
+          ],
+          "note": "外資 11 月匯出金額有報導稱創紀錄約 350 億美元，原始出處待確認。"
+        }
+      ]
+    },
+    {
+      "id": "semiconductor",
+      "name": "半導體與供應鏈",
+      "items": [
+        {
+          "title": "輝達延交季報，重新評估在台灣受管制產品出貨是否合規",
+          "summary": "輝達 12/4（美國時間）向美國證交會申報延後提交季報，表示正重新評估部分在台灣的受管制產品出貨是否符合美國法規，並揭露內部控制存在重大缺失。Bloomberg 指出，這發生在黃仁勳赴參議院就晶片流入中國受質詢之後；輝達未說明涉及的客戶或金額。據公開資料，截至 10/25 的一季，總部在台灣的客戶貢獻約 303 億美元營收。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Bloomberg", "time": "12/5", "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review"},
+            {"outlet": "Investing.com", "time": "12/5", "url": "https://www.investing.com/news/company-news/nvidia-reviews-taiwan-chip-shipments-amid-us-export-compliance-concerns-5068711"},
+            {"outlet": "美國證交會 NT 10-Q 文件", "time": "12/4（美國時間）", "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm"},
+            {"outlet": "Taipei Times", "time": "12/6", "url": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960"}
+          ],
+          "local": [
+            {"outlet": "聯合新聞網", "note": "引述供應鏈業者稱重查只針對出貨給二線客戶的供應商，大型雲端業者不在範圍內，並估算對台廠營收的潛在影響。", "url": "https://udn.com/news/story/125066/9922634"},
+            {"outlet": "Yahoo 奇摩新聞", "note": "以快訊形式強調這是輝達首度延交季報。", "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E8%BC%9D%E9%81%94%E9%A6%96%E5%BA%A6%E5%BB%B6%E5%AD%A3%E8%B2%A1%E5%A0%B1-%E6%9F%A5%E5%8F%B0%E7%81%A3%E5%87%BA%E8%B2%A8%E6%98%AF%E5%90%A6%E5%90%88%E8%A6%8F-012300642.html"}
+          ],
+          "note": "有報導稱輝達已要求仁寶、華碩暫停出貨，但 SEC 文件未證實，待確認。"
+        },
+        {
+          "title": "經濟部：考慮擴大先進晶片等高科技產品出口管制",
+          "summary": "經濟部 12/5 表示，依台美對等貿易協定的承諾與《貿易法》授權，正考慮擴大先進晶片及其他高科技產品的出口管制，並與業界諮詢。表態與輝達宣布重新審查在台出貨同日；經濟部長龔明鑫先前已表示，未經許可出口 AI 晶片到中國將負刑事責任，但相關規定尚未定案。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Bloomberg（經 The Edge Malaysia 轉載）", "time": "12/5", "url": "https://theedgemalaysia.com/node/828599"},
+            {"outlet": "Taipei Times", "time": "12/6", "url": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868960"}
+          ]
+        },
+        {
+          "title": "台積電澄清：亞利桑那官方投資額仍為 2,650 億美元，非川普所說 3,650 億",
+          "summary": "川普在台積電亞利桑那第五期動土典禮上稱台積電對美投資達 3,650 億美元，台積電隨後向路透與法新社表示，官方在亞利桑那的投資額仍是 2,650 億美元，魏哲家提到的 1,000 億美元已在 7 月法說會提過、並非新增。路透報導，白宮官員仍堅持 3,650 億美元的數字。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Reuters（經 Yahoo Finance 轉載）", "time": "12/5", "url": "https://finance.yahoo.com/technology/articles/tsmc-says-not-increased-investment-014625801.html"},
+            {"outlet": "Reuters（經 The Star 轉載）", "time": "12/5", "url": "https://www.thestar.com.my/tech/tech-news/2026/12/05/tsmc-says-it-has-not-increased-investment-in-arizona-factory-"},
+            {"outlet": "AFP（經 New Age 轉載）", "time": "12/5", "url": "https://www.newagebd.net/post/telecom/325547/tsmc-chief-announces-100b-us-investment"},
+            {"outlet": "24/7 Wall St.", "time": "12/5", "url": "https://247wallst.com/investing/2026/12/05/trump-said-365-billion-tsmc-says-its-arizona-investment-is-still-265-billion/"}
+          ],
+          "local": [
+            {"outlet": "Taipei Times", "note": "頭版處理，強調台積電「重申」2,650 億美元，並交代第五期廠動土背景。", "url": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868958"}
+          ],
+          "tag": "持續追蹤"
+        },
+        {
+          "title": "魏哲家：已無多餘晶圓可分配，設備商交貨不足限制擴產",
+          "summary": "台積電董事長魏哲家在亞利桑那動土典禮致詞時表示，公司已沒有多餘晶圓產能可分給客戶，原因是設備供應商交貨不足，並點名 ASML、應用材料等廠商。多家媒體報導，AMD 執行長蘇姿丰在台上回應仍要爭取更多晶圓。",
+          "prc": false,
+          "sources": [
+            {"outlet": "CNBC", "time": "12/5", "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"},
+            {"outlet": "Longbridge", "time": "12/5", "url": "https://longbridge.com/en/news/307830181"},
+            {"outlet": "Crypto Briefing", "time": "12/5", "url": "https://cryptobriefing.com/tsmc-wei-tool-shortages-arizona-groundbreaking/"}
+          ],
+          "note": "致詞確切用字各家轉述略有差異，以原始影音為準。"
+        },
+        {
+          "title": "鴻海 11 月營收約 1.26 兆元年增近五成，前 11 月首破 10 兆元",
+          "summary": "鴻海公布 11 月營收約新台幣 1.26 兆元，創同期新高，年增約 49%，但較 10 月減少 3.4%；雲端網路產品是主要成長動能。前 11 月累計營收約 10.24 兆元，成為首家年營收突破 10 兆元的台灣企業，公司預期第四季營收季增、年增皆強勁。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Investing.com", "time": "12/5", "url": "https://www.investing.com/news/company-news/foxconn-november-revenue-jumps-49-as-ai-demand-drives-record-sales-5068802"},
+            {"outlet": "StockAnalysis", "time": "12/5", "url": "https://stockanalysis.com/news/foxconn-november-2026-sales-ai-demand/"},
+            {"outlet": "Taiwan News", "time": "12/5", "url": "https://www.taiwannews.com.tw/news/6485181"}
+          ],
+          "note": "年增率各家寫 49.3% 或 49.9%，待確認。"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "科技與產業",
+      "items": [
+        {
+          "title": "交通部規劃桃園機場至淡水 32 公里自駕公車實驗",
+          "summary": "交通部正評估一條連接桃園機場與淡水、全長約 32 公里的自駕公車實驗路線，經台 61 線並跨越淡江大橋，預計 2027 年提出細部計畫，目標在 2029 年台北主辦的 ITS 世界大會展示成果。車輛須先在監理沙盒中測試，目前仍在可行性評估階段。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社 Focus Taiwan", "time": "12/5", "url": "https://focustaiwan.tw/society/202612050012"},
+            {"outlet": "Taipei Times", "time": "12/6", "url": "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868959"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "社會、文化、觀光、運動",
+      "items": [
+        {
+          "title": "24 尊神像將赴日本橫濱、東京進行宗教文化交流",
+          "summary": "來自 23 間宮廟的 24 尊神像將於 12/10 至 12/14 前往日本橫濱與東京的媽祖廟交流，活動由桃園中壢仁海宮主辦、內政部指導。內政部長劉世芳表示，行程包括宗教文化論壇，盼未來擴及泰國、馬來西亞與新加坡。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社 Focus Taiwan", "time": "12/5", "url": "https://focustaiwan.tw/culture/202612050013"},
+            {"outlet": "Alo Japan", "time": "12/5", "url": "https://www.alojapan.com/1573547/taiwan-to-send-24-deity-statues-to-japan-for-cultural-exchange/"},
+            {"outlet": "Taipei Times", "time": "12/6", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868978"}
+          ]
+        },
+        {
+          "title": "台灣成為 2026 年越南移工最大目的地，超越日本",
+          "summary": "越南官方統計顯示，今年赴海外工作的越南勞工中，前往台灣者約 6.4 萬人，多於日本約 5.6 萬人與南韓約 9 千人。Taipei Times 同時提到，截至 9 月台灣約有 8.8 萬名失聯移工，其中約六成三為越南籍。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Dan Tri（越南）", "time": "12/2", "url": "https://dtinews.dantri.com.vn/vietnam-today/taiwan-tops-destinations-for-vietnamese-workers-in-2026-20261202160147560.htm"},
+            {"outlet": "Taipei Times", "time": "12/6", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868973"}
+          ],
+          "note": "越南媒體原始報導為 12/2，台灣媒體於 12/6 跟進。"
+        },
+        {
+          "title": "台北 12/6 可能飆 32 度，挑戰 1934 年以來 12 月最高溫紀錄",
+          "summary": "中央氣象署預報，台北 12/6 最高溫可能達 32 度，將打破台北測站 1934 年 12 月 22 日創下的 31.5 度 12 月紀錄，全台白天高溫 30 至 34 度。下週鋒面接近後可望轉雨、降溫。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社 Focus Taiwan", "time": "12/5", "url": "https://focustaiwan.tw/society/202612050015"},
+            {"outlet": "Taipei Times", "time": "12/6", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868979"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "台灣名列 CEOWORLD 全球最安全旅遊目的地第 10 名",
+          "summary": "CEOWORLD 雜誌的旅遊安全指數將台灣列為 198 國中第 10 名，得分 85.44，排在新加坡、日本之後。台灣媒體 12/6 報導此排名。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Wisevoter", "time": "12/5", "url": "https://wisevoter.com/world/2026/12/05/taiwan-ranks-10th-travel-safety-list"},
+            {"outlet": "Taipei Times", "time": "12/6", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868974"}
+          ],
+          "note": "CEOWORLD 原始排名據報 11/23 公布。"
+        }
+      ]
+    }
+  ],
+  "search_notes": {
+    "not_found": [
+      "Reuters、AP、AFP、BBC、NYT、WSJ、FT、The Guardian、The Economist：除台積電投資額澄清外，未找到窗口內其他涉台原創報導",
+      "NHK、Kyodo、Asahi、Yonhap、SCMP、Straits Times：未找到窗口內涉台報導",
+      "DW、France 24、Le Monde、Al Jazeera：未找到窗口內涉台報導",
+      "新華社、環球時報：未找到窗口內涉台報導（12/5 為週六，國台辦無例行記者會）",
+      "國防部 12/5 共機共艦動態：搜尋未找到",
+      "WebFetch 無法連線 focustaiwan.tw、cna.com.tw（環境網路限制），本日內容皆以搜尋結果摘要彙整"
+    ],
+    "paywalled": [
+      "日本經濟新聞「台灣有事」系列：只看得到標題與導言",
+      "Bloomberg〈Nvidia Flags Taiwan Chip Shipments in US Compliance Review〉：只看得到導言"
+    ]
+  }
+}
