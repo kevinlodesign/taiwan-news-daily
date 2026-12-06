@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-07",
+  "window": "2026-12-06 06:00 – 2026-12-07 05:00（台北時間）",
+  "highlights": [
+    "川普稱台積電可能赴德州設廠，並重提對未在美設廠企業課 100% 至 300% 關稅，韓國等外媒關注對晶片業的壓力；台積電未將此視為承諾。",
+    "台灣研議收緊高階晶片出口管制，技嘉部分東南亞伺服器訂單因等待出口許可暫緩；美國學者則指台積電美國擴廠短期內無法降低美國對台依賴。",
+    "陸委會警告中國推進「先治理後統一」、行政院研議外國代理人登記制度；國防部 12/6 偵獲共機 2 架次、艦船 8 艘。"
+  ],
+  "categories": [
+    {
+      "id": "security",
+      "name": "兩岸與軍事安全",
+      "items": [
+        {
+          "title": "國防部：24 小時偵獲共機 2 架次、艦船 8 艘，1 架次進入北部防空識別區",
+          "summary": "印度報業托拉斯（PTI）引述台灣國防部 12/6 公布的資料，12/5 上午 6 時至 12/6 上午 6 時，台灣周邊偵獲中國軍機 2 架次、海軍艦艇 7 艘及公務船 1 艘，其中 1 架次進入北部防空識別區。國軍派遣任務機、艦及岸置飛彈系統監控。報導指出，數量與近 30 天平均每日 7 至 8 架次／艘的水準相當。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "PTI（經 Daily Excelsior 轉載）",
+              "time": "12/6",
+              "url": "https://www.dailyexcelsior.com/taiwan-detects-2-chinese-military-aircraft-8-ships-around-island-over-24-hours/"
+            },
+            {
+              "outlet": "PTI（經 Northeast News 轉載）",
+              "time": "12/6",
+              "url": "https://nenews.in/neighbours/taiwan-detects-chinese-military-aircraft-8-vessels-around-island/73422/"
+            },
+            {
+              "outlet": "inkl",
+              "time": "12/6",
+              "url": "https://www.inkl.com/news/taiwan-detects-2-chinese-military-aircraft-8-vessels-around-island-in-24-hours"
+            }
+          ]
+        },
+        {
+          "title": "陸委會邱垂正：中國正以「先治理後統一」手法加大對台施壓",
+          "summary": "陸委會主委邱垂正在論壇上表示，北京透過宣稱對台行政、司法管轄權及外交施壓等四大途徑，單方面改變兩岸現狀，作法比過去更具侵略性。他舉例指中國施壓他國將台灣代表處遷移或關閉，以及「懲獨 22 條」可終身追訴。報導並提到解放軍機艦與海警、研究船的灰色地帶活動持續。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taipei Times",
+              "time": "12/7",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/07/2003869025"
+            },
+            {
+              "outlet": "自由時報（Taipei Times 中文版）",
+              "time": "12/7",
+              "url": "https://news.ltn.com.tw/news/focus/breakingnews/5664994"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "行政院研議外國代理人登記制度，陸委會：不承認中共代理人在台正當性",
+          "summary": "台北時報頭版報導，行政院發言人表示，政院大致認同建立代理人登記制度的建議，正研究可行的執行方式。陸委會同時重申，中共在台代理人不具正當性。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taipei Times",
+              "time": "12/7",
+              "url": "https://www.taipeitimes.com/News/front/archives/2026/12/07/2003869006"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "學者評估：明年台海爆發軍事衝突機率低但仍存在，灰色地帶壓力將持續",
+          "summary": "台北時報報導，與會分析人士認為 2027 年台海發生軍事衝突的可能性偏低，但不能排除，預期北京將持續以灰色地帶手段對台施壓。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taipei Times",
+              "time": "12/7",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/07/2003869027"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "日經「台灣危機」系列：12/6 朝刊整理台海有事對日本經濟的各種情境",
+          "summary": "日本經濟新聞延續「台灣危機」模擬系列，12/6 早報以專題整理台海情勢升高時日本經濟可能面臨的衝擊，涵蓋稀土配給等有事前「灰色地帶」情境。系列由有識者會議（議長兼原信克）提出政府與企業應採取的對策。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "日本經濟新聞（日文）",
+              "time": "12/6",
+              "url": "https://www.nikkei.com/article/DGXZQOUD027T40S6A201C2000000/"
+            },
+            {
+              "outlet": "日本經濟新聞（日文，專題頁）",
+              "time": "12/6",
+              "url": "https://www.nikkei.com/topics/26112602"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diplomacy",
+      "name": "國際外交",
+      "items": [
+        {
+          "title": "美國學者 Michael Mazza 專欄：台灣安全繫於一個難以預測的美國政府",
+          "summary": "美國學者 Michael Mazza 在台北時報專欄〈Taiwan's freedom under Trump〉中指出，台灣的安全仰賴美國，但他認為現任美國政府的可靠性令人擔憂，並討論台灣在此情況下的因應。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taipei Times（評論）",
+              "time": "12/7",
+              "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/07/2003868999"
+            }
+          ],
+          "note": "評論文章；中文譯名待確認"
+        },
+        {
+          "title": "外交部任命新任駐希臘、駐土耳其代表",
+          "summary": "中央社英文網報導，外交部宣布由 Jonathan Sun 接替何震寰出任駐希臘代表，駐土耳其代表則將由 Chen Yung-po 出任。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/6",
+              "url": "https://focustaiwan.tw/politics/202612060004"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導；兩位新任代表中文姓名待確認"
+        },
+        {
+          "title": "台北市與休士頓結盟 65 週年，市長迎接山羌羚並表示深化與美國城市交流",
+          "summary": "為紀念台北與美國德州休士頓締結姊妹市 65 週年，台北市立動物園的雄性山羌羚（mountain bongo）Harris 首度公開亮相。台北市長出席時表示，將持續拉近與美國城市的關係。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/6",
+              "url": "https://focustaiwan.tw/society/202612060009"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "12/7",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/07/2003869024"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導；動物中文名待確認"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "經濟財經",
+      "items": [
+        {
+          "title": "美股夜盤交易 12/7 上路，台灣投資人白天即可交易美股",
+          "summary": "那斯達克與 NYSE Arca 自美東時間 12/6 晚間 9 時（台北時間 12/7 上午 10 時）起提供夜間交易時段，美國標準時間期間約對應台北時間上午 10 時至下午 5 時。富邦證券計畫 12/14 起推出每日 21 小時的美股交易服務，國內券商與金管會也在評估相關風險。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/6",
+              "url": "https://focustaiwan.tw/business/202612060012"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "12/7",
+              "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/07/2003868996"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "金管會：銀行高資產客戶人數年增 84.7%",
+          "summary": "金管會資料顯示，截至 10 月底，國內銀行資產達新台幣 1 億元以上的高資產客戶共 34,244 人，較去年同期增加 84.7%。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taipei Times",
+              "time": "12/7",
+              "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/07/2003868993"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    },
+    {
+      "id": "semiconductor",
+      "name": "半導體與供應鏈",
+      "items": [
+        {
+          "title": "川普稱台積電「可能」赴德州設廠，並重提對未在美設廠企業課重稅",
+          "summary": "多家韓國及財經媒體報導，川普在台積電亞利桑那新廠動工後表示台積電可能在德州另建晶圓廠，並重提未在美國設廠的外國企業將面臨 100% 至 300% 不等的關稅。部分報導指半導體不在目前的加徵提案內，且台積電未把德州說法視為承諾；川普另預言兩年內晶片關稅將達 200%。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Seoul Economic Daily",
+              "time": "12/6",
+              "url": "https://en.sedaily.com/world/2026/12/06/trump-says-tsmc-will-likely-build-texas-plant-revives-300"
+            },
+            {
+              "outlet": "Wisevoter",
+              "time": "12/6",
+              "url": "https://wisevoter.com/world/us/2026/12/06/trump-300-percent-tariffs-us-factories-chips"
+            },
+            {
+              "outlet": "We Are The Frontier",
+              "time": "12/6",
+              "url": "https://wearethefrontier.org/world/us/2026/12/06/tariff-threats-press-chipmakers-us-plants"
+            },
+            {
+              "outlet": "BigGo Finance",
+              "time": "12/6",
+              "url": "https://finance.biggo.com/news/4b613492-c956-49bc-bfe3-5f5e55ed89d5"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "聯合新聞網",
+              "note": "首頁標題聚焦川普警告未赴美設廠企業恐面臨 300% 關稅，並另報導台積電澄清對美投資仍為 2,650 億美元",
+              "url": "https://udn.com/news/story/7240/9922573"
+            }
+          ],
+          "note": "各報導對發言場合與稅率（200% 或 300%）說法不一，待確認"
+        },
+        {
+          "title": "美國學者：台積電擴廠無法在川普任內降低美國對台灣晶片的依賴",
+          "summary": "中央社報導，一名美國學者評論台積電亞利桑那第五座晶圓廠動工時指出，最先進製程仍集中在台灣，美國廠的擴產在川普卸任前無法明顯降低美國對台灣晶片的依賴。台積電同時表示對美投資總額仍為 2,650 億美元，並非川普所說的 3,650 億美元。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/6",
+              "url": "https://focustaiwan.tw/politics/202612060008"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "12/7",
+              "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/07/2003868994"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導；學者姓名待確認"
+        },
+        {
+          "title": "台灣研議收緊晶片出口管制，技嘉部分東南亞伺服器訂單待許可",
+          "summary": "在華府加強追查晶片走私至中國之際，台北時報頭版報導經濟部正研議擴大高階晶片出口管制，已開始諮詢業界但未公布生效日。技嘉表示，部分東南亞客戶的伺服器訂單因等待新規下的出口許可而暫緩出貨；外電先前追查到上海出現的輝達 GB300 伺服器源自技嘉售往馬來西亞的樣品。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "Taipei Times",
+              "time": "12/7",
+              "url": "https://www.taipeitimes.com/News/front/archives/2026/12/07/2003869007"
+            },
+            {
+              "outlet": "Chip Dispatch",
+              "time": "12/6",
+              "url": "https://chipdispatch.com/articles/taiwan-weighs-tighter-chip-exports-under-six-country-us-proposal"
+            },
+            {
+              "outlet": "TechCrunch（背景）",
+              "time": "11/30",
+              "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "科技與產業",
+      "items": [
+        {
+          "title": "政大論壇：台灣科技業明年恐難同時符合美中兩套安全規範",
+          "summary": "台北時報報導，在政治大學舉辦的論壇上，專家指出美中科技競爭升溫，台灣企業 2027 年可能難以同時滿足美國與中國各自的安全規範要求。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taipei Times",
+              "time": "12/7",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/07/2003869028"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "LINE 公布台灣貼圖使用分析：Z 世代偏好無厘頭，40 世代愛實用",
+          "summary": "LINE 台灣發布貼圖使用數據分析，Z 世代使用者偏好無厘頭、搞笑風格貼圖，40 多歲族群則偏好可直接回覆的實用型貼圖。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taipei Times",
+              "time": "12/7",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/07/2003869019"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "社會、文化、觀光、運動",
+      "items": [
+        {
+          "title": "12 月罕見高溫：屏東三地門 34 度，台北信義、天母 31.3 度逼近 1934 年紀錄",
+          "summary": "受偏南風影響，12/6 全台多處氣溫超過 30 度，屏東三地門達 34 度，台北信義、天母測得 31.3 度，接近台北測站 1934 年 12 月 22 日創下的 31.5 度紀錄；台北測站當日正式最高溫待確認。氣象署預報週三起鋒面與東北季風南下，北部、東部將轉涼有雨。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taipei Times",
+              "time": "12/6",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868979"
+            },
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/6",
+              "url": "https://focustaiwan.tw/society/202612060003"
+            },
+            {
+              "outlet": "NOWnews",
+              "time": "12/6",
+              "url": "https://www.nownews.com/news/6898630"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "新北基隆山步道發現遺體，疑為 10 月底失蹤的日本旅客",
+          "summary": "新北市瑞芳區基隆山步道 12/6 上午發現一具男性遺體，身上無證件，但衣著與 10/29 在九份隨旅行團走失的日本旅客 Yoshinori Sato 相符。警方已請旅行社通知其妻來台指認，確認身分後將進行解剖。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/6",
+              "url": "https://focustaiwan.tw/society/202612060006"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導；身分尚待確認"
+        },
+        {
+          "title": "桃園宮廟主委遭槍殺，檢方聲請羈押 69 歲嫌犯",
+          "summary": "桃園發生宮廟主委遭槍擊身亡案件，檢方 12/6 向法院聲請羈押涉案的 69 歲男子。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/6",
+              "url": "https://focustaiwan.tw/society/202612060013"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "新竹婦人遭冒充蘋果客服詐騙，三天損失逾 50 萬元",
+          "summary": "新竹縣一名 50 歲婦人接到假冒蘋果客服的詐騙，在三天內被騙走超過新台幣 50 萬元，警方提醒民眾提高警覺。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taipei Times",
+              "time": "12/7",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/07/2003869022"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    }
+  ],
+  "search_notes": {
+    "not_found": [
+      "Reuters、AP、AFP、Bloomberg、BBC、NYT、WSJ、FT、The Guardian、The Economist：未找到窗口內（12/6 週日）涉台原創報導",
+      "NHK、Kyodo、Asahi、Yonhap、SCMP、Straits Times、Nikkei Asia（英文）：未找到窗口內涉台新報導",
+      "DW、France 24、Le Monde、Al Jazeera：未找到窗口內涉台報導",
+      "新華社、環球時報：未找到窗口內涉台報導（12/6 為週日，國台辦無例行記者會）",
+      "Reagan 國防論壇（美國時間 12/5）：未找到 Hegseth 談及台灣的報導",
+      "WebFetch 無法連線 focustaiwan.tw、taipeitimes.com、taiwannews.com.tw（環境網路限制），本日內容皆以搜尋結果摘要彙整，細節以原文為準"
+    ],
+    "paywalled": [
+      "日本經濟新聞「台灣危機」系列：只看得到標題與導言"
+    ]
+  }
+}
