@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-08",
+  "window": "2026-12-07 06:00 – 2026-12-08 05:00（台北時間）",
+  "highlights": [
+    "輝達表示正重新檢視部分在台灣的受管制產品出貨是否符合美國法規，台股 12/7 重挫 2,077 點、跌幅 5.07%，創史上第四大單日點數跌幅，台積電跌 5.3%，日韓股市同步走弱。",
+    "陸委會表示，審查上海市代表團來台參加雙城論壇時，將把中國軍事活動、灰色地帶侵擾與跨境鎮壓列入考量；空軍則規劃引進美製高空長航時無人機。",
+    "捷克前內政部長拉庫桑率團訪台並拜會賴清德總統，盼深化社會韌性交流；美國參議員在雷根國防論壇呼籲強化台灣自我防衛。"
+  ],
+  "categories": [
+    {
+      "id": "security",
+      "name": "兩岸與軍事安全",
+      "items": [
+        {
+          "title": "陸委會：審查上海代表團來台參加雙城論壇，將考量中國軍事與灰色地帶威脅",
+          "summary": "陸委會主委邱垂正表示，12/8 跨部會審查上海市代表團參加台北上海雙城論壇的入境申請時，會把北京的軍事活動、灰色地帶侵擾與跨境鎮壓納入考量，並強調論壇應有利於台灣整體，而非僅是台北市政府。陸委會也指台北市府提交的上海代表名單仍不完整；論壇預計 12 月中下旬在台北舉行。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {"outlet": "中央社 Focus Taiwan", "time": "12/7", "url": "https://focustaiwan.tw/politics/202612070014"},
+            {"outlet": "Taipei Times", "time": "12/7", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/07/2003869048"}
+          ],
+          "local": [
+            {"outlet": "自由時報（經 Taipei Times 引述）", "note": "引述未具名官員稱，將比照往例，不准地方台辦副主任以上層級官員入境；陸委會僅表示依法審查、結果不公開，此點待確認。", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/07/2003869048"}
+          ]
+        },
+        {
+          "title": "空軍規劃引進美製高空長航時無人機，用於監控共軍活動",
+          "summary": "根據空軍年度預算報告，空軍規劃引進美製高空長航時無人機（報導指為 MQ-9B 系列），飛行高度可達 4 萬呎以上、滯空逾 30 小時，用於監控台海周邊共軍動態。報導指出採購數量、預算與時程都還沒定案，且須先讓國產騰雲二型（Albatross II）中空無人機量產。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Taipei Times", "time": "12/8", "url": "https://www.taipeitimes.com/News/front/archives/2026/12/08/2003869068"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導；標題稱「inducts」與內文「尚未定案」有落差，細節待確認。"
+        },
+        {
+          "title": "陸委會：自組團赴中國旅遊仍屬允許範圍",
+          "summary": "陸委會在立法院說明，政府禁止旅行社招攬赴中團體旅遊的措施，並未限制民眾個人赴中旅遊，自行組團再委託旅行社安排的行程也仍可成行。陸委會過去已說明，這類自組團不屬於「主動招攬」的禁令範圍，但旅行社須告知旅客相關風險。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Taipei Times", "time": "12/8", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/08/2003869082"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導；只看得到標題與片段，發言者職稱待確認。"
+        }
+      ]
+    },
+    {
+      "id": "diplomacy",
+      "name": "國際外交",
+      "items": [
+        {
+          "title": "捷克前內政部長拉庫桑訪台，與賴總統談社會韌性合作",
+          "summary": "捷克「市長與獨立人士黨」（STAN）主席、前內政部長拉庫桑（Vít Rakušan）率跨黨派議員團訪台，行程至 12/12。他拜會賴清德總統時介紹捷克內政部編製的「72 小時」緊急應變手冊，表示希望與台灣在社會韌性領域有更多交流；賴總統則提及台灣的全民安全指引。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社 Focus Taiwan", "time": "12/7", "url": "https://focustaiwan.tw/politics/202612070008"},
+            {"outlet": "Taipei Times", "time": "12/8", "url": "https://www.taipeitimes.com/News/front/archives/2026/12/08/2003869067"}
+          ]
+        },
+        {
+          "title": "美國參議員在雷根國防論壇呼籲強化台灣自我防衛，點名國民黨為最大阻礙",
+          "summary": "美國民主黨參議員蓋耶哥（Ruben Gallego）與共和黨參議員班克斯（Jim Banks）在加州雷根國防論壇上表示，華府應協助台灣強化自我防衛。蓋耶哥認為國民黨是目前台灣建立防衛的最大阻礙，並說美方協助終究取決於台灣人自身的決心。國民黨過去回應，支持強化國防，但有權審查預算、不簽「空白支票」。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Taipei Times", "time": "12/8", "url": "https://www.taipeitimes.com/News/front/archives/2026/12/08/2003869066"},
+            {"outlet": "News Minimalist", "time": "12/7", "url": "https://www.newsminimalist.com/articles/us-senator-urges-taiwan-to-show-self-defense-resolve-calls-kmt-biggest-obstacle-a69a1297"}
+          ],
+          "note": "論壇於美國時間 12/5–12/6 舉行，台灣媒體於窗口內報導。"
+        },
+        {
+          "title": "駐泰代表藍夏禮傳將接任外交部政務次長",
+          "summary": "中央社報導，駐泰國代表藍夏禮（Peter Lan）將在現任次長葛葆萱退休後接任外交部政務次長，人事尚待正式生效。藍夏禮 2025 年 7 月起派駐曼谷，先前曾任外交部亞東太平洋司司長及駐聖文森大使。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社 Focus Taiwan", "time": "12/7", "url": "https://focustaiwan.tw/politics/202612070020"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導；次長職稱（政務或常務）待確認。"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "經濟財經",
+      "items": [
+        {
+          "title": "台股重挫 5.07%，收 38,886 點，創史上第四大單日點數跌幅",
+          "summary": "台股 12/7 是輝達揭露重新檢視在台出貨後的第一個交易日，加權指數下跌 2,077.18 點、收 38,886.28 點，台積電跌 5.3%、聯發科跌 3.3%，外資賣超約新台幣 107 億元。彭博與法新社都指出，市場同時擔心美國收緊晶片出口管制；日本株式新聞指出，日經指數與韓股也被台股拖累走低。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Bloomberg（經 Yahoo Finance 轉載）", "time": "12/7", "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html"},
+            {"outlet": "Bloomberg（日文）", "time": "12/7", "url": "https://www.bloomberg.com/jp/news/articles/2026-12-07/TPNN10KJH6V400"},
+            {"outlet": "AFP（經 Malay Mail 轉載）", "time": "12/7", "url": "https://www.malaymail.com/news/money/2026/12/07/taiwan-stocks-plunge-more-than-5pc-in-chipmaker-selloff/246327"},
+            {"outlet": "みんかぶ（日文）", "time": "12/7 17:29", "url": "https://fx.minkabu.jp/news/386417"}
+          ],
+          "local": [
+            {"outlet": "中央社", "note": "強調這是台股史上第四大單日點數跌幅，並列出外資賣超金額。", "url": "https://focustaiwan.tw/business/202612070013"},
+            {"outlet": "中央社（中文）", "note": "盤後收盤快訊。", "url": "https://www.cna.com.tw/news/afe/202612070113.aspx"}
+          ]
+        },
+        {
+          "title": "股市重挫但新台幣逆勢走升，收 32.955 元",
+          "summary": "台股大跌當天，新台幣兌美元反而走強，收在 32.955 元。新台幣上週一度跌破 33 元關卡，央行先前說明貶值主因是美元走強、外資賣台股與股利匯出。",
+          "prc": false,
+          "sources": [
+            {"outlet": "BigGo Finance", "time": "12/7", "url": "https://finance.biggo.com/news/23335d2c-19fa-4fc1-832b-610b6bcdd4c0"}
+          ],
+          "local": [
+            {"outlet": "中央社 Focus Taiwan", "note": "台北外匯市場收盤報導。", "url": "https://focustaiwan.tw/business/202612070011"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "semiconductor",
+      "name": "半導體與供應鏈",
+      "items": [
+        {
+          "title": "輝達重新檢視在台受管制產品出貨，市場憂風險擴及整條 AI 供應鏈",
+          "summary": "輝達向美國證管會申報延後提交季報，並表示正重新評估部分在台灣出貨的受管制產品是否符合美國法規，但沒有說明涉及哪些產品或客戶。彭博引述策略師指出，這件事正從單一公司治理風險轉為更廣的供應鏈風險；輝達延長後的季報申報期限為 12/9，市場關注屆時是否揭露更多細節。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {"outlet": "Bloomberg（經 Yahoo Finance 轉載）", "time": "12/7", "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html"},
+            {"outlet": "Tech Times", "time": "12/7", "url": "https://www.techtimes.com/articles/332275/20261207/nvidia-10-q-delay-quarterly-report-late-company-withdraws-reliance-pwc-controls-report.htm"},
+            {"outlet": "Chip Dispatch", "time": "12/7", "url": "https://chipdispatch.com/articles/nvidia-s-taiwan-shipment-review-knocks-4-off-tsmc-8-off-celestica"},
+            {"outlet": "Invezz", "time": "12/7", "url": "https://invezz.com/news/2026/12/07/why-taiwan-stocks-crashed-nvidia-chip-export-crisis/"}
+          ]
+        },
+        {
+          "title": "經濟部研議擴大先進晶片出口管制，外媒追問細節未獲回應",
+          "summary": "經濟部 12/6 表示，正依台美對等貿易協定與貿易法研議擴大先進晶片等高科技產品的出口管制。法新社指出，經濟部未回覆進一步提問；Chip Dispatch 引述元大的估計，直接影響可能不到台灣總出口的 6.8%。管制範圍與生效日期都還沒公布。",
+          "prc": false,
+          "sources": [
+            {"outlet": "AFP（經 Malay Mail 轉載）", "time": "12/7", "url": "https://www.malaymail.com/news/money/2026/12/07/taiwan-stocks-plunge-more-than-5pc-in-chipmaker-selloff/246327"},
+            {"outlet": "Chip Dispatch", "time": "12/7", "url": "https://chipdispatch.com/articles/taiwan-weighs-tighter-chip-export-controls-as-tsmc-drops-5-3"}
+          ],
+          "note": "經濟部宣布研議擴大管制為 12/6 消息（前一期已收錄），本則為 12/7 的後續報導。"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "科技與產業",
+      "items": [
+        {
+          "title": "銅箔廠前研發主管涉竊 539 萬筆營業秘密給中國企業，檢方求刑 9 年",
+          "summary": "檢方起訴一名曾任長春金屬（Chernan Metal，中文名待確認）與台燿科技的 57 歲前研發主管，指他被中國高階銅箔大廠九江德福科技以高薪延攬，涉嫌未經授權複製約 539 萬筆高頻銅箔製程資料，依營業秘密法求刑 9 年。高頻銅箔用於 AI 伺服器等高頻電路板；英文報導對其姓氏拼法不一（Song／Sung）。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社 Focus Taiwan", "time": "12/7", "url": "https://focustaiwan.tw/society/202612070016"},
+            {"outlet": "Taipei Times", "time": "12/8", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/08/2003869079"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "社會、文化、觀光、運動",
+      "items": [
+        {
+          "title": "台北連續三天 30 度以上，12/7 達 31.1 度",
+          "summary": "中央社報導，台北 12/7 最高溫 31.1 度，為台北站 12 月歷史第三高，且已連續三天達 30 度以上，可能出現第四天的紀錄。氣象署認為與聖嬰現象及太平洋高壓偏強有關；台北 12 月最高溫紀錄是 1934 年的 31.5 度。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社 Focus Taiwan", "time": "12/7", "url": "https://focustaiwan.tw/society/202612070021"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導；31.1 度與「歷史第三高」取自搜尋摘要，以原文為準。"
+        },
+        {
+          "title": "前軍情局長汪希苓辭世，享壽 97 歲",
+          "summary": "曾任國防部情報局長、因 1984 年作家江南（劉宜良）命案被判無期徒刑的汪希苓，於 12/6 晚間辭世。他 1991 年獲假釋，生前否認蔣家涉入江南案；他也曾參與引進美製潛艦、建立海軍潛艦部隊。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Taipei Times", "time": "12/8", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/08/2003869081"},
+            {"outlet": "Taiwan News", "time": "12/7", "url": "https://www.taiwannews.com.tw/"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導；Taiwan News 只取得首頁標題。"
+        },
+        {
+          "title": "桃園捷運升級行動支付，預計明年 3 月全閘門支援感應付款",
+          "summary": "桃園捷運 12/8 起分階段升級行動支付系統，目標 2027 年 3 月前所有閘門都能感應付款，支援的國際信用卡組織將從 4 家增為 6 家。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社 Focus Taiwan", "time": "12/7", "url": "https://focustaiwan.tw/society/202612070015"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        },
+        {
+          "title": "食藥署抽查美食街，4 家業者違規遭罰",
+          "summary": "食藥署公布 2026 年全國美食街稽查結果，共稽查 220 家業者、抽驗 125 件食材與產品，4 家美食街餐飲業者違規遭裁罰。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社 Focus Taiwan", "time": "12/7", "url": "https://focustaiwan.tw/society/202612070010"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        }
+      ]
+    }
+  ],
+  "search_notes": {
+    "not_found": [
+      "Reuters、AP、NYT、WSJ、FT、BBC、The Guardian、The Economist：未找到窗口內涉台原創報導（台股與輝達相關以彭博、法新社為主）",
+      "NHK、Kyodo、Asahi、Yonhap、SCMP、Straits Times：未找到窗口內涉台新報導；Nikkei Asia 首頁有輝達審查台灣出貨的標題，但未取得單篇連結與時間",
+      "DW、France 24、Le Monde、Al Jazeera：未找到窗口內涉台報導",
+      "新華社、環球時報：未找到窗口內涉台報導，本期無中國官方對照",
+      "國防部共機、共艦每日動態：未找到窗口內國際媒體轉載",
+      "WebFetch 無法連線 focustaiwan.tw、taipeitimes.com、malaymail.com、finance.yahoo.com（環境網路限制），本日內容皆以搜尋結果摘要彙整，細節以原文為準"
+    ],
+    "paywalled": [
+      "Bloomberg（台股一時重挫 5%、輝達出貨再點檢）：只看得到標題與導言",
+      "Nikkei Asia（輝達調查台灣出貨並延後財報）：只看得到標題"
+    ]
+  }
+}
