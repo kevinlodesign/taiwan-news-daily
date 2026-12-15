@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-16",
+  "window": "2026-12-15 06:00 – 2026-12-16 05:00（台北時間）",
+  "highlights": [
+    "上海副市長盧山率團抵台出席 16 日雙城論壇，法新社、路透社都提到，台灣首次拒絕上海市台辦正、副主任入境，國台辦則指責台方設障礙。",
+    "路透社報導輝達暫停對中國出貨仍合規的 AI 晶片，再加上市場對 AI 的疑慮，台股 15 日重挫 926 點、跌 2.5%，台積電盤中跌破 2,000 元。",
+    "川習邁阿密晚宴前，外媒聚焦凍結近一年、約 140 億美元的對台軍售案；白宮表示這次會面預計不會有具體宣布。"
+  ],
+  "categories": [
+    {
+      "id": "security", "name": "兩岸與軍事安全",
+      "items": [
+        {
+          "title": "上海副市長盧山率團抵台出席雙城論壇，上海市台辦正副主任首度遭拒入境",
+          "summary": "法新社與路透社報導，上海副市長盧山 15 日抵達松山機場，率團出席 16 日的台北上海雙城論壇，機場外有民眾抗議。台方拒絕上海市台辦主任金梅、副主任李驍東入境，是論壇 2010 年開辦以來首見；國台辦指責台北設障礙，陸委會反駁說已核准約百名團員。路透社形容這是兩岸僅存的高層級官方對話，論壇預計簽署時尚與交通合作備忘錄。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {"outlet": "AFP（經 Jiji Press 轉載）", "time": "12/15", "url": "https://jen.jiji.com/afp/20261215049704a/"},
+            {"outlet": "AFP（經 The Star 轉載）", "time": "12/15", "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/15/chinese-delegation-makes-rare-trip-to-taiwan"},
+            {"outlet": "AFP（經 La Libre Belgique 轉載，法文）", "time": "12/15", "url": "https://www.lalibre.be/international/asie/2026/12/15/une-delegation-chinoise-effectue-une-rare-visite-a-taiwan-L7UG6EZ6AJG6NB7RDFGGP7732I/"},
+            {"outlet": "Reuters（經 US News 轉載）", "time": "12/15", "url": "https://www.usnews.com/news/world/articles/2026-12-15/shanghai-vice-mayor-arrives-in-taipei-for-only-remaining-high-level-china-taiwan-dialogue"},
+            {"outlet": "Reuters（經 Yahoo News Singapore 轉載）", "time": "12/15", "url": "https://sg.news.yahoo.com/shanghai-vice-mayor-arrives-taipei-070919577.html"}
+          ],
+          "note": "國台辦的批評出自 12/9 例行記者會，經法新社轉述；本次未找到新華社 15 日的相關原文。"
+        },
+        {
+          "title": "南韓警方調查潛艦魚雷發射管疑非法出口台灣，卓榮泰不予置評",
+          "summary": "韓國中央日報英文版報導，南韓慶尚南道警方正在調查兩名前海軍軍官，懷疑他們在 2022 至 2023 年間透過出口公司，把潛艦魚雷發射管、儲存裝置和陸上測試設施運到台灣，可能與國造潛艦「海鯤號」有關。行政院長卓榮泰 15 日以潛艦計畫高度機密為由不予評論。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Korea JoongAng Daily", "time": "12/15（待確認）", "url": "https://www.koreajoongangdaily.com/korea/defense-contractor-chief-under-investigation-for-smuggling-sub-equipment-to-taiwan/13022582"}
+          ],
+          "local": [
+            {"outlet": "中央社（Focus Taiwan）", "note": "重點放在卓榮泰以機密為由不評論。", "url": "https://focustaiwan.tw/politics/202612150015"},
+            {"outlet": "Taipei Times", "note": "以南韓報導質疑魚雷管來源為題，並提到台船先前說海鯤號魚雷管是進口的。", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869555"}
+          ]
+        },
+        {
+          "title": "南華早報：台灣清查 47 座屋頂衛星定位基站，憂成共軍助力",
+          "summary": "南華早報報導，台灣當局正在調查 47 座安裝在民宅屋頂的衛星導航基準站，並警告民眾不要讓業者未經授權裝設。國安官員認為，這些 GEODNET 設備可能在兩岸衝突時提高共軍的打擊精度；GEODNET 在美國和新加坡註冊，但台方說它的核心技術和中國國防工業關係密切。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {"outlet": "South China Morning Post", "time": "12/15", "url": "https://scmp.com/news/china/politics/article/3378031/taiwan-investigates-47-rooftop-navigation-units-flagging-potential-pla-use"}
+          ]
+        },
+        {
+          "title": "賴清德：2024 年以來至少 24 名台灣人因宗教原因在中國被拘",
+          "summary": "賴清德總統表示，2024 年以來中國至少因宗教理由拘留 24 名台灣人，呼籲宗教團體減少不必要的赴陸行程，並提醒中國旅遊警示為第三級。海基會先前指出，一貫道信徒今年 4 至 7 月在多起案件中被拘留，至今都未獲釋。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Taipei Times", "time": "12/16", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869554"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "國安人士：基地周邊地下錢莊成中共吸收軍人主要管道",
+          "summary": "國安官員指出，軍事基地附近有幫派背景的放貸業者，是北京指使的統戰單位吸收現役軍人的主要管道之一，也威脅空軍基地安全。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Taipei Times", "time": "12/16", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869556"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "美國國會委員會報告：中國今年以假訊息與非法金流干預台灣選舉",
+          "summary": "台北時報引述一份美國國會委員會報告指出，中國今年試圖影響台灣選舉的手法包括假訊息、非法資金、監控，以及對批評者施暴。報告出自哪個委員會，本次未能從原文確認。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Taipei Times", "time": "12/16", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869553"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導；委員會名稱待確認。"
+        },
+        {
+          "title": "國防部招標 5 型無人機，預算約 9.72 億美元",
+          "summary": "中央社報導，國防部公開招標 5 種類型的無人機，計畫總額約 9.72 億美元，以公開競標方式決標。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社（Focus Taiwan）", "time": "12/15", "url": "https://focustaiwan.tw/politics/202612150019"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導；各機型名稱與數量待確認。"
+        }
+      ]
+    },
+    {
+      "id": "diplomacy", "name": "國際外交",
+      "items": [
+        {
+          "title": "川習邁阿密晚宴前，140 億美元對台軍售案受外媒關注",
+          "summary": "川普 15 日（美東時間）在 G20 峰會後設宴款待習近平，這是兩人今年第四次見面。外媒指出，約 140 億美元的對台軍售案自 5 月北京峰會後一直被擱置，可能是晚宴上的潛在議題；白宮表示這次會面預計不會有具體宣布。另一個焦點是 1 月 10 日到期的美中貿易休戰。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {"outlet": "ANI", "time": "12/15", "url": "https://www.aninews.in/news/world/us/trump-xi-set-for-fourth-meeting-this-year-over-g20-dinner-in-miami-amid-trade-chip-tensions20261215211714/"},
+            {"outlet": "bne IntelliNews", "time": "12/15（待確認）", "url": "https://www.intellinews.com/taiwans-frozen-14bn-us-arms-deal-hangs-over-trump-xi-talks-in-miami/"},
+            {"outlet": "South China Morning Post", "time": "12/15（待確認）", "url": "https://scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage"},
+            {"outlet": "風傳媒（英文版）", "time": "12/15", "url": "https://world.storm.mg/articles/1191215"}
+          ],
+          "note": "晚宴在台北時間 16 日上午舉行，已超出本期時間範圍；會談結果請見下期。"
+        },
+        {
+          "title": "美方盼各國加碼援助海地，外交部：與理念相近夥伴討論中",
+          "summary": "美國國務卿魯比歐呼籲各國支持海地打擊幫派的國際安全部隊後，外交部發言人蕭光偉在例行記者會上沒有證實美方是否要求台灣增加出資，只說正和包括美國在內的夥伴討論如何協助海地。外交部列舉過去提供稻米、醫療設備和防彈背心等援助，今年也是台海建交 70 週年。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社（Focus Taiwan）", "time": "12/15", "url": "https://focustaiwan.tw/politics/202612150008"},
+            {"outlet": "Taipei Times", "time": "12/16", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869558"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    },
+    {
+      "id": "finance", "name": "經濟財經",
+      "items": [
+        {
+          "title": "AI 疑慮再起，台股重挫 926 點、跌 2.5% 收 36,102 點",
+          "summary": "美股晶片股前一晚重挫，市場對 AI 前景的疑慮升溫，加權指數 15 日收在 36,102.06 點，下跌 926.11 點、跌幅 2.50%，盤中一度跌破 36,000 點。南韓 KOSPI 同步下跌約 2.4%，SK 海力士和三星電子跌幅居前。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Finimize", "time": "12/15", "url": "https://finimize.com/content/asia-stocks-fell-as-nvidia-paused-some-ai-chip-shipments-to-china"},
+            {"outlet": "ad-hoc-news（德國）", "time": "12/15", "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/taiwan-weighted-closes-2-50-prozent-lower-at-36-102-06-on-ai-fears/70674541"}
+          ],
+          "local": [
+            {"outlet": "中央社（Focus Taiwan）", "note": "提供盤中高低點（36,694.53／35,980.87）。", "url": "https://focustaiwan.tw/business/202612150013"},
+            {"outlet": "中央社", "note": "12 月台指期收 35,967 點，下跌 1,137 點，跌幅比現貨更大。", "url": "https://www.cna.com.tw/news/afe/202612150150.aspx"}
+          ]
+        },
+        {
+          "title": "股匯齊跌，新台幣貶值，美元收 33.118 元",
+          "summary": "台股重挫的同時新台幣走弱，台北外匯市場美元兌新台幣 15 日收在 33.118 元。市場關注央行 17 日理監事會的利率決策。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社（Focus Taiwan）", "time": "12/15", "url": "https://focustaiwan.tw/business/202612150017"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導；新台幣當日貶值幅度待確認。"
+        }
+      ]
+    },
+    {
+      "id": "semiconductor", "name": "半導體與供應鏈",
+      "items": [
+        {
+          "title": "路透：輝達暫停對中國出貨仍合規的 AI 晶片，台灣晶片股跟跌",
+          "summary": "路透社報導，輝達已暫停向中國交付 L20、RTX Pro 5000、RTX Pro 6000D 等仍符合美國出口規定的 AI 晶片，也取消原定 12 月出貨的 RTX Pro 5500 伺服器，原因與期限不明。消息傳出後輝達股價下跌約 2.7%，台積電 ADR 在美股早盤下跌 1.21% 至 319.29 美元。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Reuters（經 GuruFocus 轉載）", "time": "12/15", "url": "https://www.gurufocus.com/news/9257551/nvidia-stocks-fall-269-after-reuters-reports-halt-to-chinacompliant-ai-chip-shipments"},
+            {"outlet": "Reuters（經 TradingView／GuruFocus 轉載）", "time": "12/15", "url": "https://www.tradingview.com/news/gurufocus:779fbea7c094b:0-tsmc-stocks-fall-1-21-as-nvidia-china-shipment-report-hits-taiwan-chip-shares/"},
+            {"outlet": "Yahoo Finance", "time": "12/15", "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-suspends-china-shipments-ai-115526807.html"}
+          ]
+        },
+        {
+          "title": "德媒：輝達問題拖累，台積電股價跌破 2,000 元",
+          "summary": "德國財經網站報導，台積電股價 15 日跌破新台幣 2,000 元，同時加權指數盤中跌逾千點，並把跌勢歸因於輝達對中出貨受阻。台灣財經媒體也指出，台積電盤中失守 2,000 元後一度收復。",
+          "prc": false,
+          "sources": [
+            {"outlet": "klamm.de（德國）", "time": "12/15", "url": "https://klamm.de/news/warum-die-tsmc-aktie-faellt-waehrend-taiwans-markt-ueber-1000-punkte-verliert-82Nd8da064.html"}
+          ],
+          "local": [
+            {"outlet": "上報（經 PChome 轉載）", "note": "開盤重挫逾 700 點時，台積電就已失守 2,000 元。", "url": "https://news.pchome.com.tw/finance/upmedia/20261215/index-79729694022183236003.html"}
+          ],
+          "note": "台積電收盤價待確認。"
+        }
+      ]
+    },
+    {
+      "id": "tech", "name": "科技與產業",
+      "items": [
+        {
+          "title": "勞動部發布職場 AI 指引：不得僅以導入 AI 為由解僱員工",
+          "summary": "政府發布職場與校園的 AI 使用指引。勞動部說明，事業性質沒有改變時，雇主不能只因為導入 AI 就資遣員工。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社（Focus Taiwan）", "time": "12/15", "url": "https://focustaiwan.tw/society/202612150024"},
+            {"outlet": "Taipei Times", "time": "12/16", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869561"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "蕭美琴：關鍵基礎設施去年每天遭逾 200 萬次網路入侵",
+          "summary": "副總統蕭美琴 15 日在數位韌性論壇上表示，AI 讓網路攻擊門檻降低，台灣必須強化數位防禦。她指出，去年台灣關鍵基礎設施每天遭遇超過 200 萬次入侵嘗試。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Taiwan News", "time": "12/15", "url": "https://www.taiwannews.com.tw/news/6488921"},
+            {"outlet": "Taipei Times", "time": "12/16", "url": "https://www.taipeitimes.com/News/front/archives/2026/12/16/2003869543"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    },
+    {
+      "id": "society", "name": "社會、文化、觀光、運動",
+      "items": [
+        {
+          "title": "桃園住宅火警，一名婦人與兩名孩童罹難",
+          "summary": "桃園一處住宅 14 日晚間發生火警，受困的一名婦人和兩名孩童送醫後，仍搶救不治。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社（Focus Taiwan）", "time": "12/15", "url": "https://focustaiwan.tw/society/202612150005"},
+            {"outlet": "Taipei Times", "time": "12/15", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/15/2003869514"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "越南作家奪下第 11 屆移民工文學獎首獎",
+          "summary": "第 11 屆台灣移民工文學獎揭曉，由一名越南作家拿下首獎；得獎者姓名與作品名稱待確認。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社（Focus Taiwan）", "time": "12/15", "url": "https://focustaiwan.tw/culture/202612150011"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "疾管署：明年 1 月 5 日起擴大公費流感疫苗對象",
+          "summary": "疾管署宣布，從明年 1 月 5 日起，所有尚未接種的 65 歲以上民眾都可以免費接種加強型流感疫苗。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Taipei Times", "time": "12/16", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869563"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    }
+  ],
+  "search_notes": {
+    "not_found": [
+      "Reuters：除雙城論壇與輝達出貨兩則外，未找到本時段其他以台灣為主的報導",
+      "AP、NYT、WSJ、BBC、The Guardian、The Economist：未找到本時段以台灣為主的新報導",
+      "Bloomberg：未找到本時段台股或新台幣的新報導（只找到舊文）",
+      "Nikkei、NHK、Kyodo、Asahi、Yonhap、Straits Times：未找到本時段台灣相關新報導",
+      "DW、France 24、Le Monde、Al Jazeera：未找到本時段台灣相關報導（法文報導僅見法新社轉載）",
+      "新華社、環球時報：未找到 12/15 涉台報導原文；國台辦對雙城論壇的批評經法新社轉述",
+      "本次執行環境無法直接開啟新聞網站（WebFetch 被網路政策阻擋），內容依搜尋結果摘要整理，部分發布時間只能確認到日期"
+    ],
+    "paywalled": [
+      "South China Morning Post：GEODNET 基站調查、川習會報導（僅見標題與導言）",
+      "Reuters：輝達暫停對中出貨原文（經 GuruFocus、TradingView 轉述）"
+    ]
+  }
+}
