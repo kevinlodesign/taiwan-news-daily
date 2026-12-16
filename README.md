@@ -58,6 +58,25 @@ git add -A && git commit -m "news: 2026-11-13" && git push
 | `tech` | 科技與產業 |
 | `society` | 社會、文化、觀光、運動 |
 
+## 編輯重點：財經優先（2026-12-16 起）
+
+每日摘要以**國際經濟、財經，以及與台灣相關的財經新聞**為主軸，其他分類照常收錄但比重降低。
+
+**則數配置**（總數仍為 15～25 則）
+- `finance` 至少 5 則，`finance` 加 `semiconductor` 合計至少占全部的 40%。
+- 「今日 3 大重點」至少 1 點是財經或市場新聞。
+
+**`finance` 要涵蓋的內容**
+1. **台灣市場快照**（每天固定 1 則）：加權指數收盤與漲跌、外資買賣超、新台幣收盤價與升貶、台積電收盤價。查不到的數字標「待確認」。
+2. **台灣總體經濟**：出口與外銷訂單、GDP 與經濟成長預測、CPI、央行利率與匯率政策、主權基金、外資動向、關稅與對美貿易談判。
+3. **影響台灣的國際經濟**：Fed、日銀、歐洲央行、中國人行的利率決策；美國關稅與美中貿易休戰；美國 CPI、就業等重要數據；美股與亞洲股市大幅波動；油價與美元走勢。這類新聞可以收錄，即使原文沒有直接提到台灣；但「對台灣的影響」只能寫來源有提到的內容，不可自行推論。
+4. 國際經濟新聞放在 `finance`；晶片、AI 供應鏈和出口管制仍放在 `semiconductor`。
+
+**搜尋建議**
+- 國際財經媒體：Bloomberg、Reuters、FT、WSJ、CNBC、Nikkei Asia（日經）、MarketScreener、Investing.com。
+- 關鍵字：Taiex、Taiwan dollar、Taiwan exports、Taiwan central bank、foreign investors Taiwan stocks、Taiwan GDP forecast、Fed rate decision、US tariffs、Asian markets、台股 外資、新台幣 收盤、出口 海關。
+- 台灣財經對照：除中央社、聯合報、自由時報外，也可以用經濟日報、工商時報、鉅亨網做 local 對照。
+
 ## 配圖
 
 不放圖片，網站維持純文字。
