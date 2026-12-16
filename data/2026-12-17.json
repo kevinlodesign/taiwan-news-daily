@@ -1,0 +1,462 @@
+{
+  "date": "2026-12-17",
+  "window": "2026-12-16 06:00 – 2026-12-17 05:00（台北時間）",
+  "highlights": [
+    "川習邁阿密晚宴後，中方紀要稱川普「不支持台灣領導人想法與舉動」並願出口更多晶片，白宮未證實，外交部批北京扭曲事實。",
+    "台股 16 日盤中重挫逾千點後 V 轉，收漲 764 點至 36,866 點，台積電收 2,020 元，新台幣小升至 33.098 元；市場關注央行 17 日利率決策。",
+    "台積電選定德州設 226 億美元新廠區；台日同日在東京簽署經濟架構協議，涵蓋 5 大優先領域。"
+  ],
+  "categories": [
+    {
+      "id": "security",
+      "name": "兩岸與軍事安全",
+      "items": [
+        {
+          "title": "雙城論壇在台北落幕，蔣萬安呼籲減少兩岸軍事對峙",
+          "summary": "第 17 屆台北上海雙城論壇 16 日在台北舉行，上海副市長盧山率約百人代表團出席，雙方簽署時尚產業與交通兩項合作備忘錄。台北市長蔣萬安在閉幕致詞中把城市對話和減少兩岸軍機、軍艦活動連結，並表示論壇原則上會持續舉辦。南華早報指出，這次論壇是在兩岸關係冷淡的背景下舉行。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "South China Morning Post",
+              "time": "12/16",
+              "url": "https://www.scmp.com/news/china/politics/article/3378317/taipei-mayor-vows-annual-shanghai-forum-will-continue-amid-cross-strait-chill"
+            },
+            {
+              "outlet": "Yahoo Actualités（法文，原始通訊社待確認）",
+              "time": "12/16",
+              "url": "https://fr.news.yahoo.com/d%C3%A9l%C3%A9gation-chinoise-effectue-rare-visite-135059037.html"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社（Focus Taiwan）",
+              "note": "陸委會回應時指出，近日共機、共艦對台騷擾並未減少。",
+              "url": "https://focustaiwan.tw/politics/202612160018"
+            },
+            {
+              "outlet": "Taipei Times",
+              "note": "記者追問是否也在指責台灣時，蔣萬安表示他一向譴責任何升高兩岸緊張的軍事行為。",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869629"
+            }
+          ]
+        },
+        {
+          "title": "國台辦警告：台獨若越過紅線將採「堅決措施」",
+          "summary": "國台辦發言人陳斌華 16 日回應賴清德「以實力換取和平」的說法，表示若台獨勢力越過主權與領土完整的紅線，北京將採取堅決措施並予以「沉重打擊」。路透社與土耳其安納杜魯通訊社都報導了這項警告，新華社版本強調台獨與台海和平「水火不容」。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Reuters（經 Kayhan 轉載）",
+              "time": "12/16",
+              "url": "https://kayhan.ir/en/news/156809/china-warns-of-resolute-measures-if-taiwan-independence-forces-cross-red-line"
+            },
+            {
+              "outlet": "Anadolu Agency",
+              "time": "12/16",
+              "url": "https://www.aa.com.tr/en/asia-pacific/china-warns-of-resolute-measures-if-taiwan-independence-forces-cross-red-line/4160908"
+            },
+            {
+              "outlet": "新華社（經中國經濟網英文版）",
+              "time": "12/16",
+              "url": "http://en.ce.cn/main/latest/202612/t20261216_3332403.shtml"
+            }
+          ],
+          "note": "路透原文未能直接開啟，依轉載版本整理；新華社版本僅供對照。"
+        },
+        {
+          "title": "國安局：動員警方定期查察逾 630 處軍事據點周邊場所",
+          "summary": "國安局 16 日表示，已動員警方定期查察軍事與海巡據點周邊超過 630 處場所，檢查是否與中國情蒐活動有關。這是延續近期對基地周邊滲透管道的關注。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taipei Times",
+              "time": "12/17",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869615"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "M1A2T 戰車首度參與聯勇演習實彈射擊",
+          "summary": "陸軍 16 日上午在屏東以美製 M1A2T 艾布蘭戰車進行實彈射擊，這是該型戰車首次出現在聯勇系列演習中。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taipei Times",
+              "time": "12/17",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869616"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    },
+    {
+      "id": "diplomacy",
+      "name": "國際外交",
+      "items": [
+        {
+          "title": "中方稱川普在邁阿密晚宴表示「不支持台灣領導人想法與舉動」，白宮未證實",
+          "summary": "川普與習近平 15 日晚間（美東時間）在邁阿密 G20 後共進晚宴，中國外交部與新華社的中文紀要稱，川普表示美國對台政策不變，且不支持台灣領導人的想法與舉動。NBC、自由亞洲電台與澳洲 ABC 都指出白宮尚未發布自己的會談紀要，中方英文版紀要也沒有提到台灣；約 140 億美元的對台軍售案仍處於擱置。時事通信社則報導會談也觸及日本與半導體出口。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "Radio Free Asia",
+              "time": "12/16",
+              "url": "https://www.rfa.org/english/china/2026/12/16/china-trump-taiwan-leader-action/"
+            },
+            {
+              "outlet": "NBC News",
+              "time": "12/16",
+              "url": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870"
+            },
+            {
+              "outlet": "ABC News（澳洲）",
+              "time": "12/16",
+              "url": "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932"
+            },
+            {
+              "outlet": "時事通信社",
+              "time": "12/16",
+              "url": "https://jiji.com/jc/article?g=int&k=2026121600270"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社",
+              "note": "外交部批評北京刻意扭曲事實、誤導國際對美國對台政策的認知，並強調台美保持緊密聯繫。",
+              "url": "https://www.cna.com.tw/news/aipl/202612160278.aspx"
+            },
+            {
+              "outlet": "公視新聞",
+              "note": "整理中方公布內容，並指出白宮至今未發布會談聲明。",
+              "url": "https://news.pts.org.tw/article/840362"
+            }
+          ]
+        },
+        {
+          "title": "環球時報社評：川普罕見直接批評賴清德是對台獨的重擊",
+          "summary": "中國官方媒體環球時報 16 日發表社評，把中方紀要中川普的涉台說法解讀為對賴清德和台獨勢力的「沉重打擊」。此說法以中方單方面紀要為基礎，美方尚未證實。",
+          "prc": true,
+          "sources": [
+            {
+              "outlet": "環球時報",
+              "time": "12/16",
+              "url": "https://www.globaltimes.cn/page/202612/1376362.shtml"
+            }
+          ],
+          "note": "中國官方說法，僅供對照。"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "經濟財經",
+      "items": [
+        {
+          "title": "台股市場快照：盤中重挫逾千點後 V 轉，收漲 764 點至 36,866 點",
+          "summary": "加權指數 16 日盤中一度跌到 34,847.88 點，之後在台積電帶動下翻紅，收 36,866.52 點，上漲 764.46 點、漲幅 2.12%，成交值約 8,646 億元。外資小幅買超約 0.56 億元，三大法人合計買超 43.55 億元；新台幣收 33.098 元，升值 2 分；台積電收 2,020 元，漲 20 元。Investing.com 報導亞股隨晶片股反彈，南韓 KOSPI 小漲，日經 225 指數小跌。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Investing.com",
+              "time": "12/16",
+              "url": "https://au.investing.com/news/stock-market-news/asia-stocks-rise-as-chipmakers-rebound-ai-concerns-remain-4831777"
+            },
+            {
+              "outlet": "みんかぶ FX（日文）",
+              "time": "12/16 12:46",
+              "url": "https://fx.minkabu.jp/news/387268"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社",
+              "note": "台股收盤與台積電股價數據。",
+              "url": "https://www.cna.com.tw/news/afe/202612160173.aspx"
+            },
+            {
+              "outlet": "中央社",
+              "note": "新台幣收 33.098 元，成交 17.47 億美元，出口商在 33.1 元上方拋匯。",
+              "url": "https://www.cna.com.tw/news/afe/202612160204.aspx"
+            },
+            {
+              "outlet": "ETtoday",
+              "note": "外資現貨僅小買，期貨淨空單仍近 10 萬口，並賣超台新金等金融股。",
+              "url": "https://finance.ettoday.net/news/3289921"
+            },
+            {
+              "outlet": "中央社（Focus Taiwan）",
+              "note": "市場人士猜測尾盤反彈有政府資金介入。",
+              "url": "https://focustaiwan.tw/business/202612160015"
+            }
+          ]
+        },
+        {
+          "title": "美股 15 日重挫，道瓊跌 786 點",
+          "summary": "美股 15 日收盤全面下跌，道瓊工業指數跌 786.04 點、收 47,713.51 點，標普 500 指數跌 1.3% 收 6,893.46 點，那斯達克跌 0.9%。報導指出科技股和輝達前一日的跌勢拖累大盤，道瓊與那斯達克今年以來已轉為下跌。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Nasdaq.com（Zacks）",
+              "time": "12/16",
+              "url": "https://www.nasdaq.com/articles/stock-market-news-dec-16-2026"
+            }
+          ]
+        },
+        {
+          "title": "台日在東京簽署經濟架構協議，涵蓋 5 大優先領域",
+          "summary": "台灣日本關係協會會長謝長廷與日本台灣交流協會會長隅修三 16 日在東京第 50 屆台日經貿會議簽署經濟架構協議。共同社報導協議聚焦經濟韌性與創新、數位貿易、貿易便捷化等 5 個領域，並提到半導體與 AI 合作；產經新聞指出這是斷交後首份全面經濟架構，未來將再簽分領域備忘錄。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "共同社（經琉球新報）",
+              "time": "12/16",
+              "url": "https://ryukyushimpo.jp/kyodo/entry-5641054.html"
+            },
+            {
+              "outlet": "產經新聞（Yahoo!ニュース）",
+              "time": "12/16",
+              "url": "https://news.yahoo.co.jp/articles/fe15f917b77e3585d72d36ae3a0a7bd6b5a3cc54"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社",
+              "note": "經貿辦表示協議可用「堆積木」方式擴充，有助台灣爭取加入 CPTPP。",
+              "url": "https://www.cna.com.tw/news/afe/202612160273.aspx"
+            },
+            {
+              "outlet": "Taipei Times",
+              "note": "頭版報導協議簽署。",
+              "url": "https://www.taipeitimes.com/News/front/archives/2026/12/17/2003869604"
+            }
+          ]
+        },
+        {
+          "title": "央行 17 日理監事會前夕，市場關注是否升息",
+          "summary": "央行 17 日召開第四季理監事會。外匯交易員表示，部分機構押注央行升息半碼，但預期對匯市影響有限，新台幣在外資回流前仍偏弱。11 月消費者物價年增率 2.53%，仍高於央行 2% 警戒線。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社",
+              "time": "12/16",
+              "url": "https://www.cna.com.tw/news/afe/202612160280.aspx"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社（Focus Taiwan）",
+              "note": "有經濟學家認為升息半碼可能性高。",
+              "url": "https://focustaiwan.tw/business/202612140013"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "國安基金護盤滿月台股仍跌，財長：與美股連動、基本面仍佳",
+          "summary": "財政部長莊翠雲 16 日在立法院表示，台股近期下跌與美國 AI 政策不明、市場重新檢視 AI 資本支出有關，台灣經濟基本面仍佳，國安基金會審慎調整。財政部書面報告建議國安基金規模維持 1 兆元即可，立法院財委會 17 日將舉行公聽會。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "聯合新聞網",
+              "time": "12/16",
+              "url": "https://udn.com/news/story/7238/9943785"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    },
+    {
+      "id": "semiconductor",
+      "name": "半導體與供應鏈",
+      "items": [
+        {
+          "title": "台積電選定德州布拉索斯郡設新廠區，投資 226 億美元",
+          "summary": "德州州長艾伯特宣布，台積電選定布拉索斯郡設立新的半導體製造園區，第一期投資 226 億美元、預計創造 2,099 個工作機會，州政府提供合計約 2.6 億美元補助。路透社報導未提到開工時間，另有報導指出學區稅務減免協議尚待州長簽署。德國 heise 也報導這是台積電在美國的第二個廠區。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Reuters（經 The Star 轉載）",
+              "time": "12/16",
+              "url": "https://www.thestar.com.my/tech/tech-news/2026/12/16/tsmc-picks-texas-for-new-226-billion-chip-campus-governor-says"
+            },
+            {
+              "outlet": "Free Malaysia Today（Reuters）",
+              "time": "12/16",
+              "url": "https://www.freemalaysiatoday.com/category/business/2026/12/16/tsmc-picks-texas-for-new-us-22-6bil-chip-campus-says-governor"
+            },
+            {
+              "outlet": "heise online（德文）",
+              "time": "12/16",
+              "url": "https://heise.de/news/TSMC-Weltgroesster-Chipauftragsfertiger-baut-zweiten-US-Campus-in-Texas-11563044.html"
+            },
+            {
+              "outlet": "德州州長辦公室",
+              "time": "12/15（美國時間）",
+              "url": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社（Focus Taiwan）",
+              "note": "經濟部長龔明鑫強調，2030 年前 1.6 奈米與 1.4 奈米製程只在台灣生產。",
+              "url": "https://focustaiwan.tw/business/202612160010"
+            }
+          ]
+        },
+        {
+          "title": "中方稱川普願對中國出口更多晶片，晶片股反彈",
+          "summary": "中國外交部紀要稱，川普在晚宴上表示美國願意對中國出口更多晶片，雙方同意在晶片領域互利合作，但未提到產品、數量或出口規定。美聯社指出，輝達前一天才傳出暫停對中國出貨部分仍合規的晶片；Yahoo Finance 報導美國半導體股在消息後上漲。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "AP（經 Philadelphia Inquirer）",
+              "time": "12/16",
+              "url": "https://www.inquirer.com/news/nation-world/trump-xi-g20-chip-exports-china-nvidia-huang-20261216.html"
+            },
+            {
+              "outlet": "The Hill",
+              "time": "12/16",
+              "url": "https://thehill.com/homenews/administration/6284736-trump-xi-chip-exports-dinner/"
+            },
+            {
+              "outlet": "Yahoo Finance",
+              "time": "12/16",
+              "url": "https://finance.yahoo.com/markets/article/semiconductor-stocks-rise-after-china-says-trump-vows-to-cooperate-in-chip-sector-134537489.html"
+            }
+          ]
+        },
+        {
+          "title": "黃仁勳承認更多婚外關係，台股早盤一度重挫近 3%",
+          "summary": "日本みんかぶ在報導台股 16 日早盤大幅續跌時，同時提到輝達執行長黃仁勳承認與更多女性有婚外關係，加權指數上午一度跌 2.94% 至 35,040 點、創 4 月以來新低。heise 指出輝達股價已較 10 月高點腰斬，國會與紐約州檢察長正在調查相關問題。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "みんかぶ FX（日文）",
+              "time": "12/16 10:48",
+              "url": "https://fx.minkabu.jp/news/387249"
+            },
+            {
+              "outlet": "heise online",
+              "time": "12/16",
+              "url": "https://www.heise.de/en/news/Nvidia-scandal-Stock-falls-by-half-as-Jensen-Huang-admits-to-more-affairs-11562432.html"
+            },
+            {
+              "outlet": "Decrypt",
+              "time": "12/16",
+              "url": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount"
+            }
+          ]
+        },
+        {
+          "title": "高盛調升台積電目標價，台積電 ADR 盤中漲 3.65%",
+          "summary": "高盛把台積電台股目標價由 3,300 元調高到 3,500 元，美國存託憑證目標價由 660 美元調高到 700 美元，並認為 AI 拋售後更值得買進。台積電 ADR 在美股 16 日交易時段上漲 3.65%，報 328.98 美元。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "FinanceFeeds",
+              "time": "12/16",
+              "url": "https://financefeeds.com/tsmc-stock-gains-3-65-as-texas-campus-and-goldman-target-draw-attention/"
+            },
+            {
+              "outlet": "Stocktwits",
+              "time": "12/16",
+              "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-a-stronger-buy-after-ai-selloff-goldman-sachs-says-as-chip-stocks-rally-on-us-china-cooperation-hopes/cNdGTNaRaRq"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "科技與產業",
+      "items": [
+        {
+          "title": "鴻海與波蘭 ElectroMobility Poland 簽署電動車合資協議",
+          "summary": "路透社報導，波蘭國營 ElectroMobility Poland 與鴻海 16 日在華沙簽署合資協議，將在波蘭南部的亞沃日諾建立電動車生產基地，以本土品牌供應歐洲市場。波蘭媒體指出，鴻海透過子公司持股 32.6%、出資 6 億歐元，整體計畫約 18 億歐元，仍需取得監管核准。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Reuters（經 Global Banking & Finance Review）",
+              "time": "12/16",
+              "url": "https://www.globalbankingandfinance.com/polands-emp-taiwans-foxconn-sign-ev-production-hub-joint/"
+            },
+            {
+              "outlet": "TVP Info（波蘭文）",
+              "time": "12/16",
+              "url": "https://www.tvp.info/97070699/foxconn-i-electromobility-poland-z-umowa-18-mld-euro-na-projekt-w-jaworznie"
+            },
+            {
+              "outlet": "RMF24（波蘭文）",
+              "time": "12/16",
+              "url": "https://www.rmf24.pl/fakty/polska/news-giganci-podpisali-przelomowa-umowe-polska-i-tajwan-buduja-ce,nIdn,1030616"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "社會、文化、觀光、運動",
+      "items": [
+        {
+          "title": "印尼看護工工會與雇主團體將在台北同日舉行對立集會",
+          "summary": "代表印尼看護工的工會計畫週日在台北遊行，訴求是家庭看護工月薪自 2022 年起停在 2 萬元，而基本工資已升到約 3 萬元；雇主團體則計畫同日舉行反向集會。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taipei Times",
+              "time": "12/17",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869618"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "台北 101 連續 14 年蟬聯全台地價最高",
+          "summary": "台北 101 所在土地以每平方公尺 214.9 萬元連續第 14 年居全台之冠。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taipei Times",
+              "time": "12/17",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869628"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "台大團隊：台南出土鹹水鱷化石距今 40 萬至 80 萬年，可能是同種最古老紀錄",
+          "summary": "台灣大學研究團隊測定台南出土的鹹水鱷化石年代約在 40 萬到 80 萬年前，可能是目前已知最古老的該物種化石。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taipei Times",
+              "time": "12/17",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869623"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    }
+  ],
+  "search_notes": {
+    "not_found": [
+      "Bloomberg、WSJ、FT、The Economist、BBC、The Guardian：未找到本時段以台灣為主、可開啟的報導",
+      "Nikkei、NHK、Yonhap、Straits Times：未找到本時段台灣相關新報導（共同社、時事通信經轉載找到）",
+      "DW、France 24、Le Monde、Al Jazeera：未找到本時段台灣相關報導（法文報導僅見 Yahoo 法文版，原始通訊社待確認）",
+      "共機、共艦每日動態：未找到國際媒體 12/16 報導",
+      "雙城論壇：搜尋結果提到路透社記者 Ben Blanchard 有報導，但未能確認原文連結，因此未列為來源",
+      "本次執行環境無法直接開啟新聞網站（WebFetch 被網路政策阻擋），內容依搜尋結果摘要整理，多數發布時間只能確認到日期"
+    ],
+    "paywalled": [
+      "Reuters：台積電德州廠、國台辦警告、鴻海波蘭合資（經轉載網站整理）",
+      "South China Morning Post：雙城論壇報導（僅見標題與導言）",
+      "時事通信社：川習會涉台報導（僅見標題）"
+    ]
+  }
+}
