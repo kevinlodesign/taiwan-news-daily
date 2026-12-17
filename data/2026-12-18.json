@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-18",
+  "window": "2026-12-17 06:00 – 2026-12-18 05:00（台北時間）",
+  "highlights": [
+    "央行 17 日宣布升息半碼，重貼現率升至 2.125%，為 2024 年 3 月以來首度升息，同時放寬 4 項房市選擇性信用管制，並將今年 GDP 成長預測上調至 13.5%。",
+    "台股 17 日大漲 1,400.71 點、收 38,267.23 點，台積電收 2,090 元；但外資賣超約 96 億元，新台幣貶至 33.12 元、逾 3 週新低。",
+    "川習邁阿密晚宴後，川普向路透表示「台灣很少被討論」，美方官員稱對台與晶片出口政策未變，陸委會批北京扭曲；中國同日就台日經濟協議向日本提出抗議。"
+  ],
+  "categories": [
+    {
+      "id": "security", "name": "兩岸與軍事安全",
+      "items": [
+        {
+          "title": "美國眾議院通過「豪豬法案」，加速對台軍售審查程序",
+          "summary": "美國眾議院以口頭表決通過 PORCUPINE Act，將台灣納入《武器出口管制法》中適用較短國會審查期的夥伴名單（俗稱「NATO Plus」待遇），重大軍售通知國會期限由 30 天縮短為 15 天。參議院已於 2025 年 12 月通過，法案將送交川普總統簽署；報導指出法案不改變《台灣關係法》下的對台政策，且效期 7 年。",
+          "prc": false,
+          "sources": [
+            {"outlet": "The Defense Post", "time": "12/17", "url": "https://thedefensepost.com/2026/12/17/us-speed-arms-taiwan/"}
+          ],
+          "local": [
+            {"outlet": "中央社（Focus Taiwan）", "note": "報導美國眾議院通過簡化對台軍售流程法案。", "url": "https://focustaiwan.tw/politics/202612170012"},
+            {"outlet": "Taipei Times", "note": "頭版以「美國法案加速對台軍售」處理，並另文說明 NATO Plus 待遇內容。", "url": "https://www.taipeitimes.com/News/front/archives/2026/12/18/2003869668"}
+          ],
+          "note": "各報導對眾議院表決日期說法不一（美東 12/16 或 12/17），待確認。"
+        },
+        {
+          "title": "台灣與中國就廈門翔安機場達成飛航安全協調，航機須走台方建議航路",
+          "summary": "民航局表示，進出廈門翔安機場且穿越金門終端管制區的航機，須依台方提出的航路飛行，並以高度區隔：翔安航班在 W6 航路上方通過，金門起降航機在下方。翔安機場位於大嶝島，距金門最近約 3 公里，預定 2027 年 1 月 21 日啟用；民航局並駁斥北京「一場兩地共用」說法。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Terminair", "time": "12/17", "url": "https://terminair.com/story/231767-taiwan-and-china-agree-safety-measures-for-flights"}
+          ],
+          "local": [
+            {"outlet": "中央社（Focus Taiwan）", "note": "說明雙方 4 月實地檢視、9–10 月技術協商，11 月 6 日建立協調機制；金門機場每日約 80–100 架次，翔安預估約 600 架次。", "url": "https://focustaiwan.tw/society/202612170025"},
+            {"outlet": "Taipei Times", "note": "稱為「金廈機場空中交通協調協議」。", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/18/2003869678"}
+          ],
+          "note": "報導均為台方說法，未見中方官方公布協議內容。"
+        }
+      ]
+    },
+    {
+      "id": "diplomacy", "name": "國際外交",
+      "items": [
+        {
+          "title": "川普稱川習晚宴「很少談台灣」，美官員：對台與晶片出口政策未變；陸委會批北京扭曲",
+          "summary": "中方紀要稱川普表示不支持台灣地區領導人的想法與舉動，但川普接受路透專訪時說台灣「其實很少被討論」，會談重點在伊朗戰爭與 AI 晶片。一名美國官員表示華府對台政策與晶片出口政策都沒有改變，也不支持片面改變現狀。陸委會指北京利用美中領袖互動進行認知作戰，並以白宮 G20 情況說明未提及台灣作為佐證。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Reuters（經 New Straits Times 轉載）", "time": "12/17", "url": "https://www.nst.com.my/world/world/2026/12/1600922/trump-says-taiwan-was-not-discussed-much-meeting-chinas-xi"},
+            {"outlet": "Reuters（經 Yahoo News 轉載）", "time": "12/17", "url": "https://www.yahoo.com/news/politics/articles/trump-says-taiwan-wasnt-discussed-014657581.html"},
+            {"outlet": "NBC News（經 Yahoo News 轉載）", "time": "12/17", "url": "https://www.yahoo.com/news/politics/articles/u-plays-down-shift-chips-130317391.html"}
+          ],
+          "local": [
+            {"outlet": "中央社（Focus Taiwan）", "note": "以「台灣指控北京扭曲川普晚宴發言」為題，著重陸委會回應。", "url": "https://focustaiwan.tw/politics/202612170023"},
+            {"outlet": "Taipei Times", "note": "以美方官員「對台政策未變」為主軸。", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/18/2003869679"}
+          ]
+        },
+        {
+          "title": "中國就台日經濟架構協議向日本提出嚴正交涉",
+          "summary": "中國外交部發言人郭嘉昆表示，已就日本與台灣簽署經濟架構協議向日方提出嚴正交涉，要求日本恪守一個中國原則、停止在台灣問題上挑釁。協議由台日雙方窗口機關 16 日在東京簽署，聚焦貿易、供應鏈韌性以及半導體與 AI 合作。報導提及中日關係自日本首相高市早苗 2025 年 11 月的涉台發言後明顯惡化。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Anadolu Agency", "time": "12/17", "url": "https://www.aa.com.tr/en/asia-pacific/china-lodges-protest-over-signing-of-japan-taiwan-economic-framework-agreement/4162746"},
+            {"outlet": "Reuters（日文，經 Yahoo!ニュース 轉載）", "time": "12/17", "url": "https://news.yahoo.co.jp/articles/48b75dd795e84511a5d02af7f1101a498caba379"},
+            {"outlet": "NHK", "time": "12/17", "url": "https://news.web.nhk/newsweb/na/nd-20261217de93382"}
+          ]
+        },
+        {
+          "title": "中國國際廣播電台：外交部促日本停止在台灣問題上挑釁、越線",
+          "summary": "中國官方的中國國際廣播電台日文網報導，外交部在例行記者會上表示反對日本與台灣簽署涉及主權性質的協議，並稱已向日方嚴正交涉。報導將民進黨當局透過經貿合作「謀獨」的作法定調為注定失敗。",
+          "prc": true,
+          "sources": [
+            {"outlet": "中國國際廣播電台（CRI 日文版）", "time": "12/17", "url": "https://japanese.cri.cn/2026/12/17/ARTI1797500341429947"}
+          ]
+        },
+        {
+          "title": "宏都拉斯國會成立台宏友好小組，外交部稱為雙邊關係正向發展",
+          "summary": "宏都拉斯國會通過動議，成立宏台國會友好暨合作小組，外交部稱獲得國會 128 席中逾 8 成議員支持。動議載明將尊重行政部門的外交權限；宏國 2023 年與台灣斷交後與中國維持正式邦交。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社（Focus Taiwan）", "time": "12/17", "url": "https://focustaiwan.tw/politics/202612170005"}
+          ],
+          "local": [
+            {"outlet": "Taipei Times", "note": "頭版以「宏都拉斯以友好小組釋出關係回溫訊號」處理。", "url": "https://www.taipeitimes.com/News/front/archives/2026/12/18/2003869670"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        }
+      ]
+    },
+    {
+      "id": "finance", "name": "經濟財經",
+      "items": [
+        {
+          "title": "台股市場快照：大漲 1,400 點收 38,267 點，外資仍賣超、新台幣貶至逾 3 週新低",
+          "summary": "加權指數 17 日收 38,267.23 點，上漲 1,400.71 點、漲幅 3.80%，盤中最高 38,411.45 點，成交值約 7,366.66 億元；台積電收 2,090 元、漲 3.47%，日月光投控大漲逾 8%。外資及陸資賣超 96.22 億元，三大法人合計買超 129.5 億元；新台幣收 33.12 元，貶值 2.2 分。日本みんかぶ報導，美中領袖就半導體合作的消息與費城半導體指數前一日大漲，帶動台韓股市走高。",
+          "prc": false,
+          "sources": [
+            {"outlet": "ad-hoc-news（德國）", "time": "12/17", "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/taiwan-weighted-closes-3-80-prozent-higher-at-38-267-23-on-tech-rally/70682412"},
+            {"outlet": "みんかぶ FX（日文）", "time": "12/17 11:23", "url": "https://fx.minkabu.jp/news/387406"},
+            {"outlet": "みんかぶ FX（日文）", "time": "12/17 18:29", "url": "https://fx.minkabu.jp/news/387457"}
+          ],
+          "local": [
+            {"outlet": "中央社（Focus Taiwan）", "note": "指台積電貢獻約 560 點漲幅，其 ADR 前一晚漲 5.04%。", "url": "https://focustaiwan.tw/business/202612170015"},
+            {"outlet": "中央社", "note": "三大法人買超 129.5 億元，外資賣超 96.22 億元、投信買超 168.78 億元。", "url": "https://www.cna.com.tw/news/afe/202612170178.aspx"},
+            {"outlet": "中央社（經 PChome 轉載）", "note": "股匯不同調，外資匯出、美元指數走強，央行尾盤進場調節。", "url": "https://news.pchome.com.tw/finance/cna/20261217/index-17975031815839818003.html"}
+          ]
+        },
+        {
+          "title": "台灣央行升息半碼至 2.125%，為 2024 年以來首度升息，同步放寬房市信用管制",
+          "summary": "央行理監事會一致決議將重貼現率調升 12.5 個基點至 2.125%，12 月 18 日起實施，利率為 2008 年 11 月以來最高；總裁楊金龍定調為「預防性」升息，是否進入升息循環將逐季觀察。路透指出，此結果符合其訪調中 28 位經濟學家裡 18 位的預期。央行同時放寬 4 項選擇性信用管制，包括取消第二戶房貸成數上限。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Reuters（經 Investing.com 轉載）", "time": "12/17", "url": "https://www.investing.com/news/economy-news/taiwan-hikes-benchmark-interest-rate-to-curb-inflation-for-first-time-in-three-years-5092049"},
+            {"outlet": "Investing.com", "time": "12/17", "url": "https://www.investing.com/news/economic-indicators/taiwan-central-bank-raises-rates-to-2125-for-first-time-since-2024-93CH-5091890"}
+          ],
+          "local": [
+            {"outlet": "中央社", "note": "楊金龍：預防性升息半碼，是否進入升息循環逐季觀察。", "url": "https://www.cna.com.tw/news/afe/202612170338.aspx"},
+            {"outlet": "中央社（Focus Taiwan）", "note": "說明放寬房市選擇性信用管制細節。", "url": "https://focustaiwan.tw/business/202612170022"},
+            {"outlet": "聯合新聞網", "note": "以「睽違十季再次升息」為題報導記者會。", "url": "https://udn.com/news/story/7239/9946556"}
+          ]
+        },
+        {
+          "title": "央行上調今年 GDP 成長預測至 13.5%，明年 7.08%",
+          "summary": "央行將 2026 年經濟成長預測由 9 月的 11.48% 上調至 13.5%，2027 年由 5.82% 上調至 7.08%。通膨方面，今年 CPI 預測微升至 2.07%，明年預估 2.02%、核心 CPI 2.03%。主計總處 11 月底的預測為今年 13.28%、明年 6.51%。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Reuters（經 Investing.com 轉載）", "time": "12/17", "url": "https://www.investing.com/news/economy-news/taiwan-hikes-benchmark-interest-rate-to-curb-inflation-for-first-time-in-three-years-5092049"}
+          ],
+          "local": [
+            {"outlet": "中央社（Focus Taiwan）", "note": "以上調 GDP 預測為主軸，並對照主計總處數字。", "url": "https://focustaiwan.tw/business/202612170026"}
+          ]
+        },
+        {
+          "title": "美股 17 日盤中大漲，輝達飆約 10% 帶動標普 500 走高",
+          "summary": "川普表示樂見對中國出售較不先進的 AI 晶片後，輝達股價 17 日上漲約 10%，Benzinga 報導中午前後標普 500 指數漲 2.9%、道瓊漲約 950 點。Yahoo Finance 盤中報導那斯達克指數漲約 4%，市場同時等待美光盤後財報。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Benzinga", "time": "12/17", "url": "https://www.benzinga.com/markets/equities/26/12/64265499/stock-market-today-nvidia-trump-china-chips-sp500-best-day"},
+            {"outlet": "Yahoo Finance", "time": "12/17", "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"}
+          ],
+          "note": "數字為盤中報導，收盤數字待確認。"
+        },
+        {
+          "title": "亞股 17 日：美中半導體合作消息帶動科技股，台韓續漲、港股下跌",
+          "summary": "日本みんかぶ報導，美中領袖在半導體領域合作的消息持續成為買盤題材，台灣與南韓股市續漲，買盤集中在科技股。不過川普稱若中國強化 AI 規範美國也會跟進，市場對監管仍有戒心；傍晚報導指亞股漲跌互見，香港股市續跌。",
+          "prc": false,
+          "sources": [
+            {"outlet": "みんかぶ FX（日文）", "time": "12/17 14:30", "url": "https://fx.minkabu.jp/news/387425"},
+            {"outlet": "みんかぶ FX（日文）", "time": "12/17 18:29", "url": "https://fx.minkabu.jp/news/387457"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "semiconductor", "name": "半導體與供應鏈",
+      "items": [
+        {
+          "title": "台積電證實在德州設 226 億美元新廠，具 2 奈米製程能力",
+          "summary": "繼德州州長宣布選址後，台積電 17 日證實將在德州布拉索斯郡投資 226 億美元興建先進晶片廠，為其在美國的第三個據點，並具 2 奈米製程能力。台積電尚未公布動土與量產時程；Digitimes 分析指出，電力供應已成為先進晶片廠選址的關鍵考量。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {"outlet": "Reuters（經 Investing.com 轉載）", "time": "12/17", "url": "https://ca.investing.com/news/stock-market-news/tsmc-confirms-new-226-billion-factory-in-texas-5017859"},
+            {"outlet": "Tom's Hardware", "time": "12/17", "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab"},
+            {"outlet": "Digitimes", "time": "12/17", "url": "https://www.digitimes.com/news/a20261217PD209/tsmc-texas-electricity-taiwan-chips.html"}
+          ]
+        },
+        {
+          "title": "川普樂見對中出售「非頂級」AI 晶片，白宮官員稱出口政策未變",
+          "summary": "川普在專訪中表示樂見美國向中國出售較不先進的 AI 晶片，並稱若中國同意也會考慮共同設立 AI 防護規範，消息帶動輝達等晶片股上漲。白宮官員則表示晶片與半導體出口政策「沒有改變」。中方紀要先前稱川普願對中國出口更多晶片。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Benzinga", "time": "12/17", "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64241574/nvidia-rallies-4-as-trump-says-non-elite-ai-chip-sales-to-china-are-on-the-table"},
+            {"outlet": "The Hill", "time": "12/17", "url": "https://thehill.com/homenews/administration/6284736-trump-xi-chip-exports-dinner"},
+            {"outlet": "NBC News（經 Yahoo News 轉載）", "time": "12/17", "url": "https://www.yahoo.com/news/politics/articles/u-plays-down-shift-chips-130317391.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech", "name": "科技與產業",
+      "items": [
+        {
+          "title": "日立、東芝與台灣高鐵簽約，追加 12 列 N700ST 新幹線列車",
+          "summary": "日立製作所與東芝聯盟 17 日宣布，與台灣高鐵簽訂追加 12 編組（144 節車廂）N700ST 列車合約，金額約 1,240 億日圓，預定 2028 年起交車。加上 2023 年訂購的 12 編組，總計將引進 24 編組、288 節車廂；簽約儀式在東京舉行。",
+          "prc": false,
+          "sources": [
+            {"outlet": "時事通信（經 Yahoo!ニュース 轉載）", "time": "12/17", "url": "https://news.yahoo.co.jp/articles/5e1e86b1f5366e7abf2ecd736a62f655f545e684"},
+            {"outlet": "読売新聞（經 Yahoo!ニュース 轉載）", "time": "12/17", "url": "https://news.yahoo.co.jp/articles/62d46f7d539b9cf0affad252cb81d62620be24e3"},
+            {"outlet": "ビジネス＋IT（經 Yahoo!ニュース 轉載）", "time": "12/17", "url": "https://news.yahoo.co.jp/articles/89bdfc33b8edafe1ac7dbe642b24f4a734dbf7fe"}
+          ]
+        },
+        {
+          "title": "中研院與台大成立 AI 血液蛋白分析中心，先聚焦肺、肝、乳癌",
+          "summary": "中央研究院與台灣大學 17 日啟動以 AI 分析血液蛋白質的疾病檢測計畫，初期鎖定肺癌、肝癌與乳癌。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Taipei Times", "time": "12/18", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/18/2003869685"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        }
+      ]
+    },
+    {
+      "id": "society", "name": "社會、文化、觀光、運動",
+      "items": [
+        {
+          "title": "藝人出席中國文聯大會，行政院：若違法且傷害台灣不會容認",
+          "summary": "歌手吳克群、演員明道等台灣文藝工作者以「正式代表」身分出席北京的中國文聯與作協全國代表大會。行政院發言人李慧芝 17 日表示，若行為違法並傷害台灣，政府不會歡迎也不會容認，相關機關將依法處理；陸委會先前說明違反兩岸條例最高可罰 50 萬元。",
+          "prc": false,
+          "sources": [
+            {"outlet": "中央社（フォーカス台湾 日文版）", "time": "12/17", "url": "https://japan.focustaiwan.tw/cross-strait/202612170004"}
+          ],
+          "local": [
+            {"outlet": "中央社（經華視新聞網轉載）", "note": "中文版標題：政院稱若違法且傷害台灣不會寬容。", "url": "https://news.cts.com.tw/cna/politics/202612/202612173112921.html"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        },
+        {
+          "title": "行政院核定台灣白海豚保育復育專案",
+          "summary": "行政院 17 日核定一項保護與復育台灣周邊海域白海豚的專案，屬擬議中海洋發展基金的一部分。",
+          "prc": false,
+          "sources": [
+            {"outlet": "Taipei Times", "time": "12/18", "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/18/2003869684"}
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        }
+      ]
+    }
+  ],
+  "search_notes": {
+    "not_found": [
+      "Bloomberg、WSJ、FT、The Economist、BBC、The Guardian、AP：未找到本時段以台灣為主、可開啟的報導",
+      "Nikkei、Kyodo、Asahi、Yonhap、SCMP、Straits Times：未找到本時段台灣相關新報導（NHK、時事通信、読売經轉載找到）",
+      "DW、France 24、Le Monde、Al Jazeera：未找到本時段台灣相關報導",
+      "新華社、環球時報：未找到本時段可確認日期的涉台社評或報導（改以 CRI 日文版作中方對照）",
+      "共機、共艦每日動態：未找到國際媒體 12/17 報導",
+      "台灣外銷訂單：11 月數據預定 12/22 公布，本時段無新數據",
+      "本次執行環境無法直接開啟新聞網站（WebFetch 被網路政策阻擋），內容依搜尋結果摘要整理，多數發布時間只能確認到日期"
+    ],
+    "paywalled": [
+      "Reuters：央行升息、台積電德州廠、川普專訪（經轉載網站整理）",
+      "日本経済新聞：台灣高鐵追加訂購 N700ST（僅見標題）"
+    ]
+  }
+}
