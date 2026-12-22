@@ -1,0 +1,578 @@
+{
+  "date": "2026-12-23",
+  "window": "2026-12-22 06:00 – 2026-12-23 05:00（台北時間）",
+  "highlights": [
+    "台股 22 日重挫 853 點、收 38,667.49 點，台積電收 2,145 元，外資賣超 158 億元，新台幣貶到 33.12 元；美國國會通過晶片出口管制法案是主要賣壓來源。",
+    "11 月外銷訂單達 1,309.8 億美元，創單月新高，年增 79.4%，經濟部預估全年可望首度突破 1.2 兆美元。",
+    "美國晶片出口管制法案等待川普簽署，中國揚言反制，日本與歐盟也公開批評；台灣經濟部表示業者會配合新規定。"
+  ],
+  "categories": [
+    {
+      "id": "security",
+      "name": "兩岸與軍事安全",
+      "items": [
+        {
+          "title": "國防部：22 日 14 架次共機出海，11 架次越過海峽中線",
+          "summary": "國防部表示，22 日上午 11 時 22 分起，陸續偵獲殲 16、殲 10、蘇愷 30、運 9 電偵機及無人機等共 14 架次出海，其中 11 架次越過中線及其延伸線，進入北部、中部、西南與東部空域，並配合共艦進行所謂「聯合戰備警巡」。國軍以任務機、艦艇與岸置飛彈系統監控應處。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社",
+              "time": "12/22",
+              "url": "https://www.cna.com.tw/news/aipl/202612220193.aspx"
+            },
+            {
+              "outlet": "DEFCON Level（國防部公告彙整網站）",
+              "time": "12/22",
+              "url": "https://www.defconlevel.com/alert/2026-12-22-taiwan-ministry-of-national-defense-14-pla-aircraft-sorties-detected-11-enter-taiwan-adiz"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "自由時報",
+              "note": "指中共「再度假借」戰備警巡名義擾台。",
+              "url": "https://def.ltn.com.tw/article/breakingnews/5680568"
+            },
+            {
+              "outlet": "中天新聞",
+              "note": "點出這是本月第二度戰備警巡，且發生在火箭飛越之後。",
+              "url": "https://ctinews.com/news/items/MyWkMy1Gx6"
+            }
+          ],
+          "note": "主流媒體中，本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "中國火箭搭載衛星升空，飛越台灣西南防空識別區",
+          "summary": "國防部 22 日上午 10 時發布聲明，中國當天凌晨 2 時 37 分從甘肅酒泉發射運載火箭，飛行路徑經過台灣西南防空識別區，朝西太平洋方向飛去。國防部說，火箭高度在大氣層外，對台灣沒有威脅，國軍全程以聯合情監偵系統掌握。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/22",
+              "url": "https://focustaiwan.tw/politics/202612220006"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "12/22",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/22/2003869916"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    },
+    {
+      "id": "diplomacy",
+      "name": "國際外交",
+      "items": [
+        {
+          "title": "台灣再促立陶宛重啟避免雙重課稅立法",
+          "summary": "台灣政府 22 日再次呼籲立陶宛推動避免雙重課稅的立法，認為有助改善投資環境、吸引更多台灣資金。雙方 2024 年 8 月已簽署協議，但立陶宛國會的法案同年卡關，之後的政府沒有再推動。立陶宛官員把租稅協議與代表處名稱掛鉤，台灣則表示無意更名。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/22",
+              "url": "https://focustaiwan.tw/politics/202612220011"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "12/23",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869954"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "中國與中亞外長聲明重申「一中」，外交部譴責損害台灣主權",
+          "summary": "中國外交部 21 日發布與中亞國家外長會晤的聯合聲明，內容提到中亞國家重申一中原則，並支持聯合國大會第 2758 號決議。台灣外交部隨後駁斥，重申中華民國與中華人民共和國互不隸屬，並指出該決議從未提及台灣，也沒有授權北京代表台灣。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社",
+              "time": "12/22",
+              "url": "https://www.cna.com.tw/news/aipl/202612220286.aspx"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "自由時報",
+              "note": "標題引述外交部批評中方說法「顛倒是非」。",
+              "url": "https://news.ltn.com.tw/news/politics/breakingnews/5680488"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "經濟財經",
+      "items": [
+        {
+          "title": "台股市場快照：重挫 853 點收 38,667 點，外資賣超 158 億、新台幣貶至 33.12 元",
+          "summary": "加權指數 22 日收 38,667.49 點，下跌 853.20 點（2.16%），成交值約 7,072 億元；台積電跌 50 元、收 2,145 元，跌幅 2.28%。外資賣超 158.11 億元，三大法人合計賣超 191.27 億元；新台幣收 33.120 元，貶值 8.8 分。交易商指出，美國眾議院通過晶片出口管制法案，引發 AI 類股賣壓。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/22",
+              "url": "https://focustaiwan.tw/business/202612220015"
+            },
+            {
+              "outlet": "中央社 Focus Taiwan（匯市）",
+              "time": "12/22",
+              "url": "https://focustaiwan.tw/business/202612220014"
+            },
+            {
+              "outlet": "みんかぶ（日本）",
+              "time": "12/22 18:20",
+              "url": "https://fx.minkabu.jp/news/387849"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "鉅亨網",
+              "note": "強調外資轉為賣超，股匯同步走弱。",
+              "url": "https://news.cnyes.com/news/id/6701707"
+            },
+            {
+              "outlet": "工商時報",
+              "note": "指出央行尾盤進場調節，新台幣仍貶破 33.1 元。",
+              "url": "https://www.ctee.com.tw/news/20261223700084-439901"
+            }
+          ]
+        },
+        {
+          "title": "11 月外銷訂單 1,309.8 億美元創新高，年增 79.4% 優於預期",
+          "summary": "經濟部 22 日公布，11 月外銷訂單達 1,309.8 億美元，年增 79.4%、月增 5.8%，優於路透預測的 62.75%，主因是 AI 基礎建設需求。美國訂單年增 96.9%，中國訂單年增 26.4%。經濟部預估 12 月訂單會低於 11 月，全年可望首度突破 1.2 兆美元。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Investing.com",
+              "time": "12/22",
+              "url": "https://uk.investing.com/news/stock-market-news/taiwan-november-export-orders-jump-794-yearonyear-93CH-5048264"
+            },
+            {
+              "outlet": "RTTNews",
+              "time": "12/22",
+              "url": "https://www.rttnews.com/story.aspx?Id=3724970"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "12/23",
+              "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/23/2003869927"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "經濟日報",
+              "note": "聚焦官員說法：AI 不會倒退，明年訂單仍會成長。",
+              "url": "https://money.udn.com/money/story/10869/9956169"
+            },
+            {
+              "outlet": "中央社",
+              "note": "強調前 11 月累計已突破 1 兆美元。",
+              "url": "https://www.cna.com.tw/news/afe/202612220183.aspx"
+            }
+          ],
+          "note": "路透的預測值依轉述報導，未直接看到路透原文。"
+        },
+        {
+          "title": "彭博：墨西哥想調整台廠伺服器申報方式，避免墊高對美順差",
+          "summary": "彭博引述知情人士報導，墨西哥已向台灣官員與製造商提案，希望改變 AI 晶片等伺服器零組件的申報方式，讓這些價值不再灌進墨西哥對美貿易順差。目前台廠多把零組件運到加州長堤港，過境轉運到墨西哥組裝，成品再以全額計為墨西哥出口。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Bloomberg",
+              "time": "12/22",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-aims-to-keep-taiwan-servers-from-inflating-its-us-trade-surplus"
+            }
+          ],
+          "note": "付費牆，內容依搜尋摘要；尚未查到墨西哥或台灣官方回應。"
+        },
+        {
+          "title": "晶片股拖累美股，標普 500 中斷 4 連漲",
+          "summary": "CNBC 報導，標普 500 指數 22 日下跌 0.42%、收 7,318.07 點，那斯達克下跌 1.08%、收 24,745.98 點。國會通過晶片出口管制法案後，晶片股走弱；標普全球評級又以可能違反出口管制等理由調降輝達信用評等，輝達跌逾 4%。不過標普 500 多數成分股上漲。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "CNBC",
+              "time": "12/23（待確認）",
+              "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+            },
+            {
+              "outlet": "AP（經 BNN Bloomberg 刊載）",
+              "time": "12/22",
+              "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/"
+            },
+            {
+              "outlet": "Bloomberg",
+              "time": "12/22",
+              "url": "https://bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules"
+            }
+          ],
+          "note": "收盤數字只有 CNBC 一個來源，待確認。"
+        },
+        {
+          "title": "美中晶片戰疑慮衝擊亞股，韓股跌逾 2%、日經跌 0.7%",
+          "summary": "美國國會通過更嚴格的晶片出口限制，中國揚言反制，亞洲科技股 22 日普遍走低。韓國 KOSPI 下跌約 2.2%、收 5,173.41 點，日經 225 指數下跌約 0.7%、收 61,013.60 點。日本媒體指出，台股與韓股跌勢明顯。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Yahoo Finance",
+              "time": "12/22",
+              "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-pause-global-rebound-072122670.html"
+            },
+            {
+              "outlet": "CNBC",
+              "time": "12/22",
+              "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+            },
+            {
+              "outlet": "みんかぶ（日本）",
+              "time": "12/22 18:20",
+              "url": "https://fx.minkabu.jp/news/387849"
+            }
+          ]
+        },
+        {
+          "title": "美國 12 月消費者信心降到 92.2，回吐選後漲幅",
+          "summary": "美國經濟諮商會公布，12 月消費者信心指數為 92.2，比 11 月修正後的 102.4 下降 10.2 點，低於市場預期；預期分項降到 73.8。經濟學家認為，股市下跌、Fed 利率訊號、通膨與就業成長疑慮都拖累信心。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Bloomberg",
+              "time": "12/22",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-consumer-confidence-drops-reversing-post-election-gains"
+            },
+            {
+              "outlet": "The Conference Board（PR Newswire）",
+              "time": "12/22",
+              "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+            },
+            {
+              "outlet": "news4jax",
+              "time": "12/22",
+              "url": "https://www.news4jax.com/business/2026/12/22/us-consumer-confidence-slumps-this-month-as-anxiety-over-inflation-job-market-persist/"
+            }
+          ]
+        },
+        {
+          "title": "中東供應疑慮升溫，布蘭特油價漲逾 3%、站上 93 美元",
+          "summary": "胡塞武裝宣稱攻擊沙烏地能源設施，加上荷莫茲海峽附近油輪遇襲，國際油價 22 日大漲。布蘭特原油美東中午過後約每桶 93.26 美元，高於前一天的結算價 90.61 美元。沙烏地方面尚未證實遇襲。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "financialmarkets.com",
+              "time": "12/22",
+              "url": "https://www.financialmarkets.com/article/brent-climbed-above-93-as-the-houthis-claimed-strikes-on-saudi-energy-sites-riya"
+            },
+            {
+              "outlet": "Global Eye 24",
+              "time": "12/22",
+              "url": "https://globaleye24.com/news/oil-jumps-as-brent-settles-at-93-90-6566"
+            }
+          ],
+          "note": "Global Eye 24 稱結算價為 93.90 美元，只有單一來源，待確認。"
+        },
+        {
+          "title": "11 月失業率 3.31%，創 26 年來同月新低",
+          "summary": "主計總處 22 日公布，11 月失業率為 3.31%，比 10 月下降 0.04 個百分點，連 3 個月下滑；季節調整後為 3.33%，與上月持平。勞動力參與率降到 59.56%，官方歸因於少子化使勞動供給縮減，並預期 12 月失業率還會下降。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/22",
+              "url": "https://focustaiwan.tw/business/202612220022"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "12/23",
+              "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/23/2003869929"
+            },
+            {
+              "outlet": "FX.co",
+              "time": "12/22",
+              "url": "https://www.fx.co/en/forex-news/3344477"
+            }
+          ],
+          "note": "FX.co 標題採用季節調整後的 3.33%。"
+        }
+      ]
+    },
+    {
+      "id": "semiconductor",
+      "name": "半導體與供應鏈",
+      "items": [
+        {
+          "title": "美國國會通過晶片出口管制包裹法案，等待川普簽署",
+          "summary": "美國眾議院以 331 票對 0 票通過《出口管制現代化法》，法案送交川普，他尚未表明是否簽署。法案要求出口晶片具備位置驗證等防護、提高違規罰則，並施壓盟國同步管制晶片製造設備。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "South China Morning Post",
+              "time": "12/22（待確認）",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature"
+            },
+            {
+              "outlet": "ABC News",
+              "time": "12/22（待確認）",
+              "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+            },
+            {
+              "outlet": "NBC News",
+              "time": "12/22（待確認）",
+              "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "note": "從台股角度報導，指市場擔心客戶背景審查會延誤出貨、墊高成本。",
+              "url": "https://focustaiwan.tw/business/202612220015"
+            }
+          ]
+        },
+        {
+          "title": "經濟部：台廠會配合美國晶片出口新規，主要角色是代工",
+          "summary": "經濟部回應美國新法案表示，台灣企業會與客戶合作，遵守先進 AI 晶片等半導體的出口管制要求。經濟部指出，台灣在 AI 晶片供應鏈中以代工為主，依客戶設計生產，並不直接參與成品銷售。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/22",
+              "url": "https://focustaiwan.tw/business/202612220017"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "12/22",
+              "url": "https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869924"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "中國、日本、歐盟同聲批評美國晶片法案",
+          "summary": "中國商務部批評美國法案並揚言採取反制措施，但沒有說明具體做法。日本經產大臣赤澤亮正擔心，法案會動搖各國依自身主權合作管制出口的前提；歐盟執委會主席馮德萊恩批評其域外效力，荷蘭首相 Rob Jetten 也表示反對。艾司摩爾（ASML）說，法案可能影響它在中國的設備維修服務。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Washington Post",
+              "time": "12/22",
+              "url": "https://www.washingtonpost.com/national-security/2026/12/22/china-europe-japan-hit-back-us-over-broad-chip-restrictions/"
+            },
+            {
+              "outlet": "Bloomberg",
+              "time": "12/22",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-22/japan-says-us-chip-curbs-could-hurt-other-nations-sovereignty"
+            },
+            {
+              "outlet": "Japan Times",
+              "time": "12/22",
+              "url": "https://www.japantimes.co.jp/business/2026/12/22/japan-trade-minister-remark-us-chip-curbs/"
+            },
+            {
+              "outlet": "Washington Times",
+              "time": "12/22",
+              "url": "https://www.washingtontimes.com/news/2026/dec/22/japan-eu-condemn-extraterritorial-effort-us-control-chip-exports/"
+            }
+          ]
+        },
+        {
+          "title": "台積電安撫中國車用晶片客戶，N3A 製程合作 2027 年展開",
+          "summary": "DIGITIMES 報導，在美國收緊出口管制之際，台積電向中國車用晶片客戶承諾穩定供應，並規劃 2027 年展開 N3A 製程合作。其他報導指出，這是台積電中國區主管 19 日在地平線機器人的會議上所作的表示。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "DIGITIMES",
+              "time": "12/22",
+              "url": "https://www.digitimes.com/news/a20261222PD218/tsmc-china-automotive-chipmakers-production-2027.html"
+            },
+            {
+              "outlet": "The Inference",
+              "time": "待確認",
+              "url": "https://theinference.org/article/tsmc-tells-china-s-auto-chipmakers-n3a-cooperation-starts-in-2027"
+            }
+          ],
+          "note": "DIGITIMES 為付費文章，內容依摘要。"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "科技與產業",
+      "items": [
+        {
+          "title": "鴻海與川崎重工簽備忘錄，將在台灣合資成立 AI 機器人公司",
+          "summary": "鴻海旗下廣宇科技與川崎重工簽署合作備忘錄，計畫在台灣成立 AI 機器人合資公司，鴻海創投基金與廣宇合計持股 51%，金額沒有公布。新公司初期將開發標準化的半人形機器人，並提供銷售、租賃、系統整合與 AI 代理訂閱服務。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "DIGITIMES",
+              "time": "12/22",
+              "url": "https://www.digitimes.com/news/a20261222PD236/foxconn-kawasaki-robot-subsidiary-data.html"
+            },
+            {
+              "outlet": "The AI Insider",
+              "time": "12/22",
+              "url": "https://theaiinsider.tech/2026/12/22/foxconn-kawasaki-plan-taiwan-robotics-venture-for-factories-and-hospitals/"
+            },
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/22",
+              "url": "https://focustaiwan.tw/sci-tech/202612220021"
+            }
+          ]
+        },
+        {
+          "title": "三井不動產首度跨足台灣物流設施，桃園楊梅園區 2030 年啟用",
+          "summary": "日本三井不動產宣布，與永聯物流開發（ALP）、大陸建設在桃園楊梅合作開發物流設施，是它在台灣的第一個物流案，預計 2027 年動工、2030 年完工。專案公司由台灣三井不動產持股 65%、大陸建設 25%、永聯 10%，園區中央將設共用自動化倉儲。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "LNEWS（日文）",
+              "time": "12/22",
+              "url": "https://www.lnews.jp/2026/12/s1222503.html"
+            },
+            {
+              "outlet": "PR TIMES（三井不動產新聞稿，日文）",
+              "time": "12/22（待確認）",
+              "url": "https://prtimes.com/main/html/rd/p/000001197.000051782.html"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "聯合新聞網",
+              "note": "強調選址是為了搶攻半導體與電商物流需求。",
+              "url": "https://udn.com/news/story/7241/9956532"
+            }
+          ]
+        },
+        {
+          "title": "台灣 25 大品牌總價值創新高，華碩續居第一",
+          "summary": "經濟部委託調查的 2026 年台灣最佳國際品牌結果出爐，前 25 大品牌總價值達 170.3 億美元，年增 12.4%，創歷年新高。華碩以 33.6 億美元蟬聯第一，品牌價值年增 29%；聯發科升到第二，趨勢科技第三。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/22",
+              "url": "https://focustaiwan.tw/business/202612220012"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "12/23",
+              "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/23/2003869928"
+            },
+            {
+              "outlet": "International Business Times",
+              "time": "待確認",
+              "url": "https://mx.ibtimes.com/taiwan-top-brands-record-value-8328"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "社會、文化、觀光、運動",
+      "items": [
+        {
+          "title": "新疆出現 MERS 病例，疾管署要求醫院加強防範",
+          "summary": "中國新疆烏魯木齊通報 3 例中東呼吸症候群冠狀病毒感染症（MERS）確診後，台灣疾管署 22 日通函醫療院所加強感染管制，要求醫師詢問病人旅遊史，並即時通報疑似個案。台灣至今沒有 MERS 確診病例；疾管署 19 日已把新疆的旅遊疫情列為第一級「注意」。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/22",
+              "url": "https://focustaiwan.tw/society/202612220019"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "12/23",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869959"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "殺警案改判無期徒刑，行政院長與主要政黨質疑判決",
+          "summary": "台南殺警案被告二審由死刑改判無期徒刑後，行政院長卓榮泰與主要政黨代表 22 日對判決提出質疑，卓榮泰支持檢方上訴，並說制度有檢討必要。國民黨立院黨團預定 23 日晚間在台北舉行燭光守夜，聲援殉職員警家屬。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/22",
+              "url": "https://focustaiwan.tw/politics/202612220013"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "12/23",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869952"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "公視新聞",
+              "note": "說明法院改判理由與卓榮泰支持上訴的完整說法。",
+              "url": "https://news.pts.org.tw/article/841167"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "高第逝世百年特展 23 日在台北登場",
+          "summary": "紀念建築師高第逝世 100 週年的特展，23 日起在台北士林的國立臺灣科學教育館展出，到 2027 年 4 月 6 日為止。展覽由高第基金會與日本創意公司 NAKED 共同策劃，分成 7 個展區，結合史料、光影投影與互動技術。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社 Focus Taiwan",
+              "time": "12/22",
+              "url": "https://focustaiwan.tw/culture/202612220018"
+            },
+            {
+              "outlet": "Fokus Taiwan（印尼文）",
+              "time": "12/22",
+              "url": "https://indonesia.focustaiwan.tw/culture/202612220013"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "運動部將推新一波運動獎勵計畫，1 月 18 日上路",
+          "summary": "運動部宣布新的運動獎勵計畫，明年 1 月 18 日開始，全年分成 4 季，每季 12 週，鼓勵民眾養成運動習慣。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taipei Times",
+              "time": "12/23",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869958"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導；獎勵方式細節待確認。"
+        }
+      ]
+    }
+  ],
+  "search_notes": {
+    "not_found": [
+      "Reuters：外銷訂單等新聞只查到其他媒體轉述，未找到本時段的路透原文連結",
+      "BBC、NYT、WSJ、FT、The Guardian、The Economist、AFP：未在搜尋結果中看到本時段以台灣為主的新報導",
+      "NHK、日經、Kyodo、Asahi、Yonhap、Straits Times：未找到本時段可確認日期的台灣相關新報導",
+      "DW、France 24、Le Monde、Al Jazeera：未找到本時段台灣相關新報導",
+      "新華社、環球時報：未找到本時段可確認日期的涉台報導，因此沒有中國官方說法的對照條目",
+      "South China Morning Post 有一則前國台辦官員談統一後政黨政策的獨家，但無法確認發布日期，未收錄",
+      "川普是否簽署晶片出口管制法案，截稿時尚未查到",
+      "本次執行環境無法直接開啟新聞網站（WebFetch 被網路政策阻擋），內容依搜尋結果摘要整理，多數發布時間只能確認到日期"
+    ],
+    "paywalled": [
+      "Bloomberg：墨西哥伺服器申報、日本回應晶片法案等報導只看得到搜尋摘要",
+      "DIGITIMES：台積電中國車用客戶、鴻海與川崎合資報導只看得到摘要",
+      "Washington Post、Japan Times：未能開啟全文，內容依搜尋摘要"
+    ]
+  }
+}
