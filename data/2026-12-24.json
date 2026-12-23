@@ -43,25 +43,6 @@
           "note": "本次搜尋只找到台灣媒體報導"
         },
         {
-          "title": "南華早報：台灣海巡重整岸海防衛，52 艘巡防艇改由地區分署指揮",
-          "summary": "海巡署把 52 艘多功能巡防艇從艦隊分署移交給 6 個地區分署，希望縮短近岸應變時間，因應中國灰色地帶施壓。報導也提到，海巡人力缺口超過 1,300 人；受訪分析人士認為，只增加小艇不夠，還要搭配熱顯像、空中巡邏與小型無人機。",
-          "prc": false,
-          "sources": [
-            {
-              "outlet": "South China Morning Post",
-              "time": "12/22（待確認）",
-              "url": "https://www.scmp.com/news/china/military/article/3378978/taiwan-overhauls-coastal-defence-counter-pla-grey-zone-strategy"
-            }
-          ],
-          "local": [
-            {
-              "outlet": "Taipei Times",
-              "note": "重點放在新制「岸海合一」執法模式，預定 1 月 1 日上路。",
-              "url": "https://taipeitimes.com/News/taiwan/archives/2026/12/22/2003869908"
-            }
-          ]
-        },
-        {
           "title": "國台辦批日本新版「安保三文件」涉台內容，稱已提出嚴正交涉",
           "summary": "國台辦發言人張晗在 23 日例行記者會回應日本新版安保文件，該文件稱台灣是「極為重要的夥伴」。張晗指日方干涉中國內政，並要求日方停止在台灣問題上挑釁。這是中國官方說法，列為對照。",
           "prc": true,
@@ -109,19 +90,6 @@
               "url": "https://udn.com/news/story/7331/9957445"
             }
           ]
-        },
-        {
-          "title": "外交部長林佳龍會晤貝里斯部長卓巴奈",
-          "summary": "外交部長林佳龍 22 日會晤友邦貝里斯的憲政、宗教、原住民事務暨交通部長卓巴奈（Louis Zabaneh）。目前查到的是圖片新聞，會談內容待確認。",
-          "prc": false,
-          "sources": [
-            {
-              "outlet": "中央社（Yahoo 新聞轉載）",
-              "time": "12/22（待確認）",
-              "url": "https://tw.news.yahoo.com/%E6%9E%97%E4%BD%B3%E9%BE%8D%E6%9C%83%E6%99%A4%E8%B2%9D%E9%87%8C%E6%96%AF%E4%BA%A4%E9%80%9A%E9%83%A8%E9%95%B7-%E5%9C%96-091049145.html"
-            }
-          ],
-          "note": "本次搜尋只找到台灣媒體報導"
         }
       ]
     },
@@ -440,19 +408,6 @@
       "name": "科技與產業",
       "items": [
         {
-          "title": "DIGITIMES：台灣工業電腦廠今年營收估增 33.9%",
-          "summary": "DIGITIMES 研究估計，18 家主要台灣工業電腦（IPC）業者 2026 年合計營收將達 4,384 億元，年增 33.9%。原物料漲價也讓各家毛利率差距擴大。",
-          "prc": false,
-          "sources": [
-            {
-              "outlet": "DIGITIMES",
-              "time": "12/22",
-              "url": "https://www.digitimes.com/news/a20261222PD231/ipc-price-revenue-digitimes-2026.html?chid=12"
-            }
-          ],
-          "note": "內容依搜尋摘要整理。"
-        },
-        {
           "title": "DIGITIMES：桓達看 AI 液冷需求兩極，中國訂單增、台灣 ODM 仍淡",
           "summary": "感測器廠桓達（Finetek）表示，台灣代工廠對 AI 伺服器液冷感測器的下單仍然平淡，中國市場的需求則明顯轉強。",
           "prc": false,
@@ -545,9 +500,9 @@
       "本次執行環境無法直接開啟新聞網站（WebFetch 被網路政策阻擋），內容依搜尋結果摘要整理，多數發布時間只能確認到日期"
     ],
     "paywalled": [
-      "DIGITIMES：出口預測、工業電腦與液冷感測器報導只看得到摘要",
+      "DIGITIMES：出口預測與液冷感測器報導只看得到摘要",
       "WSJ：川普傳訊內容依其他媒體轉述，未能讀到原文",
-      "South China Morning Post：兩則報導未能開啟全文，內容依搜尋摘要"
+      "South China Morning Post：安倍銅像報導未能開啟全文，內容依搜尋摘要"
     ]
   }
 }
