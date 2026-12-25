@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-26",
+  "window": "2026-12-25 06:00 – 2026-12-26 05:00（台北時間）",
+  "highlights": [
+    "川普表示將簽晶片出口管制法案，中國外交部警告「必將堅決反制」；台指期夜盤跌 299 點、收 37,988 點，台股 25 日休市。",
+    "紐約時報報導，中國以間諜、人頭公司與走私三種手法獵取台灣晶片技術。",
+    "分析指出中國公務船在台灣周邊活動常態化，今年前 11 月偵測次數約為去年同期的 3.4 倍。"
+  ],
+  "categories": [
+    {
+      "id": "security",
+      "name": "兩岸與軍事安全",
+      "items": [
+        {
+          "title": "分析：中國公務船在台灣周邊活動常態化，前 11 月偵測次數增為 3.4 倍",
+          "summary": "一名任職於國防部所屬智庫的軍職研究員分析國防部數據指出，今年 1 到 11 月偵測到的中國非軍方公務船次數，約為去年同期的 3.4 倍；海軍艦艇為 2,346 次，與去年大致持平。分析認為轉變約從 6 月開始，北京可能更依賴長期海上存在來施壓。外媒 25 日也持續報導中國在台灣以東海域的第二次執法行動。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "Taipei Times",
+              "time": "12/26",
+              "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870110"
+            },
+            {
+              "outlet": "The Defense Post",
+              "time": "12/25",
+              "url": "https://thedefensepost.com/2026/12/25/china-stages-second-maritime-law-enforcement-operation-east-of-taiwan/"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "自由時報",
+              "note": "轉載 Taipei Times 英文報導，重點相同",
+              "url": "https://news.ltn.com.tw/news/focus/breakingnews/5684090"
+            }
+          ],
+          "note": "數據分析只找到台灣媒體報導；The Defense Post 報導的是執法行動本身。"
+        },
+        {
+          "title": "國防部偵獲 7 架次共機、8 艘共艦，7 架次全數越過中線",
+          "summary": "國防部 25 日公布，24 日上午 6 時到 25 日上午 6 時，偵獲 7 架次中國軍機、8 艘軍艦與 5 艘公務船。7 架次都越過海峽中線，進入西南防空識別區。前一日公布的數字是 23 架次。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "ANI（印度）",
+              "time": "12/25",
+              "url": "https://www.aninews.in/news/world/asia/taiwan-detects-7-pla-aircraft-sorties-8-chinese-naval-vessels-around-its-territory20261225065608/"
+            },
+            {
+              "outlet": "Republic World（印度）",
+              "time": "12/25",
+              "url": "https://www.republicworld.com/global-news/taiwan-detects-7-chinese-military-aircraft-sorties-8-navy-vessels-around-island-all-cross-median-line-2026-12-25-144068"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "Taiwan News",
+              "note": "把軍艦與公務船合計為 13 艘，並提到台灣派出軍機、軍艦與飛彈系統監控",
+              "url": "https://www.taiwannews.com.tw/news/6492901"
+            }
+          ]
+        },
+        {
+          "title": "國造潛艦「海鯤」首度進行深水潛航測試",
+          "summary": "台船證實，海鯤號已完成淺水潛航階段，24 日首次進行深水潛航，但沒有公布下潛深度。這是該艦第 27 次出海、第 21 次潛航測試。外媒指出，後續艦約 129 億元預算仍遭凍結，須等海試完成並經立法院同意才能動用。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "The Defense Post",
+              "time": "12/25",
+              "url": "https://thedefensepost.com/2026/12/25/taiwans-homebuilt-submarine-moves-to-deep-water-trials/"
+            },
+            {
+              "outlet": "東網（香港）",
+              "time": "12/25 15:42",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225154203391-1225_00822_001.html"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社",
+              "note": "以台船新聞稿為主，說明淺水測試已完成",
+              "url": "https://www.cna.com.tw/news/aipl/202612240304.aspx"
+            },
+            {
+              "outlet": "FTNN 新聞網",
+              "note": "著重交艦延誤，今年難以交艦",
+              "url": "https://www.ftnn.com.tw/news/608325"
+            }
+          ],
+          "note": "測試於 12/24 進行，本則收錄的是 12/25 的外媒報導。"
+        }
+      ]
+    },
+    {
+      "id": "diplomacy",
+      "name": "國際外交",
+      "items": [
+        {
+          "title": "宏都拉斯國會議長稱台灣是「友好國家」，多數議員支持復交",
+          "summary": "宏都拉斯國會議長 Tomás Zambrano 表示，多數國會議員支持與台灣恢復邦交，但決定權在總統 Nasry Asfura。他認為與台灣斷交後，南部的養蝦業受創。宏國國會友台小組計畫在 2027 年初訪台。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taiwan News",
+              "time": "12/25（待確認）",
+              "url": "https://www.taiwannews.com.tw/news/6492951"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "12/26",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/26/2003870119"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。人名中文譯名待確認，先用原文。"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "經濟財經",
+      "items": [
+        {
+          "title": "台灣市場快照：25 日休市，台指期夜盤跌破 38,000 點、台積電 ADR 小跌",
+          "summary": "台股 25 日因行憲紀念日休市，最近一次收盤是 24 日的 38,040.02 點，漲 768.89 點；當天外資買超 252.99 億元，新台幣收 33.043 元、升 5.3 分，台積電收 2,120 元。川普表示將簽晶片管制法案後，台指期夜盤由紅翻黑，跌 299 點、收 37,988 點；台積電 ADR 跌 0.5%，收 348.11 美元。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中時新聞網",
+              "time": "12/25",
+              "url": "https://www.chinatimes.com/realtimenews/20261225001344-260410"
+            },
+            {
+              "outlet": "今周刊",
+              "time": "12/25",
+              "url": "https://www.businesstoday.com.tw/article/category/183009/post/202612250003/"
+            },
+            {
+              "outlet": "Focus Taiwan（24 日股市）",
+              "time": "12/24",
+              "url": "https://focustaiwan.tw/business/202612240007"
+            },
+            {
+              "outlet": "Focus Taiwan（24 日匯市）",
+              "time": "12/24",
+              "url": "https://focustaiwan.tw/business/202612240012"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "ETtoday 新聞雲",
+              "note": "強調夜盤自高點回落 758 點",
+              "url": "https://www.ettoday.net/news/20261225/3294515.htm"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。股匯市收盤數字為 24 日資料，25 日無交易；台股 28 日恢復交易。"
+        },
+        {
+          "title": "韓媒：台灣擬把國安基金規模倍增到 1 兆元，因應台積電占比過高的風險",
+          "summary": "首爾經濟日報報導，立法院財政委員會已初審通過修法，國安基金可動用規模將從 5,000 億元提高到 1 兆元。報導指出台積電約占台股市值 43.5%，並拿韓國的證券市場安定基金來比較。修正案仍須院會三讀。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "首爾經濟日報（韓國）",
+              "time": "12/25（待確認）",
+              "url": "https://m.sedaily.com/article/20130958"
+            },
+            {
+              "outlet": "Nate（韓國，轉載）",
+              "time": "12/25（待確認）",
+              "url": "https://news.nate.com/view/20261225n01356"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社",
+              "note": "12/23 報導初審經過，著重護盤規模倍增",
+              "url": "https://www.cna.com.tw/news/afe/202612230110.aspx"
+            },
+            {
+              "outlet": "聯合新聞網",
+              "note": "著重朝野力拚年底完成三讀",
+              "url": "https://udn.com/news/story/7238/9957598"
+            }
+          ],
+          "note": "初審於 12/23 通過，本則收錄的是 12/25 的韓媒報導。"
+        },
+        {
+          "title": "耶誕節交投清淡，日股與中國股市收低",
+          "summary": "多數市場因耶誕節休市，日本與中國股市 25 日照常交易。日經 225 指數跌約 0.6%，收在 60,245 點附近；上證指數跌約 0.7%，收在 3,557.74 點。美中延長貿易休戰的利多，被川普將簽署晶片管制法案的消息抵銷。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "U.S. News（AP）",
+              "time": "12/25（待確認）",
+              "url": "https://www.usnews.com/news/business/articles/2026-12-24/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week"
+            },
+            {
+              "outlet": "Boston 25 News（AP）",
+              "time": "12/25（待確認）",
+              "url": "https://www.boston25news.com/news/business/shares-fall-japan/TXQDGHM2ZMZQ7GE2XGI6LO6BY4/"
+            },
+            {
+              "outlet": "Political.org",
+              "time": "12/25",
+              "url": "https://political.org/2026/12/25/tokyo-and-shanghai-stocks-slip-in-thin-christmas-trading-after-wall-streets-second-straight-weekly-gain/"
+            }
+          ],
+          "note": "AP 早版是盤中數字，收盤數字依後續報導整理；上證跌幅各家寫 0.7%～0.8%。"
+        },
+        {
+          "title": "東京 12 月核心通膨升到 3.1%，創 18 個月新高",
+          "summary": "東京 12 月核心消費者物價（不含生鮮食品）年增 3.1%，高於 11 月，但略低於市場預期的 3.2%。扣除生鮮食品與能源後為 2.6%。分析認為，數據支持日銀繼續升息，但沒有增加急迫性。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Investing.com",
+              "time": "12/25（待確認）",
+              "url": "https://uk.investing.com/news/economic-indicators/tokyo-cpi-inflation-hits-18mth-high-in-dec-after-boj-hikes-rates-5052214"
+            },
+            {
+              "outlet": "investingLive",
+              "time": "12/25（待確認）",
+              "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/"
+            },
+            {
+              "outlet": "ActionForex",
+              "time": "12/25（待確認）",
+              "url": "https://www.actionforex.com/live-comments/665166-tokyo-core-cpi-hits-18-month-high-of-3-1-as-underlying-inflation-firms-too/"
+            }
+          ]
+        },
+        {
+          "title": "日本內閣通過 151.7 兆日圓預算案，規模再創新高",
+          "summary": "日本首相高市早苗的內閣 25 日通過下一會計年度預算案，總額約 151.7 兆日圓（約 9,370 億美元），連續三年創新高。新發國債約 39.5 兆日圓，壓在 40 兆日圓以下；國債相關費用也升到紀錄高點。預算案仍須國會審議。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taipei Times（轉載外電）",
+              "time": "12/26",
+              "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870113"
+            },
+            {
+              "outlet": "BigGo Finance",
+              "time": "12/25（待確認）",
+              "url": "https://finance.biggo.com/news/f2b28a56-64e2-41f8-a7e9-83d5f9e6dfea"
+            },
+            {
+              "outlet": "Trend and Ticker",
+              "time": "12/25",
+              "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-25/japan-cabinet-151-7-trillion-yen-budget-bonds-26-percent"
+            }
+          ]
+        },
+        {
+          "title": "國際油價單週大致持平，西德州原油收 80.93 美元",
+          "summary": "24 日是耶誕節前最後交易日，西德州原油小跌 0.4%，收每桶 80.93 美元；布蘭特原油小漲，2 月與 3 月合約報價不同。The National 報導，伊朗升高對船隻的攻擊，但油價全週變動不大。25 日休市。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "The National（阿聯）",
+              "time": "12/25",
+              "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+            },
+            {
+              "outlet": "Global Oil Shock",
+              "time": "12/25（待確認）",
+              "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
+            }
+          ],
+          "note": "布蘭特結算價有 90.80 與 88.22 美元兩種說法，可能是合約月份不同，待確認。"
+        }
+      ]
+    },
+    {
+      "id": "semiconductor",
+      "name": "半導體與供應鏈",
+      "items": [
+        {
+          "title": "川普將簽晶片出口管制法案，盟國設備商也受牽動",
+          "summary": "川普 24 日表示法案一送達就會簽署，並坦言可能帶來許多問題。法案整合多項措施，限制先進 AI 晶片輸往中國，並要求日本、荷蘭等盟國的晶片設備適用與美國相近的對中限制。截稿前沒有看到已簽署的報導。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "Al Jazeera",
+              "time": "12/25",
+              "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+            },
+            {
+              "outlet": "NPR",
+              "time": "12/25",
+              "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+            },
+            {
+              "outlet": "Seoul Economic Daily",
+              "time": "12/25",
+              "url": "https://en.sedaily.com/world/2026/12/25/trump-to-sign-china-chip-curbs-beijing-warns-of-strong"
+            },
+            {
+              "outlet": "Bloomberg",
+              "time": "12/25（待確認）",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports"
+            }
+          ]
+        },
+        {
+          "title": "中國官方說法：美方若讓晶片法案生效，「必將堅決反制」",
+          "summary": "中國外交部發言人郭嘉昆 25 日在例行記者會上表示，法案違背兩國元首共識，會衝擊全球半導體供應鏈，要求美方不要推動落地。他沒有說明反制內容。這是中國官方說法，列為對照；路透先前報導，北京考慮擴大稀土出口管制。",
+          "prc": true,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "澎湃新聞",
+              "time": "12/25",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34786300"
+            },
+            {
+              "outlet": "Dawn（巴基斯坦）",
+              "time": "12/25（待確認）",
+              "url": "https://dawn.com/news/2053733/china-vows-to-retaliate-against-us-chip-export-controls"
+            },
+            {
+              "outlet": "The Irish Times",
+              "time": "12/25",
+              "url": "https://www.irishtimes.com/world/us/2026/12/25/beijing-vows-to-hit-back-at-us-over-ai-chip-curbs-raising-trade-war-fears/"
+            },
+            {
+              "outlet": "Taipei Times（Reuters）",
+              "time": "12/26",
+              "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/26/2003870095"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社",
+              "note": "寫成北京「重申」將反制，與川普允諾簽署並列",
+              "url": "https://www.cna.com.tw/news/acn/202612250151.aspx"
+            },
+            {
+              "outlet": "聯合新聞網",
+              "note": "著重發言人連用「五個嚴重」",
+              "url": "https://udn.com/news/story/7331/9962435"
+            }
+          ]
+        },
+        {
+          "title": "紐時：中國以間諜、人頭公司與走私獵取台灣晶片技術",
+          "summary": "紐約時報報導，中國把情報活動擴及台灣晶片業，手法包括吸收間諜、設人頭公司挖角，以及走私 AI 晶片與伺服器。檢方指出，一名台積電前主管複製 21 份機密文件，今年 7 月遭起訴；調查人員表示資料沒有流到中國。台灣海關也曾在運往日本人頭公司的 56 台伺服器中發現異常。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Deccan Herald（轉載紐約時報）",
+              "time": "12/25（待確認）",
+              "url": "https://www.deccanherald.com/world/china/spies-front-companies-and-smugglers-chinas-hunt-for-taiwans-chips-4267264"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社",
+              "note": "綜合紐時報導，列出三種手法與案例",
+              "url": "https://www.cna.com.tw/news/aopl/202612250191.aspx"
+            },
+            {
+              "outlet": "中時新聞網",
+              "note": "標題點出新竹 7 年逾 60 案",
+              "url": "https://www.chinatimes.com/realtimenews/20261225003744-260408"
+            }
+          ],
+          "note": "未能開啟紐時原文，內容依轉載與中央社報導的搜尋摘要整理。"
+        },
+        {
+          "title": "美國晶片管制趨嚴，台廠庫存與資金壓力漸增",
+          "summary": "中央社報導，美國收緊 AI 晶片出口管制，台廠帳上庫存與資金壓力逐漸升高。業者私下表示，新規主要影響多層轉手、流向不明的客戶，對大型雲端業者影響不大。經濟部初步評估，對台灣 AI 產品與明年經濟成長的影響有限。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社",
+              "time": "12/25",
+              "url": "https://www.cna.com.tw/news/afe/202612250074.aspx"
+            },
+            {
+              "outlet": "中央社（經濟部評估）",
+              "time": "12/24",
+              "url": "https://www.cna.com.tw/news/aipl/202612240216.aspx"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "Yahoo 股市（分析）",
+              "note": "認為對台積電直接影響有限，應留意中國與東南亞客戶占比較高的台廠",
+              "url": "https://tw.stock.yahoo.com/news/%E5%88%86%E6%9E%90-%E7%BE%8E%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E5%B0%8D%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%BD%B1%E9%9F%BF%E6%9C%89%E9%99%90-%E7%95%99%E6%84%8F%E5%8F%B0%E5%BB%A0%E5%AE%A2%E6%88%B6%E7%B5%90%E6%A7%8B-023425950.html"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "日本擬投入約 3,700 億日圓，開發南鳥島稀土",
+          "summary": "路透報導，日本計畫五年內投入約 3,700 億日圓，開發南鳥島附近海底的含稀土泥，目標從 2031 會計年度開始商業生產。路透另報導，中國正考慮擴大稀土出口管制。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taipei Times（Reuters）",
+              "time": "12/26",
+              "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/26/2003870098"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "科技與產業",
+      "items": [
+        {
+          "title": "台灣政府採購 2028 年起全面排除中國製無人機與零組件",
+          "summary": "公共工程委員會修訂採購指引，2028 年 1 月 1 日起決標的政府採購案，將全面排除中國製無人機與零組件。被動元件、基本五金、純光學鏡片與不含晶片的磁鐵等項目，有一年緩衝期。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taipei Times",
+              "time": "12/26",
+              "url": "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870111"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "茂訊看好明年成長，國防訂單帶動產能擴充三到四成",
+          "summary": "強固型電腦廠茂訊（MilDef Crete）表示，美國、亞洲與歐洲政府今年已敲定採購計畫，部分國防專案長達三到五年。公司 2027 年資本支出約 2 億元，產能預計增加 30% 到 40%，成長動能來自無人系統、電子戰與資安。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taipei Times",
+              "time": "12/26",
+              "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/26/2003870096"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "長榮航空元旦起禁止攜帶超過 100 瓦時的行動電源",
+          "summary": "長榮航空 2027 年 1 月 1 日起，禁止旅客攜帶超過 100 瓦時的行動電源登機。先前 100 到 160 瓦時的產品，事先取得同意仍可攜帶。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Terminair",
+              "time": "發布時間待確認",
+              "url": "https://terminair.com/story/250871-eva-air-to-ban-power-banks-over-100"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "12/26",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/26/2003870125"
+            }
+          ]
+        },
+        {
+          "title": "台灣好市多 870 名會員資料遭未授權存取",
+          "summary": "台灣好市多表示，駭客利用遭盜用的會員帳號，存取 870 名會員的資料。其中 511 筆含個人資料，另外 359 筆只有會員卡號；公司表示密碼與完整信用卡資料沒有外洩。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taiwan News",
+              "time": "發布時間待確認",
+              "url": "https://www.taiwannews.com.tw/news/6492814"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "12/26",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/26/2003870128"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "Focus Taiwan",
+              "note": "12/24 率先報導公司說明",
+              "url": "https://focustaiwan.tw/business/202612240017"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "社會、文化、觀光、運動",
+      "items": [
+        {
+          "title": "22 縣市首長就職，各縣市議會正副議長同日選出",
+          "summary": "11 月 28 日地方選舉選出的 22 位縣市首長 25 日宣誓就職，說明未來四年施政方向。各縣市議會同日選出正副議長，議長席次為國民黨 14 席、民進黨 3 席、無黨籍 5 席。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "東網（香港）",
+              "time": "12/25 13:27",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261225/bkn-20261225132725238-1225_00822_001.html"
+            },
+            {
+              "outlet": "Focus Taiwan",
+              "time": "12/25",
+              "url": "https://focustaiwan.tw/politics/202612250006"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "12/26",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/26/2003870121"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社",
+              "note": "彙整 22 縣市議長的政黨席次",
+              "url": "https://www.cna.com.tw/news/aipl/202612250199.aspx"
+            },
+            {
+              "outlet": "自由時報",
+              "note": "著重跨黨派結盟與無黨籍的影響力",
+              "url": "https://news.ltn.com.tw/news/politics/breakingnews/5683980"
+            }
+          ]
+        },
+        {
+          "title": "寒流南下，氣象署對多縣市發布低溫特報",
+          "summary": "中央氣象署 25 日發布低溫特報，新竹縣與宜蘭縣列為橙色燈號，氣溫可能降到 6 度以下；北部、中部多個縣市也可能降到 10 度左右或更低。週末氣溫會再下滑。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Focus Taiwan",
+              "time": "12/25",
+              "url": "https://focustaiwan.tw/society/202612250003"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    }
+  ],
+  "search_notes": {
+    "not_found": [
+      "BBC、WSJ、FT、The Guardian、The Economist：未在搜尋結果中看到本時段以台灣為主的新報導",
+      "日經、Kyodo、Asahi、Yonhap、SCMP、Straits Times：未找到本時段可確認的台灣相關新報導",
+      "DW、France 24、Le Monde：德文、法文搜尋未找到本時段台灣相關新報導",
+      "NHK：只找到 12/24 的海上執法報導，前一日已收錄",
+      "新華社、環球時報：未找到本時段的涉台原文；中國官方說法改列澎湃新聞",
+      "25 日為台灣國定假日，沒有股匯市收盤資料",
+      "本次執行環境無法直接開啟新聞網站（WebFetch 被網路政策阻擋），內容依搜尋結果摘要整理，多數發布時間只能確認到日期"
+    ],
+    "paywalled": [
+      "The New York Times：晶片技術報導未能開啟原文，內容依 Deccan Herald 轉載與中央社報導的搜尋摘要",
+      "Bloomberg：晶片法案報導只看得到標題與導言"
+    ]
+  }
+}
