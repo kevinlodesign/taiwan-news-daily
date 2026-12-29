@@ -1,0 +1,621 @@
+{
+  "date": "2026-12-30",
+  "window": "2026-12-29 06:00 – 2026-12-30 05:00（台北時間）",
+  "highlights": [
+    "台股 29 日大漲 904 點，收復 38,000 點，外資連四買；新台幣連四升，收 33.025 元。",
+    "川普再度把台灣說成中國的一部分，賴清德回應「台灣就是台灣」，國民黨要求總統說明美國政策是否轉向。",
+    "台積電 2027 年資本支出傳達 800 億美元，將創新高；美國對中晶片管制新法最快元旦生效。"
+  ],
+  "categories": [
+    {
+      "id": "security",
+      "name": "兩岸與軍事安全",
+      "items": [
+        {
+          "title": "4 艘中國海警船闖金門限制水域，本月第四次",
+          "summary": "海巡署 29 日下午 3 時前後偵獲 4 艘中國海警船，分兩組駛入金門限制水域。海巡艇以一對一方式併航監控並廣播驅離，4 艘船在下午 5 時 3 分全數離開。海巡署批評中方增添兩岸紛擾，破壞區域和平穩定。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "世界日報（美國）",
+              "time": "12/29",
+              "url": "https://www.worldjournal.com/wj/story/121475/9969786"
+            },
+            {
+              "outlet": "中央社",
+              "time": "12/29",
+              "url": "https://www.cna.com.tw/news/acn/202612290266.aspx"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "TVBS",
+              "note": "著重海巡署強調兩岸互不隸屬",
+              "url": "https://news.tvbs.com.tw/local/4072395"
+            },
+            {
+              "outlet": "中天新聞網",
+              "note": "著重雙方對峙約 2 小時",
+              "url": "https://ctinews.com/news/items/14a1wpjRnk"
+            }
+          ]
+        },
+        {
+          "title": "國防部：偵獲 7 架次共機、6 艘共艦，5 架次越過中線",
+          "summary": "國防部 29 日公布，截至當天上午 6 時，偵獲 7 架次共機與 6 艘共艦在台灣周邊活動。其中 5 架次越過海峽中線，進入北部、中部、西南與東部空域。前一天公布的數字是沒有共機、6 艘共艦。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "ANI（印度）",
+              "time": "12/29",
+              "url": "https://www.aninews.in/news/world/asia/taiwan-detects-7-sorties-of-chinese-military-aircraft-6-naval-vessels-around-island20261229104319/"
+            },
+            {
+              "outlet": "Webindia123（印度）",
+              "time": "12/29",
+              "url": "https://news.webindia123.com/news/Articles/World/20261229/4537927.html"
+            }
+          ]
+        },
+        {
+          "title": "美國攻擊古巴是否助長中國對台動武？學者看法分歧",
+          "summary": "美國攻擊古巴後，多家國際媒體討論此事對台灣的影響。部分分析認為，華府強調區域勢力範圍，可能讓北京更大膽。台灣大學的 Lev Nachman 則認為，單憑這次攻擊不會促使中國對台動武，因為習近平較希望以和平方式達成目標。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "The Philadelphia Inquirer",
+              "time": "12/29",
+              "url": "https://www.inquirer.com/news/nation-world/us-cuba-attack-taiwan-china-trump-xi-spheres-influence-20261229.html"
+            },
+            {
+              "outlet": "TVP World（波蘭）",
+              "time": "發布時間待確認",
+              "url": "https://tvpworld.com/97279456/us-strikes-on-cuba-raise-concerns-over-taiwans-security"
+            },
+            {
+              "outlet": "Asia Times",
+              "time": "發布時間待確認",
+              "url": "https://asiatimes.com/2026/12/cuba-strikes-hand-china-a-new-spin-on-taiwan/"
+            },
+            {
+              "outlet": "韓聯社（Nate 轉載）",
+              "time": "12/30（時刻待確認）",
+              "url": "https://m.news.nate.com/view/20261230n01705"
+            }
+          ],
+          "note": "內容為分析人士的評估，美國沒有宣布正式改變對台政策。"
+        },
+        {
+          "title": "中國官媒稱 2026 年「台獨」受挫，並放大川普涉台發言",
+          "summary": "中新網 29 日刊出評論，主張 2026 年是「台獨」遭到挫敗的一年。另一篇報導則以川普接連把台灣說成中國一部分為題，批評民進黨。韓聯社也注意到，中國官媒正凸顯川普的發言。",
+          "prc": true,
+          "sources": [
+            {
+              "outlet": "中新網（中國，評論）",
+              "time": "12/29",
+              "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756577.shtml"
+            },
+            {
+              "outlet": "中新網（中國）",
+              "time": "12/29",
+              "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756686.shtml"
+            },
+            {
+              "outlet": "新浪新聞（中國）",
+              "time": "12/29",
+              "url": "https://news.sina.com.cn/c/2026-12-29/doc-inkfvnte1736884.shtml"
+            }
+          ],
+          "note": "中國官方媒體說法，僅供對照。韓聯社的報導只在彙整頁看到標題，未取得原文連結。"
+        }
+      ]
+    },
+    {
+      "id": "diplomacy",
+      "name": "國際外交",
+      "items": [
+        {
+          "title": "川普再稱台灣屬中國，賴清德接見美眾議員時回應「台灣就是台灣」",
+          "summary": "Axios 報導，川普在傳給共和黨議員的訊息中把台灣稱為中國，並警告晶片出口管制法案會讓中國攻台「無可避免」。總統賴清德 29 日接見美國聯邦眾議員金映玉（Young Kim）時表示「台灣就是台灣」，並強調台灣的民主自由是全球高科技與 AI 產業穩定發展的前提。",
+          "prc": false,
+          "tag": "頭條",
+          "sources": [
+            {
+              "outlet": "AP（ABC News 轉載）",
+              "time": "發布時間待確認",
+              "url": "https://abcnews.com/International/wireStory/taiwan-pushes-back-trumps-repeated-suggestions-island-part-139228994"
+            },
+            {
+              "outlet": "AP（Boston Globe 轉載）",
+              "time": "12/29",
+              "url": "https://www.bostonglobe.com/2026/12/29/business/trump-taiwan-china-chips/"
+            },
+            {
+              "outlet": "日本經濟新聞",
+              "time": "發布時間待確認",
+              "url": "https://www.nikkei.com/article/DGXZQOGM291VL0Z21C26A2000000/"
+            },
+            {
+              "outlet": "時事通信",
+              "time": "12/29",
+              "url": "https://www.jiji.com/jc/article?k=2026122900718&g=int&m=rss"
+            },
+            {
+              "outlet": "taz（德國）",
+              "time": "發布時間待確認",
+              "url": "https://taz.de/Taiwan-die-USA-und-China/!6241736"
+            },
+            {
+              "outlet": "Al Jazeera",
+              "time": "12/29",
+              "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "Focus Taiwan",
+              "note": "行政院長卓榮泰也作出相同回應",
+              "url": "https://focustaiwan.tw/politics/202612290005"
+            },
+            {
+              "outlet": "Focus Taiwan",
+              "note": "著重賴清德頒贈大綬景星勳章給金映玉",
+              "url": "https://focustaiwan.tw/politics/202612290011"
+            }
+          ],
+          "note": "訊息內容依 Axios 報導轉述。部分媒體稱訊息是以川普名義發出，是否由本人撰寫待確認。"
+        },
+        {
+          "title": "路透：川普發言引發美國政策轉向疑慮，國民黨要求賴清德說明",
+          "summary": "路透報導，川普的說法讓台北擔心華府改變對台立場，國民黨 29 日要求總統賴清德說明。國民黨人士 Chen I-hsin 認為，外交成果應看具體政策承諾。民進黨立委王定宇則說，美國國會通過對中晶片管制，正說明台灣不是中國。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "Reuters（BusinessWorld 轉載）",
+              "time": "12/29",
+              "url": "https://bworldonline.com/world/2026/12/29/803748/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift/"
+            },
+            {
+              "outlet": "Reuters（Free Malaysia Today 轉載）",
+              "time": "12/29",
+              "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/trump-s-taiwan-remarks-raise-concerns-over-us-policy-shift"
+            },
+            {
+              "outlet": "Reuters（Yahoo! 新聞日本）",
+              "time": "發布時間待確認",
+              "url": "https://news.yahoo.co.jp/articles/440a4c8cfbf080b3a17563127f09cb6dc5c532af"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "Taipei Times",
+              "note": "刊出評論，認為川普的說法正中習近平下懷",
+              "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/29/2003870242"
+            }
+          ],
+          "note": "Chen I-hsin 的中文姓名待確認。路透指出，總統府沒有立即回應置評請求。"
+        },
+        {
+          "title": "王毅稱今年是中美關係「歷史性」的一年",
+          "summary": "中國外交部長王毅在北京的年度外交研討會上，形容 2026 年在中美關係史上具有歷史性意義，並肯定兩國元首四次會晤。NBC News 指出，這番話出現在美國攻擊古巴、川普釋出對台立場可能轉變的訊號之際。",
+          "prc": true,
+          "sources": [
+            {
+              "outlet": "NBC News",
+              "time": "發布時間待確認",
+              "url": "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874"
+            },
+            {
+              "outlet": "東方日報（馬來西亞）",
+              "time": "12/29",
+              "url": "https://www.orientaldaily.com.my/news/international/2026/12/29/873699"
+            }
+          ],
+          "note": "中國官方說法，僅供對照。本次搜尋沒有找到王毅在這場演說中直接談台灣的內容。"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "經濟財經",
+      "items": [
+        {
+          "title": "台灣市場快照：台股大漲 904 點收復 38,000 點，外資連四買",
+          "summary": "加權指數 29 日上漲 904.10 點、漲幅 2.39%，收 38,774.44 點，成交值約 5,272 億元。台積電漲 20 元、收 2,140 元，外資買超 224.44 億元。新台幣升 0.6 分、收 33.025 元，連四升，但匯市成交量 12.37 億美元是今年最低。",
+          "prc": false,
+          "tag": "頭條",
+          "sources": [
+            {
+              "outlet": "日本經濟新聞",
+              "time": "發布時間待確認",
+              "url": "https://www.nikkei.com/article/DGXZQOFL291G10Z21C26A2000000/"
+            },
+            {
+              "outlet": "Focus Taiwan（股市）",
+              "time": "12/29",
+              "url": "https://focustaiwan.tw/business/202612290008"
+            },
+            {
+              "outlet": "Focus Taiwan（匯市）",
+              "time": "12/29",
+              "url": "https://focustaiwan.tw/business/202612290013"
+            },
+            {
+              "outlet": "中央社（匯市）",
+              "time": "12/29",
+              "url": "https://www.cna.com.tw/news/afe/202612290274.aspx"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "風傳媒",
+              "note": "著重外資大買聯電近 2 萬張",
+              "url": "https://www.storm.mg/article/11195684"
+            },
+            {
+              "outlet": "今周刊",
+              "note": "著重外資期貨空單又超過 10 萬口",
+              "url": "https://www.businesstoday.com.tw/article/category/183008/post/202612290047/"
+            },
+            {
+              "outlet": "聯合新聞網",
+              "note": "著重匯市量能急凍",
+              "url": "https://udn.com/news/story/7239/9969021"
+            }
+          ],
+          "note": "台股 12 月 31 日封關。"
+        },
+        {
+          "title": "亞股反彈：日經重回 60,000 點，韓股漲近 2%",
+          "summary": "亞洲股市 29 日多數上漲，晶片股領軍。美聯社報導，日經 225 指數上漲 1.4%、收 60,755.81 點，韓國 KOSPI 指數上漲 1.9%、收 5,238.44 點。台灣加權指數上漲 2.4%，聯發科大漲 5.8%。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "AP（ABC News 轉載）",
+              "time": "發布時間待確認",
+              "url": "https://abcnews.com/US/wireStory/world-shares-advance-despite-losses-us-technology-stocks-139227786"
+            },
+            {
+              "outlet": "Al Jazeera",
+              "time": "12/29",
+              "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba"
+            },
+            {
+              "outlet": "みんかぶ（日本）",
+              "time": "12/29 17:29",
+              "url": "https://fx.minkabu.jp/news/388325"
+            },
+            {
+              "outlet": "日本經濟新聞（韓股）",
+              "time": "發布時間待確認",
+              "url": "https://www.nikkei.com/article/DGXZQOFL2913E0Z21C26A2000000/"
+            }
+          ]
+        },
+        {
+          "title": "美股連兩天走低，美光領跌晶片股，10 年期殖利率逾 5%",
+          "summary": "美股 29 日下跌，晶片股是主要拖累，美光跌幅約 4.5%。美國 10 年期公債殖利率升到 5.06% 至 5.10% 之間，可望出現 2001 年以來首次年底高於 5%。市場也在評估美國攻擊古巴的後續影響。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Yahoo Finance",
+              "time": "12/29",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+            },
+            {
+              "outlet": "Stock Analysis",
+              "time": "發布時間待確認",
+              "url": "https://stockanalysis.com/news/10-year-treasury-yield-highest-year-end/"
+            },
+            {
+              "outlet": "Fast Company",
+              "time": "發布時間待確認",
+              "url": "https://www.fastcompany.com/91664471/stock-markets-ai-earnings-oil-cuba"
+            }
+          ],
+          "note": "國際經濟背景。美股在本期截稿時剛收盤，各家指數數字不一致，收盤點數待確認。"
+        },
+        {
+          "title": "Fed 將公布 12 月會議紀錄，市場押注 1 月再升息",
+          "summary": "美國聯準會將在 30 日公布 12 月會議紀錄。Fed 在 12 月 9 日一致決議升息 1 碼，利率區間來到 4.00% 至 4.25%。利率期貨顯示，市場估計 1 月再升息的機率約 83% 到 85%。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "TradingView News",
+              "time": "發布時間待確認",
+              "url": "https://www.tradingview.com/news/binance_news:dc418a538094b:0-fed-s-december-minutes-land-wednesday-with-january-hike-pricing-near-85/"
+            },
+            {
+              "outlet": "Kalkine",
+              "time": "發布時間待確認",
+              "url": "https://kalkine.com/news/financial/what-the-feds-december-minutes-could-reveal-on-wednesday-as-traders-bet-on-back-to-back-hikes"
+            },
+            {
+              "outlet": "The Cryptonomist",
+              "time": "12/29",
+              "url": "https://en.cryptonomist.ch/2026/12/29/treasury-yields-rise/"
+            }
+          ],
+          "note": "原文沒有直接提到台灣，列為國際經濟背景。會議紀錄公布時間換算為台北時間 12 月 31 日凌晨 3 時。"
+        },
+        {
+          "title": "荷莫茲海峽傳船隻觸雷，油價走高；日圓在 162 圓價位徘徊",
+          "summary": "美聯社報導，布蘭特原油 29 日上漲約 0.6%、每桶約 88.55 美元，美國原油約 80.64 美元。據報有三艘船在通過荷莫茲海峽時觸及水雷，加深供應疑慮。日圓約在 1 美元兌 162.7 圓，市場留意日本當局是否進場干預。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "AP（News-Gazette 轉載）",
+              "time": "發布時間待確認",
+              "url": "https://www.news-gazette.com/news/nation-world/world-shares-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/article_b867b3a0-3ec8-5932-845f-6610a194faec.html"
+            },
+            {
+              "outlet": "FXStreet",
+              "time": "12/29",
+              "url": "https://fxstreet.com/news/wti-oil-steadies-around-80-with-hormuz-attacks-limiting-losses-202612290841"
+            },
+            {
+              "outlet": "Fortune",
+              "time": "12/29",
+              "url": "https://fortune.com/article/price-of-oil-12-29-2026"
+            }
+          ],
+          "note": "原文沒有直接提到對台灣的影響，列為國際經濟背景。油價為盤中報價，各家時點不同。"
+        },
+        {
+          "title": "中國公布 2027 年關稅方案，ECFA 早收清單續享零關稅",
+          "summary": "中國國務院關稅稅則委員會公布 2027 年關稅調整方案，1 月 1 日起對 936 項商品實施較低的進口暫定稅率。兩岸經濟合作架構協議（ECFA）仍列入協定稅率範圍，台灣約有 393 項早收清單產品續享零關稅。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "世界日報（美國）",
+              "time": "發布時間待確認",
+              "url": "https://www.worldjournal.com/wj/story/121220/9967989"
+            },
+            {
+              "outlet": "中央社",
+              "time": "12/29",
+              "url": "https://www.cna.com.tw/news/acn/202612290069.aspx"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "旺報",
+              "note": "著重 936 項商品降稅",
+              "url": "https://www.chinatimes.com/realtimenews/20261229002353-260409"
+            },
+            {
+              "outlet": "經濟日報",
+              "note": "著重 393 項早收清單的優惠",
+              "url": "https://money.udn.com/money/story/5603/9967320"
+            }
+          ],
+          "note": "方案在 28 日公布，本則以 29 日報導為主。"
+        }
+      ]
+    },
+    {
+      "id": "semiconductor",
+      "name": "半導體與供應鏈",
+      "items": [
+        {
+          "title": "台積電 2027 年資本支出傳達 800 億美元，將創新高",
+          "summary": "《財星》引述台灣《工商時報》報導，台積電明年資本支出可能達 800 億美元，高於分析師平均預估的 743 億美元。資金據傳多用於亞利桑那州與德州的新廠。TrendForce 也引述報導指出，先進製程明年第一季可能漲價 5% 至 10%，台積電不予置評。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "Fortune",
+              "time": "12/29",
+              "url": "https://fortune.com/2026/12/29/tsmc-ai-capex-estimate-2027/"
+            },
+            {
+              "outlet": "TrendForce",
+              "time": "12/29",
+              "url": "https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call"
+            }
+          ],
+          "note": "屬媒體報導，台積電沒有證實。公司將在 1 月 14 日舉行法說會。"
+        },
+        {
+          "title": "台積電 ADR 本季跌約 24%，恐創 2002 年以來最差單季",
+          "summary": "財經網站 24/7 Wall St. 報導，台積電美國存託憑證 28 日收 348.03 美元，本季累計下跌約 23.7%，可能是 2002 年第三季以來最差的一季。台北掛牌股票同期跌幅較小，約 14.5%。報導指出，公司獲利仍創新高。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "24/7 Wall St.",
+              "time": "12/29",
+              "url": "https://247wallst.com/investing/2026/12/29/tsmc-stock-is-having-its-worst-quarter-since-2002-worse-than-2008/"
+            },
+            {
+              "outlet": "Chip Dispatch",
+              "time": "發布時間待確認",
+              "url": "https://chipdispatch.com/articles/tsmc-heads-toward-worst-quarter-despite-record-profit"
+            }
+          ],
+          "note": "本季到 12 月 31 日才結束，最終跌幅待確認。"
+        },
+        {
+          "title": "美國晶片管制新法最快元旦生效，設備商與盟國受牽動",
+          "summary": "川普不簽署也不否決的對中晶片出口管制法案，預計 1 月 1 日前後自動成為法律。報導指出，法案要求盟國在 150 天內配合管制，荷蘭艾司摩爾（ASML）的浸潤式 DUV 設備銷售與維修可能受限，日本東京威力科創也可能受影響。北京已警告將採取反制。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "PBS NewsHour",
+              "time": "發布時間待確認",
+              "url": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world"
+            },
+            {
+              "outlet": "The Korea Times",
+              "time": "12/29",
+              "url": "https://www.koreatimes.co.kr/world/20261229/how-new-us-chip-export-curbs-could-affect-china-and-the-world"
+            },
+            {
+              "outlet": "俄羅斯衛星通訊社中文網",
+              "time": "12/29",
+              "url": "https://sputniknews.cn/20261229/1074867044.html"
+            }
+          ],
+          "note": "本次搜尋沒有找到新法對台積電南京廠影響的報導。"
+        },
+        {
+          "title": "台達電泰國近 4 億美元擴產案獲准，供應 AI 伺服器與資料中心",
+          "summary": "泰國投資促進委員會核准台達電泰國子公司約 136 億泰銖的投資案，約合近 4 億美元。新產能生產印刷電路板，以及 AI 伺服器與資料中心用的電力設備，預計 2027 年 10 月投產。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Thailand Business News",
+              "time": "發布時間待確認",
+              "url": "https://www.thailand-business-news.com/business/348204-delta-electronics-13-6-billion-baht-thailand-ai-server-data-centre-investment"
+            },
+            {
+              "outlet": "科技新報",
+              "time": "12/29",
+              "url": "https://technews.tw/2026/12/29/delta-electronics-thailand-investment-approved/"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "經濟日報",
+              "note": "以約新台幣 131 億元計算投資額，著重 AI 產能布局",
+              "url": "https://money.udn.com/money/story/5612/9967274"
+            }
+          ],
+          "note": "核准消息在 28 日公布，本則以 29 日報導為主。"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "科技與產業",
+      "items": [
+        {
+          "title": "台灣無人機產值今年估破 200 億元，精英與新樂飛合作開發",
+          "summary": "經濟部長龔明鑫表示，今年台灣無人機產業產值預計超過 6.05 億美元，約新台幣 200 億元。政府規劃採購約 5 萬架，以建立不含中國零組件的供應鏈。電腦廠精英 29 日也宣布與新樂飛無人機合作，測試 AI 機載電腦的避障與目標追蹤功能。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "PChome 新聞",
+              "time": "12/29",
+              "url": "https://news.pchome.com.tw/finance/sunmedia/20261229/index-79852558178115329003.html"
+            },
+            {
+              "outlet": "聯合新聞網",
+              "time": "發布時間待確認",
+              "url": "https://udn.com/news/story/7240/9969299"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "社會、文化、觀光、運動",
+      "items": [
+        {
+          "title": "台灣元旦開放申請 0 至 18 歲成長津貼，韓國媒體關注",
+          "summary": "多家韓國媒體報導，台灣為因應少子化，將對 18 歲以下兒少每月發放新台幣 5,000 元成長津貼，1 月 1 日起受理申請。未滿 6 歲全額領現金；6 歲以上一半領現金，一半存入專戶。估計約 306 萬人受惠，領滿 18 年共約 108 萬元。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "亞洲經濟（韓國）",
+              "time": "12/29",
+              "url": "https://view.asiae.co.kr/article/2026122917070069136"
+            },
+            {
+              "outlet": "Herald Business（韓國）",
+              "time": "發布時間待確認",
+              "url": "https://biz.heraldcorp.com/article/10983282"
+            },
+            {
+              "outlet": "Nate 新聞（韓國）",
+              "time": "12/29",
+              "url": "https://m.news.nate.com/view/20261229n26499"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "LIFE 生活網",
+              "note": "著重元旦上路與受惠人數",
+              "url": "https://life.tw/article/0%E5%88%B018%E6%AD%B2%E6%AF%8F%E6%9C%88%E5%8F%AF%E9%A0%985%E5%8D%83-%E5%85%83%E6%97%A6%E4%B8%8A%E8%B7%AF-%E9%80%BE306%E8%90%AC%E4%BA%BA%E5%8F%97%E6%83%A0-3287741"
+            }
+          ],
+          "note": "另有台灣報導指出，明年度預算仍待立法院審議，實際撥款時間待確認。"
+        },
+        {
+          "title": "國民黨立委鄭正鈐涉收賄遭約談，28 萬元交保",
+          "summary": "新北地檢署偵辦立委鄭正鈐涉嫌利用協調會收受廠商賄賂案。他原定以 100 萬元交保，因籌不出保金，29 日降為 28 萬元，並限制出境。鄭正鈐否認收錢，辦公室聲明沒有不法，將配合調查。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "聯合新聞網",
+              "time": "12/29",
+              "url": "https://udn.com/news/story/7321/9968011"
+            },
+            {
+              "outlet": "公視新聞網",
+              "time": "發布時間待確認",
+              "url": "https://news.pts.org.tw/article/842103"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。全案仍在偵查中，尚未起訴或判決。"
+        },
+        {
+          "title": "台灣流感重症累計 1,125 例，281 人死亡",
+          "summary": "疾病管制署公布，今年 10 月 1 日以來，台灣累計 1,125 例流感併發重症，其中 281 人死亡。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Focus Taiwan",
+              "time": "12/29",
+              "url": "https://focustaiwan.tw/society/202612290017"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "元旦連假冷氣團南下，低溫下探 11 度",
+          "summary": "中央氣象署預測，30 日與 31 日雨勢趨緩。元旦三天連假期間，大陸冷氣團將帶來短暫陣雨，氣溫轉涼，低溫約 11 度。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "Focus Taiwan",
+              "time": "12/29",
+              "url": "https://focustaiwan.tw/society/202612290019"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導"
+        },
+        {
+          "title": "Mr.Children 睽違 7 年重返台北小巨蛋，承諾再來台演出",
+          "summary": "日本樂團 Mr.Children 26 日與 27 日在台北小巨蛋演出，是 2019 年 2 月以來首次在當地開唱。主唱櫻井和壽在台上表示，會再到台灣演出。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Focus Taiwan 日文版",
+              "time": "12/29",
+              "url": "https://japan.focustaiwan.tw/entertainment-sport/202612290001"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導（中央社日文版）"
+        }
+      ]
+    }
+  ],
+  "search_notes": {
+    "not_found": [
+      "Bloomberg、BBC、FT、The Guardian、The Economist、Straits Times、DW、Le Monde、France 24、AFP：搜尋時沒有出現本時段可引用的台灣報導，未逐一到各網站查詢",
+      "NHK、Kyodo、Asahi：未找到本時段可確認的台灣報導；日文報導改用日經、時事通信與路透日文版",
+      "NYT、WSJ：未找到可直接引用的原文",
+      "SCMP：找到海巡署擴充非致命武器的報導，但發布日期為 12 月 28 日，不在本期時間範圍內，未收錄",
+      "新華社、環球時報：未找到本時段可直接引用的涉台原文，中國說法改引中新網與新浪新聞",
+      "本次執行環境無法直接開啟新聞網站（WebFetch 遭網路設定阻擋），內容依搜尋結果摘要整理，未逐篇核對原文；標示「發布時間待確認」者，未能確認是否落在時間範圍內"
+    ],
+    "paywalled": [
+      "因無法開啟原文，無法逐一確認哪些文章有付費牆；日本經濟新聞、Boston Globe 與 Fortune 通常設有付費牆"
+    ]
+  }
+}
