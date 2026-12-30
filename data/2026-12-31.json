@@ -1,0 +1,588 @@
+{
+  "date": "2026-12-31",
+  "window": "2026-12-30 06:00 – 2026-12-31 05:00（台北時間）",
+  "highlights": [
+    "台股 30 日尾盤翻紅，漲 301 點收 39,075.91 點；外資轉賣 164 億元，新台幣收 33.05 元，結束連四升。",
+    "Fed 會議紀錄顯示幾乎所有官員認為還要再升息，美股 30 日尾盤走低，道瓊跌約 0.9%。",
+    "川普兩度稱台灣屬於中國，外媒追問美國政策是否轉向；美國國務院稱對台政策沒有改變。"
+  ],
+  "categories": [
+    {
+      "id": "security",
+      "name": "兩岸與軍事安全",
+      "items": [
+        {
+          "title": "兩架台灣 F-16 在美國土桑基地滑行時相撞，人員平安",
+          "summary": "兩架台灣所屬 F-16 於當地時間 29 日中午 12 時 55 分，在亞利桑那州土桑的莫里斯空軍國民兵基地地面滑行時相撞，兩機受損並起火，無人受傷。美國聯邦航空總署說，塔台要求前機停下讓其他飛機通過，後機隨後撞上前機尾部。事故原因由美方調查。",
+          "prc": false,
+          "tag": "頭條",
+          "sources": [
+            {
+              "outlet": "SCMP（南華早報）",
+              "time": "發布時間待確認",
+              "url": "https://www.scmp.com/news/china/military/article/3379782/taiwanese-f-16-fighters-collide-during-training-mission-us"
+            },
+            {
+              "outlet": "The Defense Post",
+              "time": "12/30",
+              "url": "https://thedefensepost.com/2026/12/30/two-taiwan-air-force-f-16s-collide-while-taxiing-at-arizona-training-base/"
+            },
+            {
+              "outlet": "ABC15（美國亞利桑那）",
+              "time": "發布時間待確認",
+              "url": "https://www.abc15.com/news/state/aircraft-assigned-to-arizona-national-guards-162nd-wing-involved-in-incident-near-tucson"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "Taipei Times",
+              "note": "引述空軍說明，兩機為單座與雙座各一架，正在執行例行訓練",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/30/2003870344"
+            }
+          ]
+        },
+        {
+          "title": "賴清德主持將官晉任，指中國以灰色地帶手段改變台海現狀",
+          "summary": "賴清德 30 日為 7 位晉任將官授階，指中國用軍演和公務船巡航等方式，企圖片面改變台海現狀。賴清德重申和平要靠實力，承諾推動國防自主並提高官兵待遇。國防部統計，截至 30 日上午 6 時的 24 小時內，偵獲共機 5 架次、共艦 5 艘和公務船 1 艘。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Focus Taiwan",
+              "time": "12/30",
+              "url": "https://focustaiwan.tw/politics/202612300017"
+            },
+            {
+              "outlet": "Taiwan News（共機艦統計）",
+              "time": "12/30",
+              "url": "https://www.taiwannews.com.tw/news/6494435"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社",
+              "note": "著重民主友邦強化第一島鏈集體嚇阻",
+              "url": "https://www.cna.com.tw/news/aipl/202612300056.aspx"
+            },
+            {
+              "outlet": "自由時報",
+              "note": "著重台灣須肩負自我防衛責任",
+              "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687776"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        },
+        {
+          "title": "彭博：川普稱中國攻台「不可避免」，但習近平有理由再等",
+          "summary": "彭博分析，川普據報稱中國攻台「不可避免」，本週又下令攻擊古巴，立下攻擊鄰近島國的先例，但習近平仍有充分理由觀望。CNBC 訪問的專家也認為，中國近期動武的可能性不高，不過這一連串事件對習近平有利。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Bloomberg",
+              "time": "12/30",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-30/xi-has-reasons-to-wait-on-taiwan-despite-trump-invasion-warning"
+            },
+            {
+              "outlet": "CNBC",
+              "time": "12/29",
+              "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html"
+            }
+          ],
+          "note": "「不可避免」的說法源自 Axios 報導的川普私下訊息。彭博原文只看得到導言。"
+        },
+        {
+          "title": "國台辦藉川普發言批「台獨」是絕路，並稱美國晶片法案衝擊台灣",
+          "summary": "國台辦發言人朱鳳蓮 30 日在例行記者會上說，一中原則是中美關係的政治基礎，並批評民進黨當局反駁川普的說法。朱鳳蓮也稱美國的出口管制法案會衝擊台灣半導體產業，指責民進黨不反對反而配合。以上是中國官方立場。",
+          "prc": true,
+          "sources": [
+            {
+              "outlet": "新華網（中國）",
+              "time": "12/30",
+              "url": "https://www.news.cn/tw/20261230/eac1c85540d14726a8b79541b6e83aaa/c.html"
+            },
+            {
+              "outlet": "Yahoo News",
+              "time": "發布時間待確認",
+              "url": "https://www.yahoo.com/news/politics/articles/china-uses-trump-taiwan-issue-120230721.html"
+            },
+            {
+              "outlet": "Türkiye Today（土耳其）",
+              "time": "發布時間待確認",
+              "url": "https://www.turkiyetoday.com/world/china-warns-us-over-taiwan-says-one-china-principle-is-key-to-ties-3235577"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "自由時報",
+              "note": "以「老調重談」形容國台辦的回應",
+              "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687778"
+            },
+            {
+              "outlet": "中時新聞網",
+              "note": "標題直接引用國台辦「蚍蜉撼樹」的批評",
+              "url": "https://www.chinatimes.com/realtimenews/20261230002284-260409"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diplomacy",
+      "name": "國際外交",
+      "items": [
+        {
+          "title": "川普兩度稱台灣屬中國，外媒追問美國政策是否轉向",
+          "summary": "彭博整理，川普 12 月兩度公開把台灣說成中國的一部分，雖然沒有正式改變政策，但外界開始懷疑美國的承諾。台灣外交部說這類「錯誤」言論無助於維持半導體供應鏈的領先地位。美國國務院則表示對台政策沒有改變。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "Bloomberg",
+              "time": "12/30",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-30/trump-and-taiwan-how-us-policy-is-shifting"
+            },
+            {
+              "outlet": "Euronews",
+              "time": "12/30",
+              "url": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain"
+            },
+            {
+              "outlet": "Reuters（ABC News 澳洲）",
+              "time": "12/30",
+              "url": "https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256"
+            },
+            {
+              "outlet": "HuffPost UK",
+              "time": "發布時間待確認",
+              "url": "https://www.huffingtonpost.co.uk/entry/taiwan-china-donald-trump-communism_uk_6b34d70ee4b0871b5abf2369"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "Taipei Times",
+              "note": "著重賴清德對川普訊息的回應",
+              "url": "https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870311"
+            }
+          ]
+        },
+        {
+          "title": "訪台美國眾議員金映玉：美國對台政策沒有改變",
+          "summary": "即將卸任的美國共和黨眾議員金映玉（Young Kim）訪台時受訪表示，美國對台政策沒有改變，依據仍是《台灣關係法》、六項保證和三公報。金映玉是眾議院外交委員會東亞暨太平洋小組主席，這是其國會任內第四次訪台。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Focus Taiwan",
+              "time": "12/30",
+              "url": "https://focustaiwan.tw/politics/202612300004"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "12/31",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/31/2003870387"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        },
+        {
+          "title": "宏都拉斯評估與台灣復交，國台辦表態反對",
+          "summary": "宏都拉斯外交部已完成與台灣復交的評估，最後由總統阿斯夫拉（Nasry Asfura）決定，目前沒有時間表。國台辦 30 日表示堅決反對，並稱宏國外交部已澄清沒有和台灣進行復交的官方談判。台灣外交部表示尊重宏國的評估與決定。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Hondudiario（宏都拉斯）",
+              "time": "12/30",
+              "url": "https://www.hondudiario.com/2026/12/30/china-rechaza-declaracion-sobre-el-posible-restablecimiento-de-relaciones-con-honduras/"
+            },
+            {
+              "outlet": "Breitbart（美國）",
+              "time": "12/30",
+              "url": "https://www.breitbart.com/national-security/2026/12/30/honduras-prepares-path-to-cut-ties-with-china-restore-ties-with-taiwan/"
+            },
+            {
+              "outlet": "世界日報（美國）",
+              "time": "發布時間待確認",
+              "url": "https://www.worldjournal.com/wj/story/121474/9972115"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "Taipei Times（評論）",
+              "note": "認為宏國正在不改變對中承認的前提下，重建與台灣的制度性往來",
+              "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/30/2003870304"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "經濟財經",
+      "items": [
+        {
+          "title": "台灣市場快照：台股收復 39,000 點，外資轉賣 164 億元",
+          "summary": "加權指數 30 日盤中一度跌逾 400 點，尾盤翻紅，上漲 301.47 點、漲幅 0.78%，收 39,075.91 點；成交值約 4,584 億元，是 11 月 24 日以來最低。台積電漲 35 元、收 2,175 元，外資賣超 164.41 億元，結束連四買。新台幣貶 2.5 分、收 33.05 元，結束連四升。",
+          "prc": false,
+          "tag": "頭條",
+          "sources": [
+            {
+              "outlet": "Focus Taiwan（股市）",
+              "time": "12/30",
+              "url": "https://focustaiwan.tw/business/202612300014"
+            },
+            {
+              "outlet": "MLQ.ai（亞股整理）",
+              "time": "發布時間待確認",
+              "url": "https://mlq.ai/news/kospi-ends-2026-up-229-after-final-day-drop-nikkei-gains-21"
+            },
+            {
+              "outlet": "中央社（匯市）",
+              "time": "12/30",
+              "url": "https://www.cna.com.tw/news/afe/202612300192.aspx"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "經濟日報",
+              "note": "著重量能急凍，三大法人合計賣超 85.44 億元",
+              "url": "https://money.udn.com/money/story/5607/9971081"
+            },
+            {
+              "outlet": "Taipei Times",
+              "note": "著重年底假期前交投清淡",
+              "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870357"
+            }
+          ],
+          "note": "Focus Taiwan 引述分析師說法：投資人擔心美國晶片法 1 月生效後中國會報復，不敢追價。台股 12 月 31 日封關。"
+        },
+        {
+          "title": "Fed 會議紀錄：幾乎所有官員認為還要再升息",
+          "summary": "Fed 公布 12 月 8 至 9 日會議紀錄，官員一致支持升息 1 碼至 4%～4.25%，幾乎所有與會者認為後續可能還要升息，有兩三位認為升 2 碼也有道理。紀錄沒有說明下次升息的時間；市場估計 1 月 26 至 27 日會議升息的機率約八成。",
+          "prc": false,
+          "tag": "頭條",
+          "sources": [
+            {
+              "outlet": "Bloomberg",
+              "time": "12/31（時刻待確認）",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike"
+            },
+            {
+              "outlet": "Nasdaq.com",
+              "time": "發布時間待確認",
+              "url": "https://www.nasdaq.com/articles/fed-minutes-reveal-almost-all-participants-favor-further-rate-hikes"
+            },
+            {
+              "outlet": "TheStreet Pro",
+              "time": "發布時間待確認",
+              "url": "https://pro.thestreet.com/market-commentary/fed-minutes-almost-all-see-more-hikes-but-they-dont-say-when"
+            }
+          ]
+        },
+        {
+          "title": "美股連三天走低，道瓊尾盤跌約 0.9%",
+          "summary": "美股 30 日收盤前，標普 500 與那斯達克各跌約 0.8%，道瓊跌約 0.9%，在 50,000 點附近。Yahoo Finance 指出，Fed 會議紀錄讓市場更相信 2027 年會多次升息；CNBC 則點名科技股疲弱拖累大盤。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Business Upturn",
+              "time": "12/31 04:55",
+              "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-fall-across-the-board-as-2026-draws-to-a-close/"
+            },
+            {
+              "outlet": "Yahoo Finance",
+              "time": "12/31（持續更新）",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+            },
+            {
+              "outlet": "CNBC",
+              "time": "12/31（持續更新）",
+              "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html"
+            }
+          ],
+          "note": "數字為收盤前報價，正式收盤價待確認。"
+        },
+        {
+          "title": "韓股封關日下跌，全年仍漲 22.9%；日經續漲",
+          "summary": "韓國 KOSPI 指數 30 日跌 1.16%，以 5,177.80 點結束 2026 年，全年上漲 22.9%，但比 6 月高點低約 43%。日經 225 指數漲 0.50%，收 61,060.46 點，全年約漲 21%。美國科技股回檔，亞洲主要股市漲跌互見。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "AP（WSLS 轉載）",
+              "time": "12/30",
+              "url": "https://www.wsls.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+            },
+            {
+              "outlet": "The Korea Times",
+              "time": "12/30",
+              "url": "https://www.koreatimes.co.kr/economy/20261230/kospi-ends-year-on-weak-note-kosdaq-jumps-on-battery-biotech-stocks"
+            },
+            {
+              "outlet": "Seoul Economic Daily",
+              "time": "12/30",
+              "url": "https://en.sedaily.com/market/2026/12/30/kospi-ends-2026-at-517780-after-topping-9000"
+            }
+          ]
+        },
+        {
+          "title": "日圓急升引發干預猜測，美元全年漲近 9%",
+          "summary": "日圓 30 日一度從 162.79 急升到 162.05 兌 1 美元，市場猜測日本當局進場，但沒有證實；也有分析認為是年底賣單與交投清淡造成。美元指數約 106.82，全年可望上漲近 9%，是十多年來最強的一年。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Yahoo Finance",
+              "time": "12/30（時刻待確認）",
+              "url": "https://finance.yahoo.com/markets/currencies/articles/asian-fx-yen-nears-intervention-050020072.html"
+            },
+            {
+              "outlet": "FXStreet",
+              "time": "12/30",
+              "url": "https://fxstreet.com/news/japanese-yen-gains-ground-as-intervention-risks-grow-traders-await-fed-minutes-202612300655"
+            },
+            {
+              "outlet": "investingLive",
+              "time": "發布時間待確認",
+              "url": "https://investinglive.com/technical-analysis/usdjpy-races-lower-on-intervention-fears-but-bounces-the-100-hour-ma-is-now-the-next-battle-zone"
+            }
+          ]
+        },
+        {
+          "title": "美國原油庫存意外增加，布蘭特油價回落到 87 美元左右",
+          "summary": "布蘭特原油 30 日早盤跌 2.3% 至 87.36 美元，西德州原油跌至 77.13 美元。美國原油庫存意外增加，壓過荷莫茲海峽船隻遇襲和沙烏地設施遭攻擊帶來的供應疑慮。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Investing.com",
+              "time": "12/30（時刻待確認）",
+              "url": "https://www.investing.com/news/commodities-news/oil-falls-as-us-stockpile-build-offsets-hormuz-risks-renewed-iran-tensions-5106980"
+            }
+          ],
+          "note": "為盤中價格，不是收盤價。"
+        },
+        {
+          "title": "投審會核准台達電、鴻海、緯創等海外增資，擴大 AI 伺服器布局",
+          "summary": "經濟部投審會 30 日核准 11 件重大投資案，對外投資約 13.88 億美元。台達電增資香港子公司 5.1 億美元，金額最高；鴻海以 1.88 億美元增資美國子公司，在矽谷設 AI 機櫃實驗室和新產品導入產線，另增資越南廠。緯創以 1.5 億美元增資美國子公司，生產 AI 伺服器。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社（華視新聞網轉載）",
+              "time": "12/30",
+              "url": "https://news.cts.com.tw/cna/money/202612/202612303117602.html"
+            },
+            {
+              "outlet": "聯合新聞網",
+              "time": "12/30（時刻待確認）",
+              "url": "https://udn.com/news/story/7238/9971528"
+            },
+            {
+              "outlet": "東森新聞",
+              "time": "12/30（時刻待確認）",
+              "url": "https://news.ebc.net.tw/news/business/588392"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        }
+      ]
+    },
+    {
+      "id": "semiconductor",
+      "name": "半導體與供應鏈",
+      "items": [
+        {
+          "title": "輝達獲准再增資台灣子公司 15 億元，用於開發辦公大樓",
+          "summary": "經濟部 30 日核准輝達以 15 億元增資台灣子公司，用於取得土地地上權和開發商辦。輝達今年 2 月與台北市政府簽約，取得北投士林科技園區兩塊土地 50 年地上權，規劃設立海外總部。加計先前核准金額，對該子公司的投資累計 58 億元。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Focus Taiwan",
+              "time": "12/30",
+              "url": "https://focustaiwan.tw/business/202612300021"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "12/31",
+              "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870360"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "TVBS 新聞網",
+              "note": "著重資金用途",
+              "url": "https://news.tvbs.com.tw/money/4073076"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        },
+        {
+          "title": "記憶體股年底走弱，美光連七跌，三星與 SK 海力士盤前跌約 2%",
+          "summary": "美光在美股 29 日收跌 4.5%，連續七個交易日下跌；三星電子和 SK 海力士在韓股封關日盤前也跌約 2%。分析師認為，市場預期記憶體漲價速度將放慢。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Seoul Economic Daily",
+              "time": "12/30",
+              "url": "https://en.sedaily.com/market/2026/12/30/chip-stocks-slide-on-final-trading-day-samsung-sk-hynix"
+            },
+            {
+              "outlet": "ChartMill",
+              "time": "12/30",
+              "url": "https://www.chartmill.com/news/VLO/Chartmill-60353-stock-market-today-alphabet-gemini-hack-micron-death-cross-2026-12-30"
+            }
+          ]
+        },
+        {
+          "title": "SK 海力士傳 2027 年推 3D 堆疊 DRAM 原型，台積電是潛在合作對象",
+          "summary": "TrendForce 引述韓媒報導，SK 海力士計畫 2027 年推出 sHBM 原型，與三星、美光競逐把 DRAM 直接疊在邏輯晶片上的技術。SK 海力士目前在 HBM 基礎晶粒和封裝上與台積電合作，11 月的徵才資料也把台積電和英特爾列為可能的合作對象。公司尚未正式宣布。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "TrendForce",
+              "time": "12/30",
+              "url": "https://www.trendforce.com/news/2026/12/30/news-sk-hynix-reportedly-eyes-2027-shbm-prototype-joining-samsung-and-micron-in-3d-dram-race"
+            },
+            {
+              "outlet": "Guru3D",
+              "time": "發布時間待確認",
+              "url": "https://www.guru3d.com/story/sk-hynix-said-to-target-2027-shbm-prototype-with-dram-stacked-directly-on-gpu-logic/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "科技與產業",
+      "items": [
+        {
+          "title": "Google AI 模型程式碼遭竊，台灣資安股掀漲停潮",
+          "summary": "Google 表示，有駭客竊取兩款 Gemini AI 模型的程式碼副本，消息拖累 Alphabet 股價。台股資安族群 30 日逆勢大漲，12 檔攻上漲停，中華資安創下 777 元新高。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Investing.com",
+              "time": "發布時間待確認",
+              "url": "https://investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580"
+            },
+            {
+              "outlet": "ChartMill",
+              "time": "12/30",
+              "url": "https://www.chartmill.com/news/VLO/Chartmill-60353-stock-market-today-alphabet-gemini-hack-micron-death-cross-2026-12-30"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "ETtoday 財經雲",
+              "note": "著重 12 檔資安股攻上漲停",
+              "url": "https://finance.ettoday.net/news/3296984"
+            },
+            {
+              "outlet": "經濟日報",
+              "note": "引述法人提醒追價風險",
+              "url": "https://money.udn.com/money/story/5607/9970269"
+            }
+          ],
+          "note": "國際媒體報導的是 Google 事件，台股反應的部分來自台灣媒體。"
+        },
+        {
+          "title": "台灣 70 家新創將赴 CES 2027，137 家供應鏈業者助攻",
+          "summary": "國科會的台灣科技新創基地（TTA）將帶 70 家新創參加 1 月 6 至 9 日在拉斯維加斯舉行的 CES 2027，並找來 137 家供應鏈業者協助爭取國際訂單。這是國科會連續第十年率團，已有 5 家參展團隊先拿下 CES 創新獎。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "DIGITIMES",
+              "time": "12/30",
+              "url": "https://www.digitimes.com/news/a20261230PD225/ces-tta-taiwan-supply-chain-2027.html"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "12/30",
+              "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/30/2003870297"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "社會、文化、觀光、運動",
+      "items": [
+        {
+          "title": "武漢與台南直航停飛 10 年後復航",
+          "summary": "中國東方航空 30 日恢復武漢與台南直航，每週三、週六各一班往返。新華社報導，過去往返兩地須轉機，至少要花 5 到 6 小時。這條航線在 2016 年停飛。",
+          "prc": true,
+          "sources": [
+            {
+              "outlet": "新華社（中國）",
+              "time": "12/30",
+              "url": "https://english.news.cn/20261230/95e683ed23964ed8b0e5dcbcee9722f6/c.html"
+            },
+            {
+              "outlet": "RayHaber（土耳其）",
+              "time": "發布時間待確認",
+              "url": "https://rayhaber.com/2026/12/wuhan-tainan-china-eastern-direkt-ucuslar-30-aralik-2026/"
+            }
+          ],
+          "note": "主要內容來自中國官方媒體。"
+        },
+        {
+          "title": "兩名日本男子在台偷騙寶可夢卡，遭新北檢起訴",
+          "summary": "兩名日本男子 11 月來台參加新北市三重的寶可夢路跑活動，涉嫌用偽造號碼布詐領 10 張金色卡片，又冒充工作人員偷走他人約 300 張卡片。新北地檢署依詐欺、竊盜等罪起訴兩人。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Focus Taiwan 日文版",
+              "time": "12/30",
+              "url": "https://japan.focustaiwan.tw/society/202612300002"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "自由時報",
+              "note": "稱涉案卡片共 310 張",
+              "url": "https://news.ltn.com.tw/news/NewTaipei/breakingnews/5686805"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        },
+        {
+          "title": "統促黨台北集會，警方盤查 580 人、逮捕一名通緝犯",
+          "summary": "親中政治團體中華統一促進黨 27 日在台北市內舉行集會，警方在會場等處共盤查 580 人，逮捕一名通緝犯。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Focus Taiwan 日文版",
+              "time": "12/30",
+              "url": "https://japan.focustaiwan.tw/society/202612300005"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。集會日期為 12 月 27 日，報導日期為 12 月 30 日。"
+        },
+        {
+          "title": "台東鹿野睽違三年再度採收「冬片仔」茶",
+          "summary": "台東縣鹿野在冬茶之後，接著採收被稱為「冬片仔」的茶葉。報導指出，受到暖冬影響，這是三年來首次採收。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Focus Taiwan 日文版",
+              "time": "12/30",
+              "url": "https://japan.focustaiwan.tw/photos/202612305001"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        }
+      ]
+    }
+  ],
+  "search_notes": {
+    "not_found": [
+      "BBC、FT、The Guardian、The Economist、Straits Times、Nikkei、NHK、Kyodo：用媒體名稱搜尋，沒有找到本時段可引用的台灣報導",
+      "Yonhap：搜尋沒有找到可直接引用的當日台灣報導原文",
+      "Le Monde：用法文搜尋沒有找到原文；德文搜尋也沒有找到德語媒體的當日報導",
+      "環球時報：沒有找到 12 月 30 日的涉台報導，中國官方說法改引新華社與新華網",
+      "AFP、NYT、WSJ、Asahi、DW、France 24：沒有逐一用媒體名稱搜尋，一般主題搜尋中也沒有出現可引用的當日報導",
+      "本次執行環境無法直接開啟新聞網站（WebFetch 遭網路設定阻擋），內容依搜尋結果摘要整理，未逐篇核對原文；標示「發布時間待確認」者，未能確認是否落在時間範圍內"
+    ],
+    "paywalled": [
+      "Bloomberg：〈Trump and Taiwan: How US Policy Is Shifting〉與〈Xi Weighs Risks of Taiwan Move〉兩篇只看得到標題與導言",
+      "因無法開啟原文，無法逐一確認其他文章是否有付費牆"
+    ]
+  }
+}
