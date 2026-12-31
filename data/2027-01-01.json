@@ -1,0 +1,655 @@
+{
+  "date": "2027-01-01",
+  "window": "2026-12-31 06:00 – 2027-01-01 05:00（台北時間）",
+  "highlights": [
+    "台股 31 日跌 240 點，以 38,835.27 點封關，全年仍漲 9,871 點、創最大年度漲點；新台幣收 33.088 元，是 23 年來最低封關價。",
+    "習近平新年賀詞呼籲更多台灣同胞參與統一，語氣比去年緩和；川普則簽署《豪豬法案》，縮短對台軍售審查時間。",
+    "美國對中晶片管制新法元旦生效，輝達 Blackwell 禁售中國；美股連四跌收 2026 年，布蘭特油價單日大漲約 7%。"
+  ],
+  "categories": [
+    {
+      "id": "security",
+      "name": "兩岸與軍事安全",
+      "items": [
+        {
+          "title": "習近平新年賀詞籲更多台灣同胞參與統一，未再提「不可阻擋」",
+          "summary": "習近平 31 日晚間透過央視發表 2027 年新年賀詞，希望更多台灣同胞參與兩岸和平發展和統一大業，沒有提出時間表。外媒注意到，去年賀詞中統一大勢「不可阻擋」的說法這次沒有出現，語氣較緩和。路透社指出，川普近日把台灣說成中國的一部分，讓這次談話格外受關注。",
+          "prc": false,
+          "tag": "頭條",
+          "sources": [
+            {
+              "outlet": "Reuters（AOL）",
+              "time": "12/31",
+              "url": "https://www.aol.com/articles/trumps-taiwan-comments-become-backdrop-053519000.html"
+            },
+            {
+              "outlet": "Reuters（U.S. News）",
+              "time": "12/31",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-31/trumps-taiwan-comments-become-backdrop-to-annual-speech-by-chinas-xi"
+            },
+            {
+              "outlet": "AP（U.S. News）",
+              "time": "12/31",
+              "url": "https://www.usnews.com/news/world/articles/2026-12-31/xi-calls-on-more-people-in-taiwan-to-join-the-reunification-cause-in-new-year-message"
+            },
+            {
+              "outlet": "UPI",
+              "time": "12/31",
+              "url": "https://www.upi.com/Top_News/World-News/2026/12/31/xi-jinping-annual-address-new-year/2771798739423"
+            },
+            {
+              "outlet": "韓國經濟新聞（韓文）",
+              "time": "12/31",
+              "url": "https://www.hankyung.com/article/2026123143177"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社",
+              "note": "以「重彈統一舊調」形容涉台段落",
+              "url": "https://www.cna.com.tw/news/acn/202612310294.aspx"
+            },
+            {
+              "outlet": "聯合報",
+              "note": "標題著重喊話台灣同胞參與和平發展",
+              "url": "https://udn.com/news/story/7331/9974139"
+            }
+          ],
+          "note": "本時段沒有找到陸委會對這次賀詞的正式回應。"
+        },
+        {
+          "title": "五角大廈報告：中國 2025 年演練阻止美軍介入台海",
+          "summary": "美國國防部《2026 年中國軍力報告》指出，解放軍 2025 年演練如何阻止美軍介入台海衝突，並擴大打擊、封鎖或奪取台灣的選項。Taipei Times 的標題指中國仍未放棄動武。另有外媒注意到，報告沒有重複去年版本中關於 2027 年底前具備對台作戰能力的判斷。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "CNBC",
+              "time": "12/31",
+              "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
+            },
+            {
+              "outlet": "Nacionale（科索沃）",
+              "time": "發布時間待確認",
+              "url": "https://www.nacionale.com/en/articles/what-does-pentagon-china-military-power-report-2026-say-taiwan-invasion-2027"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "Taipei Times",
+              "note": "強調中國仍準備動武",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/31/2003870386"
+            },
+            {
+              "outlet": "三立新聞網",
+              "note": "著重國安會秘書長吳釗燮的回應，稱台灣有決心捍衛自由",
+              "url": "https://setn.com/news/1964480"
+            }
+          ],
+          "note": "報告的發布日各媒體寫法不一（美國時間 29 日或 30 日）。"
+        },
+        {
+          "title": "2026 年共機架次約減半，中國公務船卻增為三倍多",
+          "summary": "外媒整理台灣國防部數據，2026 年偵獲共機 2,713 架次，約為 2025 年 5,448 架次的一半；中國公務船則從 286 艘次增加到 940 艘次。國防部另公布，截至 31 日上午 6 時，偵獲共機 1 架次、共艦 7 艘、公務船 5 艘，基隆西北空域還有 2 顆空飄氣球。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Latin Times",
+              "time": "發布時間待確認",
+              "url": "https://www.latintimes.com/xi-calls-taiwanese-support-unification-603759"
+            },
+            {
+              "outlet": "GlobalMilitary.net",
+              "time": "發布時間待確認",
+              "url": "https://www.globalmilitary.net/news/pla-air-activity-around-taiwan-halved-in-2026/"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "軍聞社（PChome 新聞）",
+              "note": "國防部 31 日的每日動態",
+              "url": "https://news.pchome.com.tw/politics/mna/20261231/index-79868000087418230001.html"
+            },
+            {
+              "outlet": "鏡週刊",
+              "note": "著重跨年前夕共艦與空飄氣球持續出現",
+              "url": "https://www.mirrormedia.mg/external/mirrordaily_107129"
+            }
+          ],
+          "note": "全年數字依搜尋結果摘要整理，未能核對國防部原始資料。"
+        }
+      ]
+    },
+    {
+      "id": "diplomacy",
+      "name": "國際外交",
+      "items": [
+        {
+          "title": "川普簽署《豪豬法案》，縮短對台軍售審查時間",
+          "summary": "川普於美國時間 30 日簽署《豪豬法案》（PORCUPINE Act），把部分對台軍售的國會審查期從 30 天縮短為 15 天，並提高須通知國會的金額門檻。台灣在軍售程序上將比照北約成員國和日本、澳洲、南韓等夥伴。法律效期 7 年，也載明不改變《台灣關係法》所定的政策。",
+          "prc": false,
+          "tag": "頭條",
+          "sources": [
+            {
+              "outlet": "The Defense Post",
+              "time": "12/31",
+              "url": "https://thedefensepost.com/2026/12/31/us-taiwan-arms-sales-law/"
+            },
+            {
+              "outlet": "首爾經濟日報（英文版）",
+              "time": "12/31",
+              "url": "https://en.sedaily.com/world/2026/12/31/trump-signs-taiwan-arms-transfer-fast-track-bill"
+            },
+            {
+              "outlet": "Clash Report",
+              "time": "發布時間待確認",
+              "url": "https://clashreport.com/defense/articles/trump-signs-porcupine-act-to-speed-arms-sales-and-transfers-to-taiwan-r43pzhh0nh"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "Focus Taiwan",
+              "note": "說明法案把台灣納入「北約+」相關條文",
+              "url": "https://focustaiwan.tw/politics/202612310005"
+            },
+            {
+              "outlet": "聯合報",
+              "note": "吳釗燮表示法案有助台灣嚇阻侵略",
+              "url": "https://udn.com/news/story/10930/9974182"
+            }
+          ],
+          "note": "約 140 億美元的對台軍售案仍未獲川普放行，報導沒有說明是否會因此加快。"
+        },
+        {
+          "title": "中國國防部回應《豪豬法案》，稱「越線挑釁」將遭堅決回應",
+          "summary": "中國國防部發言人張曉剛 31 日在例行記者會上說，在台灣問題上的越線挑釁都會遭到堅決回應，並要求美方停止與台灣的官方往來和軍事聯繫。記者會上也被問到明年是否在台灣周邊軍演。以上是中國官方立場。",
+          "prc": true,
+          "sources": [
+            {
+              "outlet": "世界日報（美國）",
+              "time": "12/31",
+              "url": "https://www.worldjournal.com/wj/story/121474/9973983"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "聯合報",
+              "note": "聚焦明年有無對台軍演計畫的提問",
+              "url": "https://udn.com/news/story/7331/9973626"
+            },
+            {
+              "outlet": "風傳媒",
+              "note": "以「重彈舊調」形容北京的回應",
+              "url": "https://www.storm.mg/article/11196483"
+            }
+          ],
+          "note": "沒有找到新華社或中國國防部的原文連結，內容依華文媒體轉述。"
+        },
+        {
+          "title": "台灣與法國簽署合作意向，協助烏克蘭恢復供電",
+          "summary": "台灣駐法代表郝培芝和法國在台協會主任 Frédéric Laplanche 簽署合作意向聲明，協助烏克蘭度過冬天。首項計畫將在 23 處關鍵設施設置 60 台發電機與混合式分散電力系統，預計約 10 萬人受惠；另提供搶修電網的備品和設備。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "星島日報（美國）",
+              "time": "12/31",
+              "url": "https://www.singtaousa.com/2026/12/31/news/world/taiwan-france-humanitarian-aid-ukraine/"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "Focus Taiwan",
+              "note": "指計畫將於 1 月啟動",
+              "url": "https://focustaiwan.tw/politics/202612310007"
+            },
+            {
+              "outlet": "聯合報",
+              "note": "標題定位為人道援助合作",
+              "url": "https://udn.com/news/story/7314/9971815"
+            }
+          ]
+        },
+        {
+          "title": "秘魯山崩受困的 4 名台灣旅客搭軍艦脫困",
+          "summary": "秘魯南部因豪雨山崩，泛美公路部分路段中斷，4 名台灣旅客受困阿蒂科（Atico）。外交部 31 日說，駐秘魯代表處協助他們向秘魯軍方登記，4 人已於 29 日搭軍方船艦平安抵達阿雷基帕（Arequipa）。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Focus Taiwan",
+              "time": "12/31",
+              "url": "https://focustaiwan.tw/society/202612310006"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "1/1",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870443"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "經濟財經",
+      "items": [
+        {
+          "title": "台灣市場快照：台股封關跌 240 點，外資連兩天賣超",
+          "summary": "加權指數 31 日下跌 240.64 點、跌幅 0.62%，收 38,835.27 點，成交值約 5,356 億元。外資賣超約 214.7 億元，連續第二個交易日賣超。台積電收 2,150 元，比前一日跌 25 元；新台幣貶 3.8 分，收 33.088 元兌 1 美元。",
+          "prc": false,
+          "tag": "每日快照",
+          "sources": [
+            {
+              "outlet": "Investing.com",
+              "time": "發布時間待確認",
+              "url": "https://investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-060-5108463"
+            },
+            {
+              "outlet": "Focus Taiwan（收盤）",
+              "time": "12/31",
+              "url": "https://focustaiwan.tw/business/202612310010"
+            },
+            {
+              "outlet": "Focus Taiwan（匯市）",
+              "time": "12/31",
+              "url": "https://focustaiwan.tw/business/202612310014"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社",
+              "note": "著重外資封關日續賣",
+              "url": "https://www.cna.com.tw/news/afe/202612310215.aspx"
+            },
+            {
+              "outlet": "經濟日報",
+              "note": "著重未能收復四萬點，只有自營商買超",
+              "url": "https://money.udn.com/money/story/5607/9973293"
+            }
+          ],
+          "note": "Investing.com 標題的跌幅為 0.60%，與中央社的 0.62% 略有出入，本則採中央社數字。"
+        },
+        {
+          "title": "台股 2026 年漲 9,871 點，創最大年度漲點與年底收盤新高",
+          "summary": "共同社報導，受 AI 熱潮帶動，台灣加權指數以史上最高的年底收盤價結束 2026 年。全年上漲 9,871.67 點、漲幅約 34.1%，漲點是歷年最多。台積電全年上漲 38.71%，上市公司總市值達 127.37 兆元。",
+          "prc": false,
+          "tag": "頭條",
+          "sources": [
+            {
+              "outlet": "共同社（Yahoo! Japan）",
+              "time": "12/31",
+              "url": "https://news.yahoo.co.jp/articles/e374453cc8f61ac2a4a237a35fb16659337a7ae0"
+            },
+            {
+              "outlet": "共同社（琉球新報）",
+              "time": "12/31",
+              "url": "https://ryukyushimpo.jp/kyodo/entry-5680021.html"
+            },
+            {
+              "outlet": "Longbridge",
+              "time": "發布時間待確認",
+              "url": "https://longbridge.com/en/news/310149047"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "Focus Taiwan",
+              "note": "補充史上最大單日漲點與跌點都出現在 2026 年",
+              "url": "https://focustaiwan.tw/business/202612310021"
+            },
+            {
+              "outlet": "Taipei Times",
+              "note": "著重 AI 投資熱潮帶動科技股",
+              "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870404"
+            }
+          ]
+        },
+        {
+          "title": "外資全年賣超台股 3.5 兆元創紀錄，新台幣封關價 23 年最低",
+          "summary": "外資 2026 年在集中市場賣超約 3.5 兆元，創歷史紀錄，其中台積電賣超約 125 萬張，居個股之首。新台幣全年貶值 1.65 元、貶幅約 4.99%，以 33.088 元封關，是 2003 年以來最低的年底收盤價。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Focus Taiwan",
+              "time": "12/31",
+              "url": "https://focustaiwan.tw/business/202612310021"
+            },
+            {
+              "outlet": "經濟日報（匯市）",
+              "time": "12/31",
+              "url": "https://money.udn.com/money/story/5616/9973555"
+            },
+            {
+              "outlet": "經濟日報（外資）",
+              "time": "12/31",
+              "url": "https://money.udn.com/money/story/5607/9973697"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        },
+        {
+          "title": "美股連四跌收 2026 年，標普全年漲幅縮到約 6%",
+          "summary": "美股 31 日收低，道瓊下跌 444 點、跌幅 0.9%，標普 500 跌約 0.9%，那斯達克跌 0.96%，三大指數連續第四個交易日下跌。全年標普 500 約漲 6.1%、那斯達克約漲 5.3%、道瓊約漲 3%。報導點名油價急漲、升息壓力和市場對 AI 支出的疑慮。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "CNBC",
+              "time": "1/1 約 05:00",
+              "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+            },
+            {
+              "outlet": "Yahoo Finance",
+              "time": "1/1 約 05:00",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+            }
+          ],
+          "note": "兩篇都是即時更新頁，美股收盤時間為台北 1 月 1 日 05:00，收盤數字可能在此之後才補上。"
+        },
+        {
+          "title": "傳川普考慮再度空襲伊朗，布蘭特油價大漲約 7%",
+          "summary": "《紐約時報》報導川普正考慮再度攻擊伊朗後，油價 31 日急漲。CNBC 報導布蘭特原油收在每桶約 90.33 美元，單日漲約 7%，全年漲幅約 48%，是 5 年來最大；西德州原油漲 5.9%，收 80.87 美元。路透社引述的報導指出，川普尚未做最後決定。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "CNBC",
+              "time": "12/31",
+              "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+            },
+            {
+              "outlet": "OilPrice.com",
+              "time": "發布時間待確認",
+              "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html"
+            },
+            {
+              "outlet": "Bangkok Post",
+              "time": "發布時間待確認",
+              "url": "https://www.bangkokpost.com/business/general/3380211/oil-surges-on-iran-worries-stocks-struggle-at-yearend"
+            }
+          ],
+          "note": "原文沒有直接提到台灣。"
+        },
+        {
+          "title": "美國元旦起對精煉銅課 15% 關稅，紐約銅價一度漲 18%",
+          "summary": "川普簽署公告，1 月 1 日起對進口精煉銅課徵 15% 關稅，2028 年再提高到 30%。消息公布後，紐約期銅一度大漲 18%，倫敦銅價上漲約 9%，隨後漲幅收斂。美國商務部未來幾週還會提出要追加課稅的銅衍生產品。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Bloomberg",
+              "time": "12/31",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1"
+            },
+            {
+              "outlet": "RTÉ（愛爾蘭）",
+              "time": "12/31",
+              "url": "https://www.rte.ie/news/business/2026/1231/1604403-trump-hits-refined-copper-imports-with-15-tariff/"
+            },
+            {
+              "outlet": "UPI",
+              "time": "12/31",
+              "url": "https://www.upi.com/Top_News/US/2026/12/31/latam-us-trump-refined-copper-tariff/6031798731674"
+            }
+          ],
+          "note": "原文沒有直接提到台灣。"
+        },
+        {
+          "title": "中國 12 月製造業 PMI 回升到 49.5，仍連三個月萎縮",
+          "summary": "中國國家統計局 31 日公布，12 月官方製造業採購經理人指數為 49.5，高於 11 月的 49.4，但仍低於 50 的榮枯線。生產指數升到 51.2，新訂單指數則降到 49.3，統計局說市場需求不足。非製造業指數回到 50.0。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "StockAnalysis",
+              "time": "12/31",
+              "url": "https://stockanalysis.com/news/china-official-manufacturing-pmi-december-2026/"
+            },
+            {
+              "outlet": "MLQ.ai",
+              "time": "發布時間待確認",
+              "url": "https://mlq.ai/news/chinas-factory-activity-contracts-for-third-straight-month-as-december-pmi-hits-495/"
+            },
+            {
+              "outlet": "新華社（中國）",
+              "time": "12/31",
+              "url": "https://english.news.cn/20261231/64b40a5a12b349f387c595199e51de31/c.html"
+            }
+          ],
+          "note": "原文沒有直接提到台灣。"
+        },
+        {
+          "title": "亞股年底偏弱，恒生指數全年跌約 11%",
+          "summary": "升息疑慮加上油價急漲，亞洲股市 31 日普遍承壓，日本與南韓休市。香港恒生指數半日市跌 0.04%，收 22,713 點，全年下跌約 11%。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "The Standard（香港）",
+              "time": "12/31",
+              "url": "https://www.thestandard.com.hk/finance/article/352763/Hang-Seng-ends-final-2026-session-down-10-points-mining-stocks-surge"
+            },
+            {
+              "outlet": "Yahoo Finance",
+              "time": "12/31",
+              "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-022641780.html"
+            },
+            {
+              "outlet": "MLQ.ai",
+              "time": "發布時間待確認",
+              "url": "https://mlq.ai/news/hang-seng-ends-2026-down-11-after-two-up-years-asx-200-gains-32/"
+            }
+          ],
+          "note": "Bangkok Post 刊登的恒指收盤數字為 22,773.48，與香港媒體不同，本則採 The Standard 的數字。"
+        }
+      ]
+    },
+    {
+      "id": "semiconductor",
+      "name": "半導體與供應鏈",
+      "items": [
+        {
+          "title": "美國對中晶片管制新法元旦生效，輝達 Blackwell 禁售中國",
+          "summary": "《出口管制現代化法》在川普不簽署也不否決的情況下，於 1 月 1 日成為法律。新法禁止美國商務部核准 Blackwell 等級的 AI 晶片賣給中國企業，H200 等較低階產品仍可申請；另要求一年內落實晶片位置驗證，每次違規的民事罰款提高到 120 萬美元。北京表示會反制，但還沒有公布具體措施。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "CBS News",
+              "time": "發布時間待確認",
+              "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
+            },
+            {
+              "outlet": "Quartz",
+              "time": "發布時間待確認",
+              "url": "https://qz.com/what-the-new-law-does-to-nvidia-chip-sales-to-china"
+            },
+            {
+              "outlet": "FinanceFeeds",
+              "time": "發布時間待確認",
+              "url": "https://financefeeds.com/nvidia-stock-chip-export-law-what-changes-friday"
+            }
+          ],
+          "note": "多數報導寫 1 月 1 日生效，也有媒體寫 1 月 2 日。搜尋結果沒有提到對台灣供應鏈的具體影響。"
+        },
+        {
+          "title": "中國醞釀反制美國晶片法，1 月 10 日稀土管制暫停期屆滿受矚目",
+          "summary": "investingLive 分析，中國揚言反制美國晶片法，第一個觀察點是 1 月 10 日，屆時中國暫停實施的稀土出口管制將到期。CBS News 訪問的專家認為，中國因此攻打台灣的可能性低，較大的風險是限制鎵、鍺、石墨等晶片製造所需原料的出口。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "investingLive",
+              "time": "發布時間待確認",
+              "url": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/"
+            },
+            {
+              "outlet": "CBS News",
+              "time": "發布時間待確認",
+              "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
+            }
+          ]
+        },
+        {
+          "title": "磷化銦晶圓一年漲到 3.56 倍，台灣電路板廠供應光模組",
+          "summary": "TrendForce 報告指出，3 吋磷化銦晶圓第四季價格達 1,600 美元，是去年同期的 3.56 倍，原因是 1.6T 光收發模組需求帶動缺貨。報導點名台灣的欣興、臻鼎和華通，是目前能大量供應這類模組電路板的廠商。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "The Inference（引述 TrendForce）",
+              "time": "發布時間待確認",
+              "url": "https://theinference.org/article/inp-wafer-prices-hit-1-600-3-56-times-last-year-s-level-trendforce-says"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "科技與產業",
+      "items": [
+        {
+          "title": "MyData 遭駭影響約 45.9 萬戶，政府開放免費換身分證字號",
+          "summary": "數位發展部的 MyData 平台遭入侵，約 458,986 戶的戶籍資料可能外流，占全國約 4.6%。數發部開放線上查詢，受影響民眾可免費變更身分證字號。數發部稱駭客使用 AI 工具，外媒則指出，官方還沒有公布可佐證的技術資料。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "ID Tech",
+              "time": "發布時間待確認",
+              "url": "https://idtechwire.com/taiwan-offers-free-id-replacements-after-mydata-breach/"
+            },
+            {
+              "outlet": "Superpower Daily",
+              "time": "發布時間待確認",
+              "url": "https://superpowerdaily.com/posts/taiwan-attributes-mydata-breach-to-ai-without-publishing-technical-evidence"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "工商時報",
+              "note": "說明影響查詢方式與換號資格",
+              "url": "https://www.ctee.com.tw/news/20261231700101-439901"
+            },
+            {
+              "outlet": "TVBS",
+              "note": "整理換號流程和須攜帶的證件",
+              "url": "https://news.tvbs.com.tw/life/4073301"
+            }
+          ],
+          "note": "數發部 12 月 29 日道歉、30 日開放查詢；本則以 31 日仍在延續的報導為主。"
+        },
+        {
+          "title": "聯發科、華碩、鴻海等台廠將在 CES 2027 展示 AI 產品",
+          "summary": "CES 2027 將於 1 月 6 至 9 日在拉斯維加斯舉行。聯發科將展出客製化 AI 加速器、先進封裝和 Wi-Fi 8 技術，華碩預定 1 月 5 日線上發表 AI 代理軟體和新款 AI PC，鴻海與技嘉也會參展。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "T.Media",
+              "time": "發布時間待確認",
+              "url": "https://t.media/3284895"
+            },
+            {
+              "outlet": "iTWire（澳洲）",
+              "time": "發布時間待確認",
+              "url": "https://itwire.com/business-it-news/data/asus-to-showcase-its-vision-for-an-agentic-ai-future-at-ces-2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "社會、文化、觀光、運動",
+      "items": [
+        {
+          "title": "台北 101 煙火迎接 2027 年，主題「共同點亮未來」",
+          "summary": "台北 101 在元旦零時施放跨年煙火，約 6 分鐘、分成 5 個段落，搭配 A-Lin 的音樂。施放前，大樓外牆先播出與 5 個單位合作的燈光秀。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Focus Taiwan",
+              "time": "1/1",
+              "url": "https://focustaiwan.tw/society/202701010001"
+            },
+            {
+              "outlet": "フォーカス台湾（日文）",
+              "time": "1/1",
+              "url": "https://japan.focustaiwan.tw/travel/202701010001"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。主題名稱為英文 Lighting Up the Future Together 的翻譯，官方中文名稱待確認。"
+        },
+        {
+          "title": "台灣高鐵 3 月 15 日實施通車以來最大改點",
+          "summary": "台灣高鐵將從 2027 年 3 月 15 日起實施新時刻表，並在 2028 年 9 月前分 5 次增班，每週班次從 1,134 班增加到 1,457 班。為了方便桃園機場旅客，部分列車在桃園站的停靠時間將延長為 3 分鐘。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "フォーカス台湾（Yahoo! Japan）",
+              "time": "12/31",
+              "url": "https://news.yahoo.co.jp/articles/56d6cb5c03ce9171d7044788245a652c07ea80f5"
+            },
+            {
+              "outlet": "livedoor News（日本）",
+              "time": "12/31",
+              "url": "https://news.livedoor.com/topics/detail/33193913/"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中時新聞網",
+              "note": "以 6 階段圖解直達車和半程車的安排",
+              "url": "https://www.chinatimes.com/realtimenews/20261231000043-260405"
+            }
+          ],
+          "note": "日本網站轉載的是中央社日文版報導。桃園站延長停靠的起始時間，各報導說法不一，待確認。"
+        },
+        {
+          "title": "2026 年是台灣有紀錄以來第三暖的一年",
+          "summary": "中央氣象署 31 日說，截至 12 月 29 日，6 個百年測站的 2026 年平均氣溫為 24.9°C，是 1897 年有紀錄以來第三高，僅次於 2024 和 2020 年。氣象署認為主因是強烈聖嬰現象。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Focus Taiwan",
+              "time": "12/31",
+              "url": "https://focustaiwan.tw/society/202612310015"
+            },
+            {
+              "outlet": "Asia Daily",
+              "time": "發布時間待確認",
+              "url": "https://asiadaily.org/news/24452/"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "Taipei Times",
+              "note": "同時提醒接下來 7 天天氣偏冷",
+              "url": "https://www.taipeitimes.com/News/front/archives/2027/01/01/2003870426"
+            }
+          ]
+        },
+        {
+          "title": "台南機場航廈擬擴建為四倍大，爭取更多航線",
+          "summary": "台南市長宣布啟動台南機場航廈擴建計畫，現階段規劃把樓地板面積從 7,320 平方公尺擴大到 30,500 平方公尺，也希望增加航線。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "フォーカス台湾（日文）",
+              "time": "12/31",
+              "url": "https://japan.focustaiwan.tw/photos/202612315001"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        }
+      ]
+    }
+  ],
+  "search_notes": {
+    "not_found": [
+      "BBC、The Guardian、SCMP、Straits Times、Nikkei、NHK：搜尋沒有找到本時段可引用的台灣報導",
+      "Yonhap：韓文搜尋沒有找到韓聯社原文，改引韓國經濟新聞和首爾經濟日報",
+      "德語、法語媒體：用德文和法文搜尋，沒有找到本時段的當地媒體原文",
+      "環球時報、新華社：沒有找到 12 月 31 日的涉台報導原文；中國官方說法依華文媒體轉述",
+      "FT、WSJ、NYT、AFP、The Economist、Asahi、DW、France 24、Le Monde、Al Jazeera：沒有逐一用媒體名稱搜尋，一般主題搜尋中也沒有出現本時段可引用的涉台報導",
+      "賴清德 2027 年元旦談話：截至搜尋時沒有找到報導，未收錄",
+      "本次執行環境無法直接開啟新聞網站（WebFetch 遭網路設定阻擋），內容依搜尋結果摘要整理，未逐篇核對原文；標示「發布時間待確認」者，未能確認是否落在時間範圍內"
+    ],
+    "paywalled": [
+      "Bloomberg：銅關稅報導只看得到搜尋摘要",
+      "因無法開啟原文，無法逐一確認其他文章是否有付費牆"
+    ]
+  }
+}
