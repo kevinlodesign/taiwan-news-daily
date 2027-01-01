@@ -1,0 +1,543 @@
+{
+  "date": "2027-01-02",
+  "window": "2027-01-01 06:00 – 2027-01-02 05:00（台北時間）",
+  "highlights": [
+    "賴清德元旦談話呼籲維持台海和平現狀，並反駁川普的晶片說法，強調台灣與中國不同、台美關係穩固。",
+    "南韓 12 月出口年增 103.3%，晶片占比過半；美國把加拿大汽車關稅提高到 35%，低於原先揚言的 50%。",
+    "美國對中晶片管制新法生效首日，北京尚未宣布具體反制；台積電傳第 1 季調漲先進製程，14 日舉行法說會。"
+  ],
+  "categories": [
+    {
+      "id": "security",
+      "name": "兩岸與軍事安全",
+      "items": [
+        {
+          "title": "賴清德元旦談話籲兩岸維持和平現狀，強調和平要靠實力",
+          "summary": "賴清德 1 日在總統府發表新年談話，呼籲中國共同維持台海和平現狀，同時主張台灣必須強化國防與全社會韌性。他以香港移交 30 年為例，說明和平不能只靠協議或大國承諾，也表示願在對等尊嚴下與中國有序交流。美聯社把這次談話和習近平前一天的統一呼籲並列報導；共同社指出，今年正逢解放軍建軍百年。",
+          "prc": false,
+          "tag": "頭條",
+          "sources": [
+            {
+              "outlet": "AP（NBC News）",
+              "time": "1/1",
+              "url": "https://www.nbcnews.com/world/asia/taiwan-lai-calls-peace-china-xi-urges-reunification-rcna617332"
+            },
+            {
+              "outlet": "AP（CP24，加拿大）",
+              "time": "1/1",
+              "url": "https://www.cp24.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/"
+            },
+            {
+              "outlet": "The Defense Post",
+              "time": "1/1",
+              "url": "https://thedefensepost.com/2027/01/01/lai-says-taiwan-must-keep-boosting-defenses-as-chinas-threats-escalate/"
+            },
+            {
+              "outlet": "共同社（東京新聞，日文）",
+              "time": "1/1",
+              "url": "https://www.tokyo-np.co.jp/article/538516"
+            },
+            {
+              "outlet": "Tagesspiegel（德文）",
+              "time": "發布時間待確認",
+              "url": "https://www.tagesspiegel.de/internationales/taiwan-ist-taiwan-und-china-ist-china-prasident-lai-betont-bei-neujahrsansprache-eigenstandigkeit-seines-landes-16472258.html"
+            },
+            {
+              "outlet": "自由亞洲電台（中文）",
+              "time": "1/1",
+              "url": "https://www.rfa.org/mandarin/xinwenkuaixun/2027/01/01/taiwan-president-laichingte-2027-newyear-speech/"
+            },
+            {
+              "outlet": "Nate 新聞（韓文）",
+              "time": "1/1",
+              "url": "https://m.news.nate.com/view/20270101n08574"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "聯合報",
+              "note": "標題著重願與大陸健康有序交流",
+              "url": "https://udn.com/news/story/6656/9975509"
+            },
+            {
+              "outlet": "自由時報",
+              "note": "刊出談話全文，著重 6 大施政方向",
+              "url": "https://news.ltn.com.tw/news/politics/breakingnews/5689537"
+            },
+            {
+              "outlet": "TVBS",
+              "note": "報導國民黨主席鄭麗文同日喊話與賴清德坐下來談",
+              "url": "https://news.tvbs.com.tw/politics/4073718"
+            }
+          ],
+          "note": "沒有找到中國國台辦對今年談話的回應；搜尋到的新華社、環球時報回應都是針對 2026 年的談話，未收錄。"
+        },
+        {
+          "title": "解放軍報元旦社論強調備戰，各地台辦賀詞則主打交流",
+          "summary": "解放軍報元旦社論說要如期達成建軍百年奮鬥目標，並「堅定靈活開展軍事鬥爭」。海軍官方微博同日播放以台灣「回家」為題的影片，畫面有軍艦和戰機。中國多個省市的台辦主任則在新年賀詞中強調兩岸交流與融合發展。",
+          "prc": true,
+          "sources": [
+            {
+              "outlet": "聯合報（引述中國官方說法）",
+              "time": "1/1",
+              "url": "https://udn.com/news/story/7331/9975160"
+            },
+            {
+              "outlet": "聯合報（海軍影片）",
+              "time": "1/1",
+              "url": "https://udn.com/news/story/7331/9975163"
+            }
+          ],
+          "note": "中國官方說法，只供對照。沒有找到解放軍報原文連結，內容依台灣媒體轉述。"
+        },
+        {
+          "title": "賴清德：中國灰色地帶活動已擴及水下與遠海",
+          "summary": "賴清德 1 日回答媒體提問時表示，中國的威脅已從空中和海面，擴大到水下和較遠的海域。這次提問與 12 月 27 日澎湖海灘發現疑似中國製水下無人載具有關，該載具已送往台北檢驗。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Focus Taiwan",
+              "time": "1/1",
+              "url": "https://focustaiwan.tw/politics/202701010008"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "1/1",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870464"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        },
+        {
+          "title": "國防部元旦通報：台灣周邊偵獲 5 架次共機、5 艘共艦",
+          "summary": "國防部公布，截至 1 日上午 6 時的 24 小時內，台灣周邊偵獲 5 架次共機、5 艘共艦和 1 艘公務船。國軍出動飛機、艦艇和岸置飛彈系統監控。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taiwan News",
+              "time": "發布時間待確認",
+              "url": "https://www.taiwannews.com.tw/news/6495297"
+            },
+            {
+              "outlet": "Defcon Level（監測網站）",
+              "time": "1/1",
+              "url": "https://www.defconlevel.com/alert/2027-01-01-taiwan-ministry-of-national-defense-5-plan-vessels-operating-around-taiwan-detected-up-until-6-a-m-utc-8-today"
+            }
+          ],
+          "note": "Taiwan News 只提到共艦數量，共機和公務船數量來自監測網站轉載，未能核對國防部原始資料。"
+        }
+      ]
+    },
+    {
+      "id": "diplomacy",
+      "name": "國際外交",
+      "items": [
+        {
+          "title": "賴清德反駁川普晶片說法：「台灣就是台灣」，台美關係穩固",
+          "summary": "川普 12 月 27 日發文稱晶片幾乎都在中國製造，並把台灣寫在括號裡。賴清德 1 日受訪時說，這種說法與事實不符，台積電能赴美投資就證明台灣不屬於中國。他以川普簽署《豪豬法案》說明台美關係沒有改變，並希望約 140 億美元的對台軍售盡快獲准。",
+          "prc": false,
+          "tag": "頭條",
+          "sources": [
+            {
+              "outlet": "AFP（France 24）",
+              "time": "1/1",
+              "url": "https://www.france24.com/en/live-news/20270101-taiwan-s-leader-says-relations-with-us-remain-strong-and-robust"
+            },
+            {
+              "outlet": "The Japan Times",
+              "time": "1/1",
+              "url": "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/taiwan-lai-us-trump-china/"
+            },
+            {
+              "outlet": "NPR",
+              "time": "1/1",
+              "url": "https://www.npr.org/2027/01/01/nx-s1-6096466/taiwan-pushes-back-against-trumps-comments"
+            },
+            {
+              "outlet": "U.S. News",
+              "time": "1/1（美國時間 12/31）",
+              "url": "https://usnews.com/news/world/articles/2026-12-31/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark"
+            },
+            {
+              "outlet": "首爾經濟日報（英文版）",
+              "time": "1/1",
+              "url": "https://en.sedaily.com/world/2027/01/01/lai-says-taiwan-is-taiwan-china-is-china-rebuffing-trump"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "Focus Taiwan",
+              "note": "著重台積電赴美投資足以區別台灣與中國",
+              "url": "https://focustaiwan.tw/politics/202701010007"
+            },
+            {
+              "outlet": "聯合報",
+              "note": "著重台灣製造與中國製造的晶片不可混為一談",
+              "url": "https://udn.com/news/story/6656/9974499"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "經濟財經",
+      "items": [
+        {
+          "title": "台灣市場快照：元旦休市，4 日開紅盤",
+          "summary": "台股和匯市 1 日休市，4 日（週一）恢復交易。最近一個交易日是 12 月 31 日：加權指數收 38,835.27 點，下跌 240.64 點、跌幅 0.62%，外資賣超約 214.7 億元。台積電收 2,150 元，跌 25 元；新台幣收 33.088 元兌 1 美元，貶 3.8 分。",
+          "prc": false,
+          "tag": "每日快照",
+          "sources": [
+            {
+              "outlet": "Taiwan News",
+              "time": "發布時間待確認",
+              "url": "https://www.taiwannews.com.tw/news/6495298"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "1/1",
+              "url": "https://www.taipeitimes.com/News/biz/archives/2027/01/01/2003870406"
+            },
+            {
+              "outlet": "ITV News（全球休市）",
+              "time": "1/1",
+              "url": "https://www.itv.com/news/2027-01-01/global-trading-is-closed-for-the-new-years-day-holiday"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "中央社",
+              "note": "12 月 31 日外資買賣超數字的來源",
+              "url": "https://www.cna.com.tw/news/afe/202612310215.aspx"
+            },
+            {
+              "outlet": "工商時報",
+              "note": "著重外資動向與新台幣能否守住 33 元",
+              "url": "https://www.ctee.com.tw/news/20270101700104-439901"
+            }
+          ]
+        },
+        {
+          "title": "台積電一檔貢獻台股全年近半漲點，新台幣貶近 5%",
+          "summary": "Focus Taiwan 依證交所資料報導，台積電 2026 年股價漲近 39%，占加權指數 9,871 點漲幅的約 48%。同一年新台幣對美元貶值近 5%，主因是外資賣出台股後把資金匯出。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "Focus Taiwan（台股）",
+              "time": "1/1",
+              "url": "https://focustaiwan.tw/business/202701010012"
+            },
+            {
+              "outlet": "Focus Taiwan（匯市）",
+              "time": "1/1",
+              "url": "https://focustaiwan.tw/business/202701010014"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        },
+        {
+          "title": "賴清德：今年經濟成長預估 6.51%，春節前普發現金 1 萬元",
+          "summary": "賴清德在元旦談話中表示，2026 年經濟成長率估達 13.28%，2027 年預估為 6.51%，人均 GDP 將超過 5 萬美元。政府將推動加薪和減稅，並預計在農曆年前開始普發每人 1 萬元現金。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Focus Taiwan（談話全文）",
+              "time": "1/1",
+              "url": "https://focustaiwan.tw/politics/202701010010"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "1/2",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/02/2003870499"
+            },
+            {
+              "outlet": "フォーカス台湾（日文）",
+              "time": "1/1",
+              "url": "https://japan.focustaiwan.tw/politics/202701010003"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "聯合報",
+              "note": "著重產業發展要「百花齊放」",
+              "url": "https://udn.com/news/story/7238/9975465"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導這些經濟數字。普發現金的確切發放日期待確認。"
+        },
+        {
+          "title": "南韓 12 月出口年增一倍，晶片占比過半，全年首破 1 兆美元",
+          "summary": "南韓 1 日公布，12 月出口年增 103.3%，達 1,413 億美元，創單月新高。其中半導體出口增加 258.5%，達 744.5 億美元，占全部出口 52.7%。2026 年全年出口約 1.19 兆美元，第一次超過 1 兆美元。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Free Malaysia Today",
+              "time": "1/1",
+              "url": "https://www.freemalaysiatoday.com/category/business/2027/01/01/south-korea-s-exports-more-than-doubled-in-december-on-ai-boom"
+            },
+            {
+              "outlet": "The Korea Times",
+              "time": "1/1",
+              "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
+            },
+            {
+              "outlet": "亞洲經濟（Aju Press）",
+              "time": "1/1",
+              "url": "https://www.ajupress.com/view/20270101094709051"
+            }
+          ],
+          "note": "搜尋結果沒有提到與台灣出口的比較。"
+        },
+        {
+          "title": "美國把加拿大汽車關稅提高到 35%，低於原先揚言的 50%",
+          "summary": "川普簽署公告，把加拿大製小客車的關稅從 25% 提高到 35%，核心汽車零件也首次納入。符合美墨加協定的產品，只對非美國製的部分課稅。白宮說，細節刊登於聯邦公報後一週內生效；加拿大總理卡尼批評此舉毫無道理。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Al Jazeera",
+              "time": "1/1",
+              "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
+            },
+            {
+              "outlet": "The Irish Times",
+              "time": "1/1",
+              "url": "https://www.irishtimes.com/business/economy/2027/01/01/trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalation/"
+            },
+            {
+              "outlet": "PBS NewsHour",
+              "time": "發布時間待確認",
+              "url": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move"
+            }
+          ],
+          "note": "原文沒有直接提到台灣。"
+        },
+        {
+          "title": "川普稱暫無立即攻打伊朗計畫，布蘭特油價停在 90 美元上方",
+          "summary": "川普在跨年晚會前告訴記者，對伊朗「沒有迫在眉睫」的行動，但批評伊朗行為不當。油市元旦休市，布蘭特原油前一交易日大漲約 7%，收每桶 90.33 美元，西德州原油收 80.87 美元。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "ABC News",
+              "time": "發布時間待確認",
+              "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+            },
+            {
+              "outlet": "Eastern Herald",
+              "time": "1/1",
+              "url": "https://easternherald.com/market/oil-prices-today-january-1-2027-brent-90-trump-iran-nothing-imminent/"
+            },
+            {
+              "outlet": "Mediaite（Yahoo）",
+              "time": "發布時間待確認",
+              "url": "https://www.yahoo.com/news/politics/articles/watch-trump-tells-reporters-mar-023646267.html"
+            }
+          ],
+          "note": "原文沒有直接提到台灣。"
+        },
+        {
+          "title": "台灣 12 月房市年減 10%，年底買氣未能帶動",
+          "summary": "房仲業者 Evertrust Rehouse 統計，12 月全台房屋交易量比 11 月減少 6%，比前一年同月減少 10%，七大都會區都比去年同期下滑。Taipei Times 指出，股市波動影響買方信心，央行放寬部分房貸限制後，需求也還沒有回升。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Taipei Times",
+              "time": "1/2",
+              "url": "https://www.taipeitimes.com/News/biz/archives/2027/01/02/2003870471"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。業者名稱沿用英文報導寫法，中文名稱待確認。"
+        },
+        {
+          "title": "最低工資元旦調高，月薪首度突破 3 萬元",
+          "summary": "台灣 1 月 1 日起把每月最低工資從 29,500 元調到 30,900 元，調幅約 4.75%；時薪從 196 元調到 205 元。同日上路的新制還包括產假延長到 14 週，育兒留職停薪適用的子女年齡放寬到 8 歲以下。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Yahoo 奇摩新聞",
+              "time": "發布時間待確認",
+              "url": "https://tw.news.yahoo.com/%E5%85%83%E6%97%A6%E6%96%B0%E5%88%B6-%E5%9F%BA%E6%9C%AC%E8%96%AA%E8%B3%87%E8%AA%BF%E6%BC%B2-%E5%8B%9E%E5%B7%A5%E6%AC%8A%E5%88%A9%E5%A4%A7%E8%A3%9C%E5%B8%96-230500663.html"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        }
+      ]
+    },
+    {
+      "id": "semiconductor",
+      "name": "半導體與供應鏈",
+      "items": [
+        {
+          "title": "美國晶片管制新法生效首日，中國尚未宣布具體反制",
+          "summary": "《出口管制現代化法》1 月 1 日生效，禁止核發輝達 Blackwell 等級晶片輸往中國等國的新許可，並要求出口晶片具備位置驗證或類似機制。Chip Dispatch 報導，到 1 日為止，北京還沒有實施報復或稀土禁令。中國商務部先前警告，這類限制會衝擊全球供應鏈。",
+          "prc": false,
+          "tag": "持續追蹤",
+          "sources": [
+            {
+              "outlet": "Chip Dispatch",
+              "time": "發布時間待確認",
+              "url": "https://chipdispatch.com/articles/us-export-law-blocks-new-nvidia-blackwell-exports-to-china"
+            },
+            {
+              "outlet": "Outlook India",
+              "time": "發布時間待確認",
+              "url": "https://www.outlookindia.com/international/us-ai-chip-ban-china-ecma-2026-law-donald-trump-rare-earth-export-ban-us-china-trade"
+            },
+            {
+              "outlet": "PBS NewsHour",
+              "time": "發布時間待確認",
+              "url": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world"
+            }
+          ]
+        },
+        {
+          "title": "台積電傳第 1 季調漲先進製程 5% 至 10%，14 日法說會受矚目",
+          "summary": "中央社報導，市場傳出台積電第 1 季將調漲先進製程價格 5% 至 10%，台積電沒有證實。台經院分析師劉佩真認為，手機晶片廠難以轉嫁成本，利潤壓力會加重，AI 需求受到的影響則很小。台積電 1 月 14 日舉行法說會，市場關注資本支出與毛利率。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "中央社（漲價）",
+              "time": "1/1",
+              "url": "https://www.cna.com.tw/news/afe/202701010115.aspx"
+            },
+            {
+              "outlet": "中央社（法說會）",
+              "time": "1/1",
+              "url": "https://www.cna.com.tw/news/afe/202701010062.aspx"
+            },
+            {
+              "outlet": "科技新報",
+              "time": "1/1",
+              "url": "https://finance.technews.tw/2027/01/01/tsmc-raising-advanced-process-prices-mobile-chip-pressure"
+            }
+          ],
+          "note": "本時段只找到台灣媒體報導；漲價消息最早由日經等外媒在 2026 年報導。"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "科技與產業",
+      "items": [
+        {
+          "title": "美國 NASA 授權法上路，90 天內須推動與台灣太空合作",
+          "summary": "川普簽署 2026 年 NASA 授權法，其中納入《台美太空援助法》條文。NASA 須在法案生效 90 天內，與美國海洋暨大氣總署和國務院協調，推動對台民用太空合作，範圍包括衛星、大氣研究和科學教育。台灣外交部表示歡迎。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Focus Taiwan",
+              "time": "1/1",
+              "url": "https://focustaiwan.tw/sci-tech/202701010009"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "1/1",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870463"
+            },
+            {
+              "outlet": "TechNewsReel",
+              "time": "發布時間待確認",
+              "url": "https://technewsreel.com/science-and-space/trump-signs-nasa-authorization-act-of-2026-to-expand-space-ties-with-taiwan"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "自由時報",
+              "note": "轉載 Taipei Times 報導",
+              "url": "https://news.ltn.com.tw/news/focus/breakingnews/5690005"
+            }
+          ],
+          "note": "簽署日為美國時間 12 月 30 日，31 日對外公布。法案中文名稱為暫譯，待確認。"
+        }
+      ]
+    },
+    {
+      "id": "society",
+      "name": "社會、文化、觀光、運動",
+      "items": [
+        {
+          "title": "總統府元旦升旗由國防產業首度籌辦，民眾冒雨參加",
+          "summary": "總統府前 1 日清晨舉行元旦升旗典禮，主題為共同守護和平，首次由國防產業籌辦，現場也有國產國防裝備展示。不少民眾撐傘或穿雨衣到場，總統賴清德、行政院長卓榮泰、立法院長韓國瑜和國民黨主席鄭麗文都出席。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Focus Taiwan",
+              "time": "1/1",
+              "url": "https://focustaiwan.tw/politics/202701010002"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "1/1",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870459"
+            },
+            {
+              "outlet": "TaiwanPlus",
+              "time": "1/1",
+              "url": "https://www.taiwanplus.com/news/taiwan-news/politics/270101002/taiwan-welcomes-2027-lai-draws-clear-line-on-chips-and-defense"
+            }
+          ],
+          "local": [
+            {
+              "outlet": "ETtoday",
+              "note": "著重鄭麗文與賴清德在現場沒有互動",
+              "url": "https://www.ettoday.net/news/20270101/3298130.htm"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。典禮主題為英文報導的翻譯，官方中文名稱待確認。"
+        },
+        {
+          "title": "阿里山迎接 2027 年第一道曙光，南投紫南宮湧現排隊人潮",
+          "summary": "數千人 1 日清晨在嘉義阿里山觀賞新年日出，現場並舉辦音樂會。TaiwanPlus 報導，南投紫南宮前有超過 10 萬人徹夜排隊領取錢幣，隊伍長達 7 公里以上。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "フォーカス台湾（日文）",
+              "time": "1/1",
+              "url": "https://japan.focustaiwan.tw/photos/202701015004"
+            },
+            {
+              "outlet": "TaiwanPlus",
+              "time": "1/1",
+              "url": "https://www.taiwanplus.com/news/taiwan-news/other/270101009/crowds-await-first-dawn-of-new-year"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        },
+        {
+          "title": "日本學生來台短期研修增加，兩年增為約 4.5 倍",
+          "summary": "教育部資料顯示，來台短期研修的日本學生從 2022 年的 624 人，增加到 2024 年的 2,785 人。教育部認為，日圓貶值和海外留學費用上升，是學生改選短期研修的原因。不過日本學生總數從 2023 年的 9,888 人，降到 2025 年的 8,728 人。",
+          "prc": false,
+          "sources": [
+            {
+              "outlet": "Focus Taiwan",
+              "time": "1/1",
+              "url": "https://focustaiwan.tw/culture/202701010011"
+            },
+            {
+              "outlet": "Taipei Times",
+              "time": "1/1",
+              "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870466"
+            }
+          ],
+          "note": "本次搜尋只找到台灣媒體報導。"
+        }
+      ]
+    }
+  ],
+  "search_notes": {
+    "not_found": [
+      "Nikkei、NHK、Straits Times：搜尋沒有找到本時段可引用的台灣報導（NHK 只出現 2026 年元旦的舊聞）",
+      "SCMP：找到一篇川普涉台言論的分析，但無法確認發布時間，未收錄",
+      "新華社、環球時報、國台辦：沒有找到對賴清德 2027 年元旦談話的回應",
+      "Bloomberg、BBC、The Guardian、DW：列入搜尋，但沒有找到本時段可引用的涉台報導；BBC、The Guardian、DW、Reuters、Straits Times 的網站也無法用搜尋工具指定查詢",
+      "法文媒體：用法文搜尋，沒有找到本時段的當地媒體原文",
+      "FT、WSJ、NYT、The Economist、Asahi、Le Monde：沒有逐一用媒體名稱搜尋，一般主題搜尋中也沒有出現本時段可引用的涉台報導",
+      "本次執行環境無法直接開啟新聞網站（WebFetch 遭網路設定阻擋），內容依搜尋結果摘要整理，未逐篇核對原文；標示「發布時間待確認」者，未能確認是否落在時間範圍內"
+    ],
+    "paywalled": [
+      "因無法開啟原文，無法逐一確認文章是否有付費牆"
+    ]
+  }
+}
